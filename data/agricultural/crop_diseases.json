@@ -1,0 +1,1120 @@
+{
+  "crop_diseases": {
+    "rice": {
+      "diseases": [
+        {
+          "name": "Blast",
+          "type": "Fungal",
+          "causal_agent": "Magnaporthe oryzae",
+          "symptoms": [
+            "Diamond-shaped lesions on leaves with gray centers and brown borders",
+            "Neck blast causes panicle breakage",
+            "Node blast causes stem breakage"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-30°C",
+            "humidity": ">90%",
+            "rainfall": "Frequent rain/drizzle"
+          },
+          "risk_level": "High in humid regions"
+        },
+        {
+          "name": "Bacterial Leaf Blight",
+          "type": "Bacterial",
+          "causal_agent": "Xanthomonas oryzae pv. oryzae",
+          "symptoms": [
+            "Yellow to straw-colored stripes on leaf margins",
+            "Lesions widen and coalesce",
+            "Leaves dry up from tip to base"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-34°C",
+            "humidity": ">70%",
+            "rainfall": "High rainfall, flooding"
+          },
+          "risk_level": "High during monsoon"
+        },
+        {
+          "name": "Sheath Blight",
+          "type": "Fungal",
+          "causal_agent": "Rhizoctonia solani",
+          "symptoms": [
+            "Greenish-gray oval lesions on leaf sheaths",
+            "Lesions enlarge with brown margins",
+            "Sclerotia form on affected tissue"
+          ],
+          "favorable_conditions": {
+            "temperature": "28-32°C",
+            "humidity": ">85%",
+            "rainfall": "High nitrogen, dense canopy"
+          },
+          "risk_level": "High in intensive cultivation"
+        },
+        {
+          "name": "Brown Spot",
+          "type": "Fungal",
+          "causal_agent": "Cochliobolus miyabeanus",
+          "symptoms": [
+            "Small circular brown spots on leaves",
+            "Spots on glumes cause pecky rice",
+            "Seedling blight in nursery"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "rainfall": "Drought stress predisposes"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Tungro Virus",
+          "type": "Viral",
+          "causal_agent": "Rice tungro bacilliform virus (RTBV) + RTSV",
+          "symptoms": [
+            "Yellow-orange discoloration of leaves",
+            "Stunted growth",
+            "Reduced tillering"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "vector": "Green leafhopper (Nephotettix virescens)"
+          },
+          "risk_level": "High in vector-prone areas"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Brown Planthopper",
+          "type": "Insect",
+          "symptoms": [
+            "Hopper burn - yellowing and drying of plants",
+            "Honeydew and sooty mold",
+            "Virus transmission (grassy stunt, ragged stunt)"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": ">80%",
+            "conditions": "Dense planting, high N, continuous flooding"
+          },
+          "risk_level": "Very High"
+        },
+        {
+          "name": "Stem Borer",
+          "type": "Insect",
+          "symptoms": [
+            "Dead hearts in vegetative stage",
+            "White heads in reproductive stage",
+            "Frass at base of stem"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "conditions": "Stubble retention, late planting"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Leaf Folder",
+          "type": "Insect",
+          "symptoms": [
+            "Leaves folded longitudinally",
+            "Larvae feed inside folds",
+            "Scraped leaf tissue visible"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "conditions": "High nitrogen, shaded conditions"
+          },
+          "risk_level": "Moderate to High"
+        }
+      ]
+    },
+    "wheat": {
+      "diseases": [
+        {
+          "name": "Yellow Rust (Stripe Rust)",
+          "type": "Fungal",
+          "causal_agent": "Puccinia striiformis f.sp. tritici",
+          "symptoms": [
+            "Yellow-orange pustules in stripes on leaves",
+            "Pustules on leaf sheaths and glumes",
+            "Premature drying of leaves"
+          ],
+          "favorable_conditions": {
+            "temperature": "8-15°C",
+            "humidity": ">90%",
+            "rainfall": "Cool, moist conditions"
+          },
+          "risk_level": "High in North Indian hills"
+        },
+        {
+          "name": "Brown Rust (Leaf Rust)",
+          "type": "Fungal",
+          "causal_agent": "Puccinia triticina",
+          "symptoms": [
+            "Brown pustules scattered on leaves",
+            "Pustules on leaf sheaths",
+            "Late season infection"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-25°C",
+            "humidity": "High",
+            "rainfall": "Dew formation"
+          },
+          "risk_level": "Moderate to High"
+        },
+        {
+          "name": "Karnal Bunt",
+          "type": "Fungal",
+          "causal_agent": "Tilletia indica",
+          "symptoms": [
+            "Partial bunt of kernels",
+            "Black powdery mass in grains",
+            "Fishy odor"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-22°C",
+            "humidity": "High at flowering",
+            "rainfall": "Rain during anthesis"
+          },
+          "risk_level": "High in NW India"
+        },
+        {
+          "name": "Loose Smut",
+          "type": "Fungal",
+          "causal_agent": "Ustilago nuda f.sp. tritici",
+          "symptoms": [
+            "Entire head replaced by black spores",
+            "Only bare rachis remains",
+            "Spores disperse by wind"
+          ],
+          "favorable_conditions": {
+            "temperature": "16-22°C",
+            "humidity": "High at flowering",
+            "conditions": "Cool, humid during anthesis"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Powdery Mildew",
+          "type": "Fungal",
+          "causal_agent": "Blumeria graminis f.sp. tritici",
+          "symptoms": [
+            "White powdery patches on leaves",
+            "Patches turn gray-brown with age",
+            "Premature leaf senescence"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-20°C",
+            "humidity": "High (but not rain)",
+            "conditions": "Dense canopy, high N"
+          },
+          "risk_level": "Moderate"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Aphids",
+          "type": "Insect",
+          "symptoms": [
+            "Colonies on leaves and stems",
+            "Honeydew and sooty mold",
+            "Virus transmission (BYDV)"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-25°C",
+            "humidity": "Moderate",
+            "conditions": "Cool, cloudy weather"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Pink Borer",
+          "type": "Insect",
+          "symptoms": [
+            "Dead hearts in young crop",
+            "White heads at maturity",
+            "Caterpillars inside stem"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Late sown crop"
+          },
+          "risk_level": "Moderate"
+        }
+      ]
+    },
+    "maize": {
+      "diseases": [
+        {
+          "name": "Downy Mildew",
+          "type": "Fungal",
+          "causal_agent": "Peronosclerospora sorghi",
+          "symptoms": [
+            "Chlorotic streaks on leaves",
+            "White downy growth on lower surface",
+            "Stunted, sterile plants (crazy top)"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-30°C",
+            "humidity": ">90%",
+            "rainfall": "High rainfall, waterlogged"
+          },
+          "risk_level": "High in humid tropics"
+        },
+        {
+          "name": "Turcicum Leaf Blight",
+          "type": "Fungal",
+          "causal_agent": "Exserohilum turcicum",
+          "symptoms": [
+            "Elliptical gray-green lesions on leaves",
+            "Lesions enlarge, tan centers with dark borders",
+            "Severe blighting of leaves"
+          ],
+          "favorable_conditions": {
+            "temperature": "18-27°C",
+            "humidity": ">90%",
+            "rainfall": "Prolonged leaf wetness"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Maydis Leaf Blight",
+          "type": "Fungal",
+          "causal_agent": "Bipolaris maydis",
+          "symptoms": [
+            "Small diamond-shaped lesions",
+            "Lesions coalesce causing blighting",
+            "Race T affects male sterile lines"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "rainfall": "Warm, humid"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Charcoal Rot",
+          "type": "Fungal",
+          "causal_agent": "Macrophomina phaseolina",
+          "symptoms": [
+            "Premature ripening",
+            "Shredding of lower internodes",
+            "Black microsclerotia in pith"
+          ],
+          "favorable_conditions": {
+            "temperature": "30-35°C",
+            "humidity": "Low",
+            "conditions": "Drought stress, high temperature"
+          },
+          "risk_level": "High in drought-prone areas"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Fall Armyworm",
+          "type": "Insect",
+          "symptoms": [
+            "Ragged holes in leaves (window panes)",
+            "Frass in whorl",
+            "Damage to tassels and ears"
+          ],
+          "favorable_conditions": {
+            "temperature": "24-30°C",
+            "humidity": "Moderate",
+            "conditions": "Late planting, no-till"
+          },
+          "risk_level": "Very High (invasive)"
+        },
+        {
+          "name": "Stem Borer",
+          "type": "Insect",
+          "symptoms": [
+            "Dead hearts in young plants",
+            "Tunneling in stems",
+            "Frass at entry holes"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Continuous maize cultivation"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Cob Borer",
+          "type": "Insect",
+          "symptoms": [
+            "Holes in cobs",
+            "Frass at silk entry",
+            "Grain damage and mold"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "conditions": "Late maturity groups"
+          },
+          "risk_level": "Moderate"
+        }
+      ]
+    },
+    "cotton": {
+      "diseases": [
+        {
+          "name": "Bacterial Blight",
+          "type": "Bacterial",
+          "causal_agent": "Xanthomonas citri pv. malvacearum",
+          "symptoms": [
+            "Angular water-soaked lesions on leaves",
+            "Black arm on stems",
+            "Boll rot"
+          ],
+          "favorable_conditions": {
+            "temperature": "28-32°C",
+            "humidity": ">80%",
+            "rainfall": "Rain splash, wind"
+          },
+          "risk_level": "High in humid areas"
+        },
+        {
+          "name": "Fusarium Wilt",
+          "type": "Fungal",
+          "causal_agent": "Fusarium oxysporum f.sp. vasinfectum",
+          "symptoms": [
+            "Yellowing and wilting of lower leaves",
+            "Vascular browning in stem",
+            "Plant death"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Variable",
+            "conditions": "Sandy soils, nematode injury"
+          },
+          "risk_level": "Moderate to High"
+        },
+        {
+          "name": "Verticillium Wilt",
+          "type": "Fungal",
+          "causal_agent": "Verticillium dahliae",
+          "symptoms": [
+            "Marginal yellowing of leaves",
+            "Vascular discoloration",
+            "Defoliation"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-25°C",
+            "humidity": "Moderate",
+            "conditions": "Cool springs, alkaline soils"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Alternaria Leaf Spot",
+          "type": "Fungal",
+          "causal_agent": "Alternaria macrospora / A. alternata",
+          "symptoms": [
+            "Concentric rings on leaves (target spots)",
+            "Shot-hole appearance",
+            "Boll rot"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": ">80%",
+            "rainfall": "Prolonged wetness"
+          },
+          "risk_level": "Moderate"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Pink Bollworm",
+          "type": "Insect",
+          "symptoms": [
+            "Larvae bore into bolls",
+            "Seeds destroyed",
+            "Bolls fail to open"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Late season, Bt resistance"
+          },
+          "risk_level": "Very High"
+        },
+        {
+          "name": "American Bollworm",
+          "type": "Insect",
+          "symptoms": [
+            "Feeding on squares, flowers, bolls",
+            "Circular holes in bolls",
+            "Multiple larvae per boll"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-32°C",
+            "humidity": "Moderate",
+            "conditions": "Flowering stage, alternate hosts"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Whitefly",
+          "type": "Insect",
+          "symptoms": [
+            "Sooty mold on leaves",
+            "Leaf curling and yellowing",
+            "Virus transmission (CLCuV)"
+          ],
+          "favorable_conditions": {
+            "temperature": "28-35°C",
+            "humidity": "Low to moderate",
+            "conditions": "Dry weather, pesticide overuse"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Aphids",
+          "type": "Insect",
+          "symptoms": [
+            "Honeydew and sooty mold",
+            "Leaf curling",
+            "Stunted growth"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-25°C",
+            "humidity": "Moderate",
+            "conditions": "Cool, cloudy"
+          },
+          "risk_level": "Moderate"
+        }
+      ]
+    },
+    "chickpea": {
+      "diseases": [
+        {
+          "name": "Wilt",
+          "type": "Fungal",
+          "causal_agent": "Fusarium oxysporum f.sp. ciceris",
+          "symptoms": [
+            "Yellowing and drooping of leaves",
+            "Vascular discoloration",
+            "Plant death in patches"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Variable",
+            "conditions": "Warm soils, susceptible varieties"
+          },
+          "risk_level": "Very High"
+        },
+        {
+          "name": "Ascochyta Blight",
+          "type": "Fungal",
+          "causal_agent": "Ascochyta rabiei",
+          "symptoms": [
+            "Brown lesions on leaves, stems, pods",
+            "Black pycnidia in lesions",
+            "Stem breakage"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-25°C",
+            "humidity": ">85%",
+            "rainfall": "Cool, wet weather"
+          },
+          "risk_level": "High in cool, wet regions"
+        },
+        {
+          "name": "Botrytis Gray Mold",
+          "type": "Fungal",
+          "causal_agent": "Botrytis cinerea",
+          "symptoms": [
+            "Gray fuzzy growth on flowers/pods",
+            "Soft rot of tissues",
+            "Premature flower drop"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-20°C",
+            "humidity": ">90%",
+            "rainfall": "Cloudy, humid during flowering"
+          },
+          "risk_level": "High in late sown crop"
+        },
+        {
+          "name": "Dry Root Rot",
+          "type": "Fungal",
+          "causal_agent": "Rhizoctonia bataticola",
+          "symptoms": [
+            "Sudden wilting of mature plants",
+            "Shredded roots with black sclerotia",
+            "Straw-colored stems"
+          ],
+          "favorable_conditions": {
+            "temperature": "30-35°C",
+            "humidity": "Low",
+            "conditions": "Terminal drought stress"
+          },
+          "risk_level": "High in drought-prone areas"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Pod Borer",
+          "type": "Insect",
+          "symptoms": [
+            "Holes in pods",
+            "Seeds partially/completely eaten",
+            "Frass visible at entry"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Flowering to podding stage"
+          },
+          "risk_level": "Very High"
+        },
+        {
+          "name": "Cutworm",
+          "type": "Insect",
+          "symptoms": [
+            "Seedlings cut at ground level",
+            "Plants dragged into burrows",
+            "Night feeding"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-25°C",
+            "humidity": "Moderate",
+            "conditions": "Weedy fields, early sowing"
+          },
+          "risk_level": "Moderate"
+        }
+      ]
+    },
+    "sugarcane": {
+      "diseases": [
+        {
+          "name": "Red Rot",
+          "type": "Fungal",
+          "causal_agent": "Colletotrichum falcatum",
+          "symptoms": [
+            "Red discoloration of internodes",
+            "White patches across red tissue",
+            "Pith becomes hollow",
+            "Alcohol smell"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "conditions": "Waterlogging, ratoon crop"
+          },
+          "risk_level": "Very High"
+        },
+        {
+          "name": "Smut",
+          "type": "Fungal",
+          "causal_agent": "Sporisorium scitamineum",
+          "symptoms": [
+            "Black whip-like structures from meristem",
+            "Millions of black spores",
+            "Stunted, grassy growth"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Infected seed setts"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Ratoon Stunting Disease",
+          "type": "Bacterial",
+          "causal_agent": "Leifsonia xyli subsp. xyli",
+          "symptoms": [
+            "Stunted ratoon growth",
+            "Thin stalks",
+            "Orange vascular bundles"
+          ],
+          "favorable_conditions": {
+            "temperature": "Variable",
+            "conditions": "Infected seed cane, contaminated tools"
+          },
+          "risk_level": "High in ratoon"
+        },
+        {
+          "name": "Leaf Scald",
+          "type": "Bacterial",
+          "causal_agent": "Xanthomonas albilineans",
+          "symptoms": [
+            "White pencil-line streaks on leaves",
+            "Wilting and death of tops",
+            "Vascular reddening"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "conditions": "Infected seed cane"
+          },
+          "risk_level": "Moderate"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Early Shoot Borer",
+          "type": "Insect",
+          "symptoms": [
+            "Dead hearts in young crop (1-3 months)",
+            "Central shoot killed",
+            "Side shoots develop"
+          ],
+          "favorable_conditions": {
+            "temperature": "30-35°C",
+            "humidity": "Low",
+            "conditions": "Dry weather, spring planted"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Top Borer",
+          "type": "Insect",
+          "symptoms": [
+            "Dead tops in 4-7 month crop",
+            "Tunneling in top internodes",
+            "Bunchy top appearance"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "conditions": "Monsoon period"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Stalk Borer",
+          "type": "Insect",
+          "symptoms": [
+            "Multiple holes in stalk",
+            "Frass at nodes",
+            "Stalks break easily"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Mid to late season"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Whitefly",
+          "type": "Insect",
+          "symptoms": [
+            "Honeydew and sooty mold",
+            "Yellowing of leaves",
+            "Virus transmission"
+          ],
+          "favorable_conditions": {
+            "temperature": "28-35°C",
+            "humidity": "Low",
+            "conditions": "Dry spells"
+          },
+          "risk_level": "Moderate"
+        }
+      ]
+    },
+    "groundnut": {
+      "diseases": [
+        {
+          "name": "Late Leaf Spot",
+          "type": "Fungal",
+          "causal_agent": "Phaeoisariopsis personata",
+          "symptoms": [
+            "Dark brown to black spots on leaves",
+            "Spots on upper surface only",
+            "Defoliation"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": ">90%",
+            "rainfall": "High humidity, wet leaves"
+          },
+          "risk_level": "Very High"
+        },
+        {
+          "name": "Early Leaf Spot",
+          "type": "Fungal",
+          "causal_agent": "Cercospora arachidicola",
+          "symptoms": [
+            "Brown spots with yellow halos",
+            "Spots on both leaf surfaces",
+            "Premature defoliation"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": ">90%",
+            "rainfall": "Wet weather"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Rust",
+          "type": "Fungal",
+          "causal_agent": "Puccinia arachidis",
+          "symptoms": [
+            "Orange-red pustules on lower leaf surface",
+            "Pustules on stems and pegs",
+            "Defoliation"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-25°C",
+            "humidity": "High",
+            "rainfall": "Dew, light rain"
+          },
+          "risk_level": "Moderate to High"
+        },
+        {
+          "name": "Stem Rot",
+          "type": "Fungal",
+          "causal_agent": "Sclerotium rolfsii",
+          "symptoms": [
+            "Wilting of branches",
+            "White mycelial growth at base",
+            "Brown sclerotia (mustard seeds)"
+          ],
+          "favorable_conditions": {
+            "temperature": "30-35°C",
+            "humidity": "High",
+            "conditions": "Waterlogging, organic matter"
+          },
+          "risk_level": "High"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Leaf Miner",
+          "type": "Insect",
+          "symptoms": [
+            "Serpentine mines in leaves",
+            "Leaves turn brown and dry",
+            "Reduced photosynthesis"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Early crop stage"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Spodoptera (Tobacco Caterpillar)",
+          "type": "Insect",
+          "symptoms": [
+            "Skeletonization of leaves",
+            "Complete defoliation",
+            "Gregarious feeding"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Vegetative stage"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Aphids",
+          "type": "Insect",
+          "symptoms": [
+            "Colonies on underside of leaves",
+            "Leaf curling",
+            "Virus transmission (PBND, GSND)"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-25°C",
+            "humidity": "Moderate",
+            "conditions": "Cool, cloudy"
+          },
+          "risk_level": "Moderate"
+        }
+      ]
+    },
+    "soybean": {
+      "diseases": [
+        {
+          "name": "Yellow Mosaic Virus",
+          "type": "Viral",
+          "causal_agent": "Mungbean yellow mosaic virus (MYMV)",
+          "symptoms": [
+            "Yellow mosaic/mottling on leaves",
+            "Stunted growth",
+            "Reduced pod set"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "vector": "Whitefly (Bemisia tabaci)",
+            "conditions": "Early infection severe"
+          },
+          "risk_level": "Very High"
+        },
+        {
+          "name": "Rhizoctonia Root Rot",
+          "type": "Fungal",
+          "causal_agent": "Rhizoctonia solani",
+          "symptoms": [
+            "Reddish-brown lesions on hypocotyl",
+            "Seedling damping-off",
+            "Stunted plants"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "conditions": "Wet soils, poor drainage"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Bacterial Pustule",
+          "type": "Bacterial",
+          "causal_agent": "Xanthomonas axonopodis pv. glycines",
+          "symptoms": [
+            "Small raised pustules on leaves",
+            "Yellow halos around pustules",
+            "Premature defoliation"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "High",
+            "rainfall": "Wind-driven rain"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Anthracnose",
+          "type": "Fungal",
+          "causal_agent": "Colletotrichum truncatum",
+          "symptoms": [
+            "Dark brown lesions on stems/pods",
+            "Black acervuli in lesions",
+            "Seed infection"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": ">90%",
+            "rainfall": "Wet weather at maturity"
+          },
+          "risk_level": "Moderate"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Girdle Beetle",
+          "type": "Insect",
+          "symptoms": [
+            "Girdling of stem at base",
+            "Plant lodging",
+            "Grub feeds inside stem"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Vegetative stage"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Semilooper",
+          "type": "Insect",
+          "symptoms": [
+            "Defoliation of leaves",
+            "Looping movement",
+            "Irregular holes"
+          ],
+          "favorable_conditions": {
+            "temperature": "25-30°C",
+            "humidity": "Moderate",
+            "conditions": "Vegetative to flowering"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Whitefly",
+          "type": "Insect",
+          "symptoms": [
+            "Yellowing and curling",
+            "Honeydew and sooty mold",
+            "Virus vector (YMV)"
+          ],
+          "favorable_conditions": {
+            "temperature": "28-35°C",
+            "humidity": "Low",
+            "conditions": "Dry weather"
+          },
+          "risk_level": "High (vector)"
+        }
+      ]
+    },
+    "mustard": {
+      "diseases": [
+        {
+          "name": "Alternaria Blight",
+          "type": "Fungal",
+          "causal_agent": "Alternaria brassicae / A. brassicicola",
+          "symptoms": [
+            "Concentric rings on leaves (target spots)",
+            "Dark lesions on pods",
+            "Seed infection"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-25°C",
+            "humidity": ">85%",
+            "rainfall": "Rain at flowering/podding"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "White Rust",
+          "type": "Fungal",
+          "causal_agent": "Albugo candida",
+          "symptoms": [
+            "White pustules on lower leaf surface",
+            "Swollen, distorted flowers (stagheads)",
+            "Systemic infection"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-20°C",
+            "humidity": ">90%",
+            "rainfall": "Cool, wet weather"
+          },
+          "risk_level": "High"
+        },
+        {
+          "name": "Downy Mildew",
+          "type": "Fungal",
+          "causal_agent": "Peronospora parasitica",
+          "symptoms": [
+            "Yellow patches on upper leaf surface",
+            "White downy growth below",
+            "Stunted, distorted plants"
+          ],
+          "favorable_conditions": {
+            "temperature": "10-15°C",
+            "humidity": ">90%",
+            "rainfall": "Cool, moist"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Sclerotinia Rot",
+          "type": "Fungal",
+          "causal_agent": "Sclerotinia sclerotiorum",
+          "symptoms": [
+            "Water-soaked lesions on stems",
+            "White cottony mycelium",
+            "Black sclerotia in pith"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-20°C",
+            "humidity": ">90%",
+            "conditions": "Dense canopy, high moisture"
+          },
+          "risk_level": "Moderate"
+        }
+      ],
+      "pests": [
+        {
+          "name": "Mustard Aphid",
+          "type": "Insect",
+          "symptoms": [
+            "Colonies on leaves, stems, pods",
+            "Honeydew and sooty mold",
+            "Stunted growth, poor seed set"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-20°C",
+            "humidity": "Moderate",
+            "conditions": "Cool, cloudy, flowering stage"
+          },
+          "risk_level": "Very High"
+        },
+        {
+          "name": "Painted Bug",
+          "type": "Insect",
+          "symptoms": [
+            "Sap sucking from pods",
+            "Shrivelled seeds",
+            "Bad odor"
+          ],
+          "favorable_conditions": {
+            "temperature": "20-25°C",
+            "humidity": "Moderate",
+            "conditions": "Pod maturity stage"
+          },
+          "risk_level": "Moderate"
+        },
+        {
+          "name": "Sawfly",
+          "type": "Insect",
+          "symptoms": [
+            "Larvae feed on leaves",
+            "Skeletonization",
+            "Premature defoliation"
+          ],
+          "favorable_conditions": {
+            "temperature": "15-20°C",
+            "humidity": "Moderate",
+            "conditions": "Vegetative stage"
+          },
+          "risk_level": "Moderate"
+        }
+      ]
+    }
+  },
+  "ipm_principles": [
+    "Monitor pest and disease levels regularly using traps and field scouting",
+    "Use economic threshold levels (ETL) for decision making",
+    "Prefer cultural and mechanical methods before chemical intervention",
+    "Use resistant/tolerant varieties",
+    "Practice crop rotation and intercropping",
+    "Conserve natural enemies (predators, parasitoids)",
+    "Use biopesticides and botanical pesticides when possible",
+    "Apply chemicals judiciously at recommended doses and timing",
+    "Rotate insecticide/fungicide modes of action to prevent resistance",
+    "Follow pre-harvest intervals (PHI) strictly"
+  ],
+  "biopesticides": {
+    "bacillus_thuringiensis": {
+      "target": "Lepidopteran pests (borers, caterpillars)",
+      "application": "1-2 kg/ha, evening hours",
+      "crops": "Cotton, vegetables, pulses, rice"
+    },
+    "nuclear_polyhedrosis_virus": {
+      "target": "Helicoverpa, Spodoptera",
+      "application": "250-500 LE/ha",
+      "crops": "Cotton, pulses, vegetables"
+    },
+    "neem_based": {
+      "target": "Aphids, whiteflies, caterpillars, mites",
+      "application": "3-5 ml/L (neem oil) or 5% neem seed kernel extract",
+      "crops": "All crops"
+    },
+    "trichoderma": {
+      "target": "Soil-borne fungi (Fusarium, Rhizoctonia, Sclerotium)",
+      "application": "4-8 kg/ha soil application or seed treatment 4-10 g/kg",
+      "crops": "All crops"
+    },
+    "pseudomonas_fluorescens": {
+      "target": "Bacterial and fungal diseases",
+      "application": "Seed treatment 10 g/kg, foliar 10 g/L",
+      "crops": "Rice, pulses, vegetables"
+    },
+    "beauveria_bassiana": {
+      "target": "Whiteflies, aphids, thrips, borers",
+      "application": "2-4 kg/ha or 5 g/L foliar",
+      "crops": "Cotton, vegetables, pulses"
+    },
+    "metarhizium_anisopliae": {
+      "target": "Root grubs, termites, white grubs",
+      "application": "4-8 kg/ha soil application",
+      "crops": "Sugarcane, groundnut, cereals"
+    }
+  }
+}

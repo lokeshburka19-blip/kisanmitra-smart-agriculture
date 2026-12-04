@@ -1,0 +1,635 @@
+[
+  {
+    "name": "Kurnool",
+    "state": "Andhra Pradesh",
+    "district": "Kurnool",
+    "town_or_village": "Kurnool",
+    "pincode": "518001",
+    "address": "AMC Market Yard, Bellary Road, Kurnool, Andhra Pradesh 518001",
+    "latitude": 15.822,
+    "longitude": 78.029,
+    "market_type": "Agricultural Market Committee (AMC)",
+    "contact_phone": "08518-220145",
+    "commodities": {
+      "groundnut": 5850,
+      "cotton": 6550,
+      "maize": 2180,
+      "rice": 2520,
+      "chickpea": 5500,
+      "pigeonpeas": 7100
+    }
+  },
+  {
+    "name": "Adoni Cotton & Groundnut Yard",
+    "state": "Andhra Pradesh",
+    "district": "Kurnool",
+    "town_or_village": "Adoni",
+    "pincode": "518301",
+    "address": "APMC Market Yard, Yemmiganur Road, Adoni, Andhra Pradesh 518301",
+    "latitude": 15.631,
+    "longitude": 77.279,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "08512-252310",
+    "commodities": {
+      "groundnut": 6020,
+      "cotton": 6720,
+      "pigeonpeas": 6980,
+      "sorghum": 2450
+    }
+  },
+  {
+    "name": "Guntur Mirchi & Grain Yard",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "town_or_village": "Guntur",
+    "pincode": "522002",
+    "address": "NTR Agricultural Market Yard, Amaravathi Road, Guntur, AP 522002",
+    "latitude": 16.314,
+    "longitude": 80.422,
+    "market_type": "AMC Regulated Mandi",
+    "contact_phone": "0863-2224110",
+    "commodities": {
+      "rice": 2610,
+      "cotton": 6650,
+      "maize": 2250,
+      "blackgram": 7200,
+      "mungbean": 7600
+    }
+  },
+  {
+    "name": "Tenali Grain Mandi",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "town_or_village": "Tenali",
+    "pincode": "522201",
+    "address": "Market Yard Road, Morrispet, Tenali, Andhra Pradesh 522201",
+    "latitude": 16.245,
+    "longitude": 80.642,
+    "market_type": "AMC Regulated Mandi",
+    "contact_phone": "08644-225890",
+    "commodities": {
+      "rice": 2560,
+      "blackgram": 7050,
+      "maize": 2190,
+      "banana": 1850
+    }
+  },
+  {
+    "name": "Vijayawada Gollapudi Market",
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "town_or_village": "Vijayawada",
+    "pincode": "520001",
+    "address": "Gollapudi Agricultural Market Yard, NH-65, Vijayawada, AP 521225",
+    "latitude": 16.537,
+    "longitude": 80.586,
+    "market_type": "AMC Regulated Mandi",
+    "contact_phone": "0866-2412390",
+    "commodities": {
+      "rice": 2640,
+      "mango": 4200,
+      "banana": 1950,
+      "blackgram": 7150,
+      "cotton": 6500
+    }
+  },
+  {
+    "name": "Rajahmundry Agri Market",
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "town_or_village": "Rajahmundry",
+    "pincode": "533101",
+    "address": "Lalacheruvu Market Yard, Rajamahendravaram, AP 533106",
+    "latitude": 17.022,
+    "longitude": 81.811,
+    "market_type": "AMC Regulated Mandi",
+    "contact_phone": "0883-2441280",
+    "commodities": {
+      "rice": 2590,
+      "coconut": 3100,
+      "banana": 1900,
+      "mango": 4100
+    }
+  },
+  {
+    "name": "Anantapur Groundnut Market",
+    "state": "Andhra Pradesh",
+    "district": "Anantapur",
+    "town_or_village": "Anantapur",
+    "pincode": "515001",
+    "address": "Regulated Market Yard, Bellary Bypass, Anantapur, AP 515004",
+    "latitude": 14.691,
+    "longitude": 77.59,
+    "market_type": "AMC Regulated Mandi",
+    "contact_phone": "08554-240221",
+    "commodities": {
+      "groundnut": 5920,
+      "pigeonpeas": 7020,
+      "watermelon": 1250,
+      "muskmelon": 1650
+    }
+  },
+  {
+    "name": "Warangal Enumamula Mandi",
+    "state": "Telangana",
+    "district": "Warangal",
+    "town_or_village": "Warangal",
+    "pincode": "506002",
+    "address": "Enumamula Agricultural Market Yard, Warangal, Telangana 506006",
+    "latitude": 17.988,
+    "longitude": 79.622,
+    "market_type": "Telangana Market Committee",
+    "contact_phone": "0870-2441920",
+    "commodities": {
+      "cotton": 6800,
+      "rice": 2540,
+      "maize": 2220,
+      "pigeonpeas": 7150,
+      "mungbean": 7550
+    }
+  },
+  {
+    "name": "Nizamabad Shraddhanand Gunj",
+    "state": "Telangana",
+    "district": "Nizamabad",
+    "town_or_village": "Nizamabad",
+    "pincode": "503001",
+    "address": "Shraddhanand Gunj Market Yard, Nizamabad, Telangana 503001",
+    "latitude": 18.671,
+    "longitude": 78.098,
+    "market_type": "Telangana Market Committee",
+    "contact_phone": "08462-221450",
+    "commodities": {
+      "maize": 2280,
+      "rice": 2510,
+      "soybean": 4850,
+      "chickpea": 5520
+    }
+  },
+  {
+    "name": "Karimnagar Grain Market",
+    "state": "Telangana",
+    "district": "Karimnagar",
+    "town_or_village": "Karimnagar",
+    "pincode": "505001",
+    "address": "Agricultural Market Committee Yard, Bypass Road, Karimnagar 505001",
+    "latitude": 18.431,
+    "longitude": 79.139,
+    "market_type": "Telangana Market Committee",
+    "contact_phone": "0878-2243110",
+    "commodities": {
+      "rice": 2530,
+      "cotton": 6680,
+      "maize": 2210,
+      "groundnut": 5780
+    }
+  },
+  {
+    "name": "Khammam Agri Mandi",
+    "state": "Telangana",
+    "district": "Khammam",
+    "town_or_village": "Khammam",
+    "pincode": "507001",
+    "address": "Wyra Road Market Yard, Khammam, Telangana 507002",
+    "latitude": 17.243,
+    "longitude": 80.161,
+    "market_type": "Telangana Market Committee",
+    "contact_phone": "08742-228710",
+    "commodities": {
+      "cotton": 6740,
+      "rice": 2570,
+      "mungbean": 7480,
+      "maize": 2200
+    }
+  },
+  {
+    "name": "Pune",
+    "state": "Maharashtra",
+    "district": "Pune",
+    "town_or_village": "Pune",
+    "pincode": "411037",
+    "address": "Shri Chhatrapati Shivaji Market Yard, Gultekdi, Pune 411037",
+    "latitude": 18.4876,
+    "longitude": 73.8689,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "020-24262135",
+    "commodities": {
+      "maize": 2210,
+      "pigeonpeas": 7180,
+      "chickpea": 5490,
+      "grapes": 5200,
+      "pomegranate": 8500
+    }
+  },
+  {
+    "name": "Baramati APMC",
+    "state": "Maharashtra",
+    "district": "Pune",
+    "town_or_village": "Baramati",
+    "pincode": "413102",
+    "address": "APMC Main Yard, Bhigwan Road, Baramati, Pune 413102",
+    "latitude": 18.155,
+    "longitude": 74.581,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "02112-222340",
+    "commodities": {
+      "sugarcane": 365,
+      "wheat": 2520,
+      "maize": 2160,
+      "pomegranate": 8700,
+      "chickpea": 5420
+    }
+  },
+  {
+    "name": "Nagpur",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "town_or_village": "Nagpur",
+    "pincode": "440001",
+    "address": "Kalamna APMC Market Yard, Kamptee Road, Nagpur 440035",
+    "latitude": 21.168,
+    "longitude": 79.152,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "0712-2680234",
+    "commodities": {
+      "cotton": 6580,
+      "orange": 3600,
+      "soybean": 4790,
+      "pigeonpeas": 7040,
+      "wheat": 2480
+    }
+  },
+  {
+    "name": "Ahmednagar",
+    "state": "Maharashtra",
+    "district": "Ahmednagar",
+    "town_or_village": "Ahmednagar",
+    "pincode": "414001",
+    "address": "Nepti Market Yard, Kalyan Road, Ahmednagar 414001",
+    "latitude": 19.092,
+    "longitude": 74.715,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "0241-2321980",
+    "commodities": {
+      "chickpea": 5510,
+      "pigeonpeas": 6990,
+      "pomegranate": 8400,
+      "sorghum": 2480
+    }
+  },
+  {
+    "name": "Kolhapur",
+    "state": "Maharashtra",
+    "district": "Kolhapur",
+    "town_or_village": "Kolhapur",
+    "pincode": "416001",
+    "address": "Shahu Market Yard, Pune-Bangalore Highway, Kolhapur 416005",
+    "latitude": 16.709,
+    "longitude": 74.261,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "0231-2651200",
+    "commodities": {
+      "sugarcane": 370,
+      "groundnut": 5790,
+      "rice": 2580,
+      "soybean": 4750
+    }
+  },
+  {
+    "name": "Washim",
+    "state": "Maharashtra",
+    "district": "Washim",
+    "town_or_village": "Washim",
+    "pincode": "444505",
+    "address": "Krishi Utpanna Bazar Samiti, Risod Road, Washim 444505",
+    "latitude": 20.109,
+    "longitude": 77.129,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "07252-232150",
+    "commodities": {
+      "soybean": 4890,
+      "cotton": 6490,
+      "chickpea": 5460,
+      "pigeonpeas": 7010
+    }
+  },
+  {
+    "name": "Bangalore",
+    "state": "Karnataka",
+    "district": "Bangalore",
+    "town_or_village": "Yeshwanthpur",
+    "pincode": "560022",
+    "address": "APMC Yard, Yeshwanthpur, Bengaluru, Karnataka 560022",
+    "latitude": 13.0285,
+    "longitude": 77.5409,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "080-23371250",
+    "commodities": {
+      "maize": 2230,
+      "rice": 2650,
+      "ragi": 3400,
+      "watermelon": 1300,
+      "mango": 4500
+    }
+  },
+  {
+    "name": "Gulbarga",
+    "state": "Karnataka",
+    "district": "Gulbarga",
+    "town_or_village": "Kalaburagi",
+    "pincode": "585101",
+    "address": "Nehru Gunj APMC Yard, Kalaburagi, Karnataka 585104",
+    "latitude": 17.341,
+    "longitude": 76.842,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "08472-220450",
+    "commodities": {
+      "pigeonpeas": 7250,
+      "chickpea": 5540,
+      "cotton": 6520,
+      "sorghum": 2510
+    }
+  },
+  {
+    "name": "Mysuru Bandipalya APMC",
+    "state": "Karnataka",
+    "district": "Mysore",
+    "town_or_village": "Mysuru",
+    "pincode": "570001",
+    "address": "Bandipalya APMC Yard, Nanjangud Road, Mysuru 570025",
+    "latitude": 12.248,
+    "longitude": 76.649,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "0821-2484120",
+    "commodities": {
+      "rice": 2600,
+      "maize": 2180,
+      "banana": 1950,
+      "coconut": 3050
+    }
+  },
+  {
+    "name": "Khanna",
+    "state": "Punjab",
+    "district": "Ludhiana",
+    "town_or_village": "Khanna",
+    "pincode": "141401",
+    "address": "Asia's Largest Grain Market, GT Road, Khanna, Punjab 141401",
+    "latitude": 30.7071,
+    "longitude": 76.2167,
+    "market_type": "Punjab Mandi Board",
+    "contact_phone": "01628-226140",
+    "commodities": {
+      "rice": 2450,
+      "wheat": 2580,
+      "maize": 2150,
+      "cotton": 6420
+    }
+  },
+  {
+    "name": "Jagraon Grain Mandi",
+    "state": "Punjab",
+    "district": "Ludhiana",
+    "town_or_village": "Jagraon",
+    "pincode": "142026",
+    "address": "New Grain Market, Tehsil Road, Jagraon, Ludhiana 142026",
+    "latitude": 30.785,
+    "longitude": 75.475,
+    "market_type": "Punjab Mandi Board",
+    "contact_phone": "01624-223190",
+    "commodities": {
+      "wheat": 2560,
+      "rice": 2430,
+      "maize": 2120
+    }
+  },
+  {
+    "name": "Amritsar",
+    "state": "Punjab",
+    "district": "Amritsar",
+    "town_or_village": "Amritsar",
+    "pincode": "143001",
+    "address": "Bhagtanwala New Grain Market, Amritsar, Punjab 143001",
+    "latitude": 31.613,
+    "longitude": 74.881,
+    "market_type": "Punjab Mandi Board",
+    "contact_phone": "0183-2421200",
+    "commodities": {
+      "wheat": 2590,
+      "rice": 2480,
+      "mustard": 5650
+    }
+  },
+  {
+    "name": "Meerut",
+    "state": "Uttar Pradesh",
+    "district": "Meerut",
+    "town_or_village": "Meerut",
+    "pincode": "250002",
+    "address": "Naveen Mandi Sthal, Delhi Road, Meerut, UP 250002",
+    "latitude": 28.952,
+    "longitude": 77.675,
+    "market_type": "UP Mandi Parishad",
+    "contact_phone": "0121-2512040",
+    "commodities": {
+      "wheat": 2510,
+      "sugarcane": 380,
+      "rice": 2420,
+      "mustard": 5620
+    }
+  },
+  {
+    "name": "Kanpur",
+    "state": "Uttar Pradesh",
+    "district": "Kanpur",
+    "town_or_village": "Kanpur",
+    "pincode": "208001",
+    "address": "Naubasta Galla Mandi, Hamirpur Road, Kanpur, UP 208021",
+    "latitude": 26.395,
+    "longitude": 80.312,
+    "market_type": "UP Mandi Parishad",
+    "contact_phone": "0512-2621300",
+    "commodities": {
+      "rice": 2490,
+      "wheat": 2480,
+      "lentil": 6200,
+      "chickpea": 5450
+    }
+  },
+  {
+    "name": "Agra",
+    "state": "Uttar Pradesh",
+    "district": "Agra",
+    "town_or_village": "Agra",
+    "pincode": "282001",
+    "address": "Galana Naveen Mandi Samiti, Firozabad Road, Agra, UP 282006",
+    "latitude": 27.194,
+    "longitude": 78.061,
+    "market_type": "UP Mandi Parishad",
+    "contact_phone": "0562-2281090",
+    "commodities": {
+      "mustard": 5740,
+      "wheat": 2470,
+      "pearl_millet": 2350
+    }
+  },
+  {
+    "name": "Indore",
+    "state": "Madhya Pradesh",
+    "district": "Indore",
+    "town_or_village": "Indore",
+    "pincode": "452001",
+    "address": "Devi Ahilyabai Holkar Krishi Upaj Mandi, Chhawani, Indore 452001",
+    "latitude": 22.707,
+    "longitude": 75.875,
+    "market_type": "MP Krishi Upaj Mandi",
+    "contact_phone": "0731-2462110",
+    "commodities": {
+      "wheat": 2540,
+      "soybean": 4880,
+      "chickpea": 5560,
+      "maize": 2190
+    }
+  },
+  {
+    "name": "Ujjain",
+    "state": "Madhya Pradesh",
+    "district": "Ujjain",
+    "town_or_village": "Ujjain",
+    "pincode": "456001",
+    "address": "Chimanganj Krishi Upaj Mandi, Agar Road, Ujjain, MP 456006",
+    "latitude": 23.199,
+    "longitude": 75.792,
+    "market_type": "MP Krishi Upaj Mandi",
+    "contact_phone": "0734-2550140",
+    "commodities": {
+      "soybean": 4950,
+      "wheat": 2510,
+      "chickpea": 5490
+    }
+  },
+  {
+    "name": "Sehore",
+    "state": "Madhya Pradesh",
+    "district": "Sehore",
+    "town_or_village": "Sehore",
+    "pincode": "466001",
+    "address": "Krishi Upaj Mandi Samiti, Bhopal Naka, Sehore, MP 466001",
+    "latitude": 23.204,
+    "longitude": 77.09,
+    "market_type": "MP Krishi Upaj Mandi",
+    "contact_phone": "07562-224180",
+    "commodities": {
+      "chickpea": 5620,
+      "wheat": 2650,
+      "soybean": 4820
+    }
+  },
+  {
+    "name": "Ahmedabad",
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "town_or_village": "Ahmedabad",
+    "pincode": "380001",
+    "address": "APMC Sardar Patel Market Yard, Vasna, Ahmedabad 380007",
+    "latitude": 22.999,
+    "longitude": 72.548,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "079-26604120",
+    "commodities": {
+      "cotton": 6680,
+      "wheat": 2530,
+      "groundnut": 5840,
+      "mustard": 5690
+    }
+  },
+  {
+    "name": "Junagadh",
+    "state": "Gujarat",
+    "district": "Junagadh",
+    "town_or_village": "Junagadh",
+    "pincode": "362001",
+    "address": "APMC Market Yard, Dolatpara, Junagadh, Gujarat 362003",
+    "latitude": 21.541,
+    "longitude": 70.464,
+    "market_type": "APMC Regulated Mandi",
+    "contact_phone": "0285-2660310",
+    "commodities": {
+      "groundnut": 6120,
+      "cotton": 6610,
+      "mango": 4600,
+      "chickpea": 5480
+    }
+  },
+  {
+    "name": "Bardhaman",
+    "state": "West Bengal",
+    "district": "Bardhaman",
+    "town_or_village": "Bardhaman",
+    "pincode": "713101",
+    "address": "Krishak Bazar Regulated Market, GT Road, Bardhaman 713103",
+    "latitude": 23.241,
+    "longitude": 87.849,
+    "market_type": "WB Regulated Market",
+    "contact_phone": "0342-2541120",
+    "commodities": {
+      "rice": 2620,
+      "jute": 4950,
+      "mustard": 5610,
+      "watermelon": 1350
+    }
+  },
+  {
+    "name": "Alwar",
+    "state": "Rajasthan",
+    "district": "Alwar",
+    "town_or_village": "Alwar",
+    "pincode": "301001",
+    "address": "Krishi Upaj Mandi Samiti, Itarana Road, Alwar 301001",
+    "latitude": 27.542,
+    "longitude": 76.649,
+    "market_type": "Rajasthan Krishi Upaj Mandi",
+    "contact_phone": "0144-2332190",
+    "commodities": {
+      "mustard": 5920,
+      "wheat": 2490,
+      "pearl_millet": 2380,
+      "chickpea": 5510
+    }
+  },
+  {
+    "name": "Thanjavur Regulated Market",
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "town_or_village": "Thanjavur",
+    "pincode": "613001",
+    "address": "Regulated Market Yard, Trichy Road, Thanjavur 613007",
+    "latitude": 10.779,
+    "longitude": 79.119,
+    "market_type": "TN Regulated Market",
+    "contact_phone": "04362-231420",
+    "commodities": {
+      "rice": 2660,
+      "blackgram": 7250,
+      "coconut": 3180,
+      "banana": 1920
+    }
+  },
+  {
+    "name": "Karnal New Grain Market",
+    "state": "Haryana",
+    "district": "Karnal",
+    "town_or_village": "Karnal",
+    "pincode": "132001",
+    "address": "New Anaj Mandi, GT Road, Karnal, Haryana 132001",
+    "latitude": 29.692,
+    "longitude": 76.982,
+    "market_type": "HSAMB Grain Mandi",
+    "contact_phone": "0184-2261450",
+    "commodities": {
+      "rice": 2580,
+      "wheat": 2570,
+      "mustard": 5720
+    }
+  }
+]

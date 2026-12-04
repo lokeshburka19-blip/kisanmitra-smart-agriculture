@@ -1,0 +1,1190 @@
+{
+  "rice": {
+    "display_name": "Rice (Paddy / Dhan / వరి)",
+    "category": "Cereal",
+    "suitable_soils": [
+      "alluvial",
+      "clayey",
+      "loamy"
+    ],
+    "ideal_n": [
+      80,
+      140
+    ],
+    "ideal_p": [
+      35,
+      65
+    ],
+    "ideal_k": [
+      35,
+      65
+    ],
+    "ideal_ph": [
+      5.5,
+      7.0
+    ],
+    "expected_yield_kg_per_ha": [
+      4000,
+      5500
+    ],
+    "typical_cost_per_ha_inr": 34000,
+    "indicative_price_per_quintal": 2500,
+    "summary": "Best suited for fields that hold water well, with warm temperatures and monsoon rains or canal/borewell irrigation.",
+    "key_risks": [
+      "High water requirement; dry spells at flowering cut yield sharply.",
+      "Humid weather increases Blast and Brown Planthopper risk.",
+      "Price may dip right after peak Kharif harvest if sold immediately."
+    ],
+    "farmer_tips": [
+      "Maintain 2-5 cm standing water during early growth; drain before harvest.",
+      "Use neem-coated urea in 3 split doses to save cost and reduce pests."
+    ]
+  },
+  "wheat": {
+    "display_name": "Wheat (Gehu / గోధుమ)",
+    "category": "Cereal",
+    "suitable_soils": [
+      "alluvial",
+      "loamy",
+      "black"
+    ],
+    "ideal_n": [
+      90,
+      150
+    ],
+    "ideal_p": [
+      45,
+      75
+    ],
+    "ideal_k": [
+      30,
+      60
+    ],
+    "ideal_ph": [
+      6.0,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      3500,
+      4800
+    ],
+    "typical_cost_per_ha_inr": 28000,
+    "indicative_price_per_quintal": 2520,
+    "summary": "Cool-season Rabi crop that grows best in well-drained loamy or alluvial soil with 4-6 timely irrigations.",
+    "key_risks": [
+      "Unseasonal heat in Feb-March can shrivel grains.",
+      "Yellow/Brown Rust risk in humid winters.",
+      "Lodging risk if heavy wind follows late irrigation."
+    ],
+    "farmer_tips": [
+      "Crown root initiation (20-25 days after sowing) is the most important irrigation.",
+      "Sow on time (November) to avoid March heat stress."
+    ]
+  },
+  "maize": {
+    "display_name": "Maize (Makka / మొక్కజొన్న)",
+    "category": "Cereal",
+    "suitable_soils": [
+      "loamy",
+      "alluvial",
+      "red",
+      "black"
+    ],
+    "ideal_n": [
+      100,
+      170
+    ],
+    "ideal_p": [
+      40,
+      75
+    ],
+    "ideal_k": [
+      40,
+      75
+    ],
+    "ideal_ph": [
+      5.8,
+      7.2
+    ],
+    "expected_yield_kg_per_ha": [
+      4200,
+      6000
+    ],
+    "typical_cost_per_ha_inr": 28000,
+    "indicative_price_per_quintal": 2200,
+    "summary": "Versatile Kharif/Rabi crop with strong demand from poultry and starch industries. Needs good drainage—avoid waterlogging.",
+    "key_risks": [
+      "Fall Armyworm attack in early vegetative stage.",
+      "Stagnant water in field severely damages roots.",
+      "Moisture at harvest can cause cob rot and price deductions."
+    ],
+    "farmer_tips": [
+      "Make ridges and furrows so excess rainwater drains quickly.",
+      "Check whorl leaves weekly for Fall Armyworm signs."
+    ]
+  },
+  "cotton": {
+    "display_name": "Cotton (Kapas / పత్తి)",
+    "category": "Fibre / Cash Crop",
+    "suitable_soils": [
+      "black",
+      "loamy",
+      "alluvial"
+    ],
+    "ideal_n": [
+      80,
+      140
+    ],
+    "ideal_p": [
+      40,
+      70
+    ],
+    "ideal_k": [
+      40,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      8.0
+    ],
+    "expected_yield_kg_per_ha": [
+      1400,
+      2200
+    ],
+    "typical_cost_per_ha_inr": 48000,
+    "indicative_price_per_quintal": 6600,
+    "summary": "Major cash crop ideal for deep black cotton soils (Regur) with warm climate and dry weather during boll opening.",
+    "key_risks": [
+      "Pink Bollworm and whitefly can heavily reduce yield and lint quality.",
+      "Higher upfront seed, labour, and plant protection expense.",
+      "Late October rains spoil open cotton bolls."
+    ],
+    "farmer_tips": [
+      "Install pheromone traps at 45 days to detect Pink Bollworm early.",
+      "Pick clean dry cotton separately from stained bolls for better mandi rates."
+    ]
+  },
+  "chickpea": {
+    "display_name": "Chickpea / Bengal Gram (Chana / శనగలు)",
+    "category": "Pulse",
+    "suitable_soils": [
+      "black",
+      "loamy",
+      "alluvial"
+    ],
+    "ideal_n": [
+      15,
+      45
+    ],
+    "ideal_p": [
+      35,
+      65
+    ],
+    "ideal_k": [
+      20,
+      50
+    ],
+    "ideal_ph": [
+      6.0,
+      7.8
+    ],
+    "expected_yield_kg_per_ha": [
+      1000,
+      1600
+    ],
+    "typical_cost_per_ha_inr": 19500,
+    "indicative_price_per_quintal": 5500,
+    "summary": "Low-water Rabi pulse crop that enriches soil nitrogen naturally and gives good returns on residual moisture.",
+    "key_risks": [
+      "Wilt disease in poorly drained soils.",
+      "Pod borer attack during flowering and podding.",
+      "Frost or sudden rain during flowering drops yields."
+    ],
+    "farmer_tips": [
+      "Treat seed with Rhizobium + Trichoderma before sowing.",
+      "Avoid over-irrigation; one light watering at pre-flowering is usually enough."
+    ]
+  },
+  "pigeonpeas": {
+    "display_name": "Pigeonpea / Red Gram (Tur / Arhar / కందులు)",
+    "category": "Pulse",
+    "suitable_soils": [
+      "black",
+      "red",
+      "loamy"
+    ],
+    "ideal_n": [
+      15,
+      45
+    ],
+    "ideal_p": [
+      35,
+      65
+    ],
+    "ideal_k": [
+      20,
+      50
+    ],
+    "ideal_ph": [
+      6.0,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      900,
+      1500
+    ],
+    "typical_cost_per_ha_inr": 18500,
+    "indicative_price_per_quintal": 7100,
+    "summary": "Deep-rooted drought-tolerant Kharif pulse crop, widely intercropped with soybean, cotton, or groundnut.",
+    "key_risks": [
+      "Pod borer and pod fly during reproductive stage.",
+      "Wilt and sterility mosaic in continuous pigeonpea fields.",
+      "Long crop duration (150-180 days) exposes it to late-season dry spells."
+    ],
+    "farmer_tips": [
+      "Intercrop with short-duration mungbean/soybean to earn mid-season income.",
+      "Install bird perches and pheromone traps at flowering."
+    ]
+  },
+  "groundnut": {
+    "display_name": "Groundnut (Moongfali / వేరుశనగ)",
+    "category": "Oilseed",
+    "suitable_soils": [
+      "sandy",
+      "red",
+      "loamy"
+    ],
+    "ideal_n": [
+      15,
+      45
+    ],
+    "ideal_p": [
+      35,
+      65
+    ],
+    "ideal_k": [
+      25,
+      55
+    ],
+    "ideal_ph": [
+      6.0,
+      7.2
+    ],
+    "expected_yield_kg_per_ha": [
+      1600,
+      2400
+    ],
+    "typical_cost_per_ha_inr": 33000,
+    "indicative_price_per_quintal": 5850,
+    "summary": "Oilseed crop best suited to loose sandy-loam or red soils so pegs can enter the soil easily to form pods.",
+    "key_risks": [
+      "Calcium deficiency causes empty pods (pops).",
+      "Tikka leaf spot and stem rot in humid conditions.",
+      "Aflatoxin risk if pods are stored damp."
+    ],
+    "farmer_tips": [
+      "Apply Gypsum at 400-500 kg/ha during flowering/pegging for fuller pods.",
+      "Dry harvested pods thoroughly to below 8% moisture before selling."
+    ]
+  },
+  "soybean": {
+    "display_name": "Soybean (Soya / సోయాబీన్)",
+    "category": "Oilseed",
+    "suitable_soils": [
+      "black",
+      "loamy"
+    ],
+    "ideal_n": [
+      15,
+      45
+    ],
+    "ideal_p": [
+      45,
+      80
+    ],
+    "ideal_k": [
+      30,
+      60
+    ],
+    "ideal_ph": [
+      6.0,
+      7.2
+    ],
+    "expected_yield_kg_per_ha": [
+      1400,
+      2200
+    ],
+    "typical_cost_per_ha_inr": 22000,
+    "indicative_price_per_quintal": 4850,
+    "summary": "Short-duration Kharif oilseed (95-105 days) suited to black soils of Central & Western India, allowing timely Rabi sowing after harvest.",
+    "key_risks": [
+      "Dry spell during pod-filling sharply lowers seed weight.",
+      "Girdle beetle and Yellow Mosaic Virus.",
+      "Harvest delay causes pod shattering in the field."
+    ],
+    "farmer_tips": [
+      "Use Rhizobium culture to save nitrogen fertilizer.",
+      "Harvest promptly when 90% of pods turn golden brown."
+    ]
+  },
+  "mustard": {
+    "display_name": "Mustard (Sarson / ఆవాలు)",
+    "category": "Oilseed",
+    "suitable_soils": [
+      "loamy",
+      "alluvial",
+      "sandy"
+    ],
+    "ideal_n": [
+      60,
+      110
+    ],
+    "ideal_p": [
+      30,
+      60
+    ],
+    "ideal_k": [
+      25,
+      55
+    ],
+    "ideal_ph": [
+      6.0,
+      7.8
+    ],
+    "expected_yield_kg_per_ha": [
+      1200,
+      1900
+    ],
+    "typical_cost_per_ha_inr": 19500,
+    "indicative_price_per_quintal": 5700,
+    "summary": "Hardy Rabi oilseed needing minimal water (1-2 irrigations) and giving reliable returns in North and Central India.",
+    "key_risks": [
+      "Aphid (Mahu) infestation during cloudy weather in Jan-Feb.",
+      "Frost damage during flowering.",
+      "Alternaria blight and white rust in high humidity."
+    ],
+    "farmer_tips": [
+      "Include Sulphur (via SSP or Gypsum) to boost oil content and yield.",
+      "Monitor top shoots in January for aphids."
+    ]
+  },
+  "sugarcane": {
+    "display_name": "Sugarcane (Ganna / చెరకు)",
+    "category": "Cash Crop",
+    "suitable_soils": [
+      "alluvial",
+      "loamy",
+      "black"
+    ],
+    "ideal_n": [
+      180,
+      300
+    ],
+    "ideal_p": [
+      70,
+      120
+    ],
+    "ideal_k": [
+      100,
+      180
+    ],
+    "ideal_ph": [
+      6.0,
+      7.8
+    ],
+    "expected_yield_kg_per_ha": [
+      65000,
+      90000
+    ],
+    "typical_cost_per_ha_inr": 100000,
+    "indicative_price_per_quintal": 365,
+    "summary": "Long-duration (10-14 months) high-biomass crop suited to areas with assured irrigation and nearby sugar mills.",
+    "key_risks": [
+      "Very high water, fertilizer, and labour investment.",
+      "Red rot disease and early shoot borer.",
+      "Delayed sugar mill payments can strain cash flow."
+    ],
+    "farmer_tips": [
+      "Use drip irrigation + trash mulching to cut water use by 35-40%.",
+      "Confirm sugar mill registration/FRP procurement before planting."
+    ]
+  },
+  "blackgram": {
+    "display_name": "Blackgram (Urad / మినుములు)",
+    "category": "Pulse",
+    "suitable_soils": [
+      "black",
+      "alluvial",
+      "loamy"
+    ],
+    "ideal_n": [
+      15,
+      40
+    ],
+    "ideal_p": [
+      35,
+      60
+    ],
+    "ideal_k": [
+      20,
+      45
+    ],
+    "ideal_ph": [
+      6.0,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      800,
+      1300
+    ],
+    "typical_cost_per_ha_inr": 16500,
+    "indicative_price_per_quintal": 7150,
+    "summary": "Short-duration (75-90 days) pulse ideal for Kharif or rice-fallow cultivation in Coastal Andhra & Central India.",
+    "key_risks": [
+      "Yellow Mosaic Virus spread by whiteflies.",
+      "Rain at maturity spoils grain colour and lowers market price."
+    ],
+    "farmer_tips": [
+      "Choose YMV-resistant varieties and keep field borders weed-free."
+    ]
+  },
+  "mungbean": {
+    "display_name": "Green Gram / Mungbean (Moong / పెసలు)",
+    "category": "Pulse",
+    "suitable_soils": [
+      "loamy",
+      "alluvial",
+      "sandy",
+      "red"
+    ],
+    "ideal_n": [
+      15,
+      40
+    ],
+    "ideal_p": [
+      35,
+      60
+    ],
+    "ideal_k": [
+      20,
+      45
+    ],
+    "ideal_ph": [
+      6.0,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      750,
+      1250
+    ],
+    "typical_cost_per_ha_inr": 15500,
+    "indicative_price_per_quintal": 7550,
+    "summary": "Fast-maturing (60-75 days) pulse suitable for Kharif and Summer (Zaid) cropping, adding nitrogen for the next crop.",
+    "key_risks": [
+      "Pod shattering if picking is delayed.",
+      "Thrips and whitefly during summer."
+    ],
+    "farmer_tips": [
+      "Grow in Zaid between wheat and paddy to earn bonus income and improve soil."
+    ]
+  },
+  "watermelon": {
+    "display_name": "Watermelon (Tarbooz / పుచ్చకాయ)",
+    "category": "Fruit / Zaid Crop",
+    "suitable_soils": [
+      "sandy",
+      "loamy",
+      "red"
+    ],
+    "ideal_n": [
+      60,
+      100
+    ],
+    "ideal_p": [
+      40,
+      65
+    ],
+    "ideal_k": [
+      60,
+      110
+    ],
+    "ideal_ph": [
+      6.0,
+      7.2
+    ],
+    "expected_yield_kg_per_ha": [
+      25000,
+      35000
+    ],
+    "typical_cost_per_ha_inr": 46000,
+    "indicative_price_per_quintal": 1250,
+    "summary": "Fast-growing summer crop (80-95 days) thriving in warm dry weather with drip irrigation and plastic mulching.",
+    "key_risks": [
+      "Perishable produce—price fluctuates sharply in peak summer.",
+      "Fruit fly and downy mildew attack.",
+      "Excess irrigation during ripening reduces sweetness."
+    ],
+    "farmer_tips": [
+      "Reduce watering 7-10 days before harvest to improve sweetness and shelf life."
+    ]
+  },
+  "muskmelon": {
+    "display_name": "Muskmelon (Kharbooja / కర్బూజ)",
+    "category": "Fruit / Zaid Crop",
+    "suitable_soils": [
+      "sandy",
+      "loamy"
+    ],
+    "ideal_n": [
+      60,
+      100
+    ],
+    "ideal_p": [
+      40,
+      65
+    ],
+    "ideal_k": [
+      60,
+      100
+    ],
+    "ideal_ph": [
+      6.0,
+      7.2
+    ],
+    "expected_yield_kg_per_ha": [
+      18000,
+      26000
+    ],
+    "typical_cost_per_ha_inr": 48000,
+    "indicative_price_per_quintal": 1650,
+    "summary": "High-value summer melon suited to sandy-loam riverbeds and drip-irrigated warm fields.",
+    "key_risks": [
+      "Very short shelf life after ripening.",
+      "Powdery mildew and red pumpkin beetle."
+    ],
+    "farmer_tips": [
+      "Plan transport to nearby urban mandis before harvest day."
+    ]
+  },
+  "banana": {
+    "display_name": "Banana (Kela / అరటి)",
+    "category": "Fruit",
+    "suitable_soils": [
+      "alluvial",
+      "loamy",
+      "clayey"
+    ],
+    "ideal_n": [
+      150,
+      250
+    ],
+    "ideal_p": [
+      60,
+      110
+    ],
+    "ideal_k": [
+      180,
+      300
+    ],
+    "ideal_ph": [
+      6.0,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      40000,
+      60000
+    ],
+    "typical_cost_per_ha_inr": 95000,
+    "indicative_price_per_quintal": 1900,
+    "summary": "Year-round irrigated fruit crop requiring fertile soil, heavy potassium nutrition, and wind protection.",
+    "key_risks": [
+      "Panama wilt and Sigatoka leaf spot.",
+      "High windstorms can topple fruiting plants.",
+      "High initial investment in tissue-culture plants and drip."
+    ],
+    "farmer_tips": [
+      "Prop heavy bunches with bamboo/wooden poles and maintain clean drainage."
+    ]
+  },
+  "mango": {
+    "display_name": "Mango (Aam / మామిడి)",
+    "category": "Orchard Fruit",
+    "suitable_soils": [
+      "loamy",
+      "red",
+      "alluvial",
+      "laterite"
+    ],
+    "ideal_n": [
+      40,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      50,
+      100
+    ],
+    "ideal_ph": [
+      5.5,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      8000,
+      14000
+    ],
+    "typical_cost_per_ha_inr": 45000,
+    "indicative_price_per_quintal": 4200,
+    "summary": "Perennial orchard crop suited to well-drained deep soils with dry weather during flowering.",
+    "key_risks": [
+      "Mango hopper and powdery mildew during flowering.",
+      "Unseasonal hailstorms or high winds drop young fruits.",
+      "Alternate bearing year yield variations."
+    ],
+    "farmer_tips": [
+      "Avoid irrigation during peak flowering unless severe drought; irrigate after fruit set."
+    ]
+  },
+  "coconut": {
+    "display_name": "Coconut (Nariyal / కొబ్బరి)",
+    "category": "Plantation Crop",
+    "suitable_soils": [
+      "alluvial",
+      "laterite",
+      "sandy",
+      "loamy"
+    ],
+    "ideal_n": [
+      40,
+      100
+    ],
+    "ideal_p": [
+      25,
+      60
+    ],
+    "ideal_k": [
+      60,
+      140
+    ],
+    "ideal_ph": [
+      5.5,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      10000,
+      16000
+    ],
+    "typical_cost_per_ha_inr": 42000,
+    "indicative_price_per_quintal": 3100,
+    "summary": "Coastal humid-climate perennial palm suited to Kerala, Coastal Andhra, Tamil Nadu, and Karnataka.",
+    "key_risks": [
+      "Rhinoceros beetle and Eriophyid mite.",
+      "Cyclone / coastal storm damage."
+    ],
+    "farmer_tips": [
+      "Practice basin mulching with coconut husks to conserve summer soil moisture."
+    ]
+  },
+  "lentil": {
+    "display_name": "Lentil (Masoor / ఎర్ర కందిపప్పు)",
+    "category": "Pulse",
+    "suitable_soils": [
+      "alluvial",
+      "loamy",
+      "black"
+    ],
+    "ideal_n": [
+      15,
+      40
+    ],
+    "ideal_p": [
+      35,
+      60
+    ],
+    "ideal_k": [
+      20,
+      45
+    ],
+    "ideal_ph": [
+      6.0,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      900,
+      1400
+    ],
+    "typical_cost_per_ha_inr": 17500,
+    "indicative_price_per_quintal": 6200,
+    "summary": "Low-input Rabi pulse grown on residual moisture after paddy harvest in UP, MP, Bihar, and West Bengal.",
+    "key_risks": [
+      "Rust and wilt in overly wet conditions.",
+      "Pod borer at grain filling."
+    ],
+    "farmer_tips": [
+      "Sow immediately after paddy harvest to use leftover soil moisture."
+    ]
+  },
+  "apple": {
+    "display_name": "Apple (Seb)",
+    "category": "Orchard Fruit",
+    "suitable_soils": [
+      "loamy"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      10000,
+      16000
+    ],
+    "typical_cost_per_ha_inr": 55000,
+    "indicative_price_per_quintal": 6500,
+    "summary": "Apple (Seb) is a orchard fruit suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "coffee": {
+    "display_name": "Coffee (కాఫీ)",
+    "category": "Plantation Crop",
+    "suitable_soils": [
+      "laterite",
+      "loamy"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      900,
+      1500
+    ],
+    "typical_cost_per_ha_inr": 60000,
+    "indicative_price_per_quintal": 9500,
+    "summary": "Coffee (కాఫీ) is a plantation crop suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "grapes": {
+    "display_name": "Grapes (Angoor / ద్రాక్ష)",
+    "category": "Fruit",
+    "suitable_soils": [
+      "black",
+      "loamy",
+      "red"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      18000,
+      28000
+    ],
+    "typical_cost_per_ha_inr": 120000,
+    "indicative_price_per_quintal": 5200,
+    "summary": "Grapes (Angoor / ద్రాక్ష) is a fruit suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "jute": {
+    "display_name": "Jute (Pat / జనపనార)",
+    "category": "Fibre Crop",
+    "suitable_soils": [
+      "alluvial",
+      "loamy"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      2200,
+      3000
+    ],
+    "typical_cost_per_ha_inr": 32000,
+    "indicative_price_per_quintal": 4950,
+    "summary": "Jute (Pat / జనపనార) is a fibre crop suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "kidneybeans": {
+    "display_name": "Kidney Beans (Rajma)",
+    "category": "Pulse",
+    "suitable_soils": [
+      "loamy",
+      "alluvial"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      1100,
+      1700
+    ],
+    "typical_cost_per_ha_inr": 22000,
+    "indicative_price_per_quintal": 7500,
+    "summary": "Kidney Beans (Rajma) is a pulse suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "mothbeans": {
+    "display_name": "Moth Bean (Moth)",
+    "category": "Pulse",
+    "suitable_soils": [
+      "sandy",
+      "loamy"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      600,
+      1000
+    ],
+    "typical_cost_per_ha_inr": 13000,
+    "indicative_price_per_quintal": 6200,
+    "summary": "Moth Bean (Moth) is a pulse suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "orange": {
+    "display_name": "Orange / Citrus (Santra / నారింజ)",
+    "category": "Orchard Fruit",
+    "suitable_soils": [
+      "black",
+      "loamy"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      12000,
+      20000
+    ],
+    "typical_cost_per_ha_inr": 52000,
+    "indicative_price_per_quintal": 3600,
+    "summary": "Orange / Citrus (Santra / నారింజ) is a orchard fruit suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "papaya": {
+    "display_name": "Papaya (Papita / బొప్పాయి)",
+    "category": "Fruit",
+    "suitable_soils": [
+      "loamy",
+      "alluvial",
+      "red"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      35000,
+      55000
+    ],
+    "typical_cost_per_ha_inr": 65000,
+    "indicative_price_per_quintal": 1800,
+    "summary": "Papaya (Papita / బొప్పాయి) is a fruit suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "pomegranate": {
+    "display_name": "Pomegranate (Anaar / దానిమ్మ)",
+    "category": "Orchard Fruit",
+    "suitable_soils": [
+      "black",
+      "loamy",
+      "red"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      10000,
+      16000
+    ],
+    "typical_cost_per_ha_inr": 95000,
+    "indicative_price_per_quintal": 8500,
+    "summary": "Pomegranate (Anaar / దానిమ్మ) is a orchard fruit suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "sorghum": {
+    "display_name": "Sorghum (Jowar / జొన్న)",
+    "category": "Millet / Cereal",
+    "suitable_soils": [
+      "black",
+      "red",
+      "loamy"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      1800,
+      2600
+    ],
+    "typical_cost_per_ha_inr": 17000,
+    "indicative_price_per_quintal": 2480,
+    "summary": "Sorghum (Jowar / జొన్న) is a millet / cereal suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "pearl_millet": {
+    "display_name": "Pearl Millet (Bajra / సజ్జలు)",
+    "category": "Millet / Cereal",
+    "suitable_soils": [
+      "sandy",
+      "loamy",
+      "red"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      1400,
+      2200
+    ],
+    "typical_cost_per_ha_inr": 13500,
+    "indicative_price_per_quintal": 2350,
+    "summary": "Pearl Millet (Bajra / సజ్జలు) is a millet / cereal suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  },
+  "sunflower": {
+    "display_name": "Sunflower (Surajmukhi / పొద్దుతిరుగుడు)",
+    "category": "Oilseed",
+    "suitable_soils": [
+      "black",
+      "red",
+      "loamy"
+    ],
+    "ideal_n": [
+      30,
+      100
+    ],
+    "ideal_p": [
+      30,
+      70
+    ],
+    "ideal_k": [
+      30,
+      70
+    ],
+    "ideal_ph": [
+      5.8,
+      7.5
+    ],
+    "expected_yield_kg_per_ha": [
+      1100,
+      1700
+    ],
+    "typical_cost_per_ha_inr": 19000,
+    "indicative_price_per_quintal": 5200,
+    "summary": "Sunflower (Surajmukhi / పొద్దుతిరుగుడు) is a oilseed suitable for regions matching its soil and climate profile.",
+    "key_risks": [
+      "Weather fluctuations during flowering/harvesting can impact yield.",
+      "Market price changes depending on regional mandi arrivals."
+    ],
+    "farmer_tips": [
+      "Test soil before fertilizer application and follow local KVK advisories."
+    ]
+  }
+}

@@ -1,0 +1,1561 @@
+date,crop,state,district,market,min_price,max_price,modal_price,unit
+2021-06-15,rice,West Bengal,Bardhaman,Bardhaman,1950,2130,2040,INR/quintal
+2021-07-15,rice,West Bengal,Bardhaman,Bardhaman,1950,2130,2040,INR/quintal
+2021-08-15,rice,West Bengal,Bardhaman,Bardhaman,1925,2105,2015,INR/quintal
+2021-09-15,rice,West Bengal,Bardhaman,Bardhaman,1895,2075,1985,INR/quintal
+2021-10-15,rice,West Bengal,Bardhaman,Bardhaman,1860,2040,1950,INR/quintal
+2021-11-15,rice,West Bengal,Bardhaman,Bardhaman,1845,2015,1930,INR/quintal
+2021-12-15,rice,West Bengal,Bardhaman,Bardhaman,1840,2010,1925,INR/quintal
+2022-01-15,rice,West Bengal,Bardhaman,Bardhaman,1860,2040,1950,INR/quintal
+2022-02-15,rice,West Bengal,Bardhaman,Bardhaman,1905,2085,1995,INR/quintal
+2022-03-15,rice,West Bengal,Bardhaman,Bardhaman,1960,2140,2050,INR/quintal
+2022-04-15,rice,West Bengal,Bardhaman,Bardhaman,2015,2205,2110,INR/quintal
+2022-05-15,rice,West Bengal,Bardhaman,Bardhaman,2060,2250,2155,INR/quintal
+2022-06-15,rice,West Bengal,Bardhaman,Bardhaman,2080,2280,2180,INR/quintal
+2022-07-15,rice,West Bengal,Bardhaman,Bardhaman,2080,2280,2180,INR/quintal
+2022-08-15,rice,West Bengal,Bardhaman,Bardhaman,2060,2250,2155,INR/quintal
+2022-09-15,rice,West Bengal,Bardhaman,Bardhaman,2025,2215,2120,INR/quintal
+2022-10-15,rice,West Bengal,Bardhaman,Bardhaman,1990,2180,2085,INR/quintal
+2022-11-15,rice,West Bengal,Bardhaman,Bardhaman,1965,2155,2060,INR/quintal
+2022-12-15,rice,West Bengal,Bardhaman,Bardhaman,1965,2145,2055,INR/quintal
+2023-01-15,rice,West Bengal,Bardhaman,Bardhaman,1985,2175,2080,INR/quintal
+2023-02-15,rice,West Bengal,Bardhaman,Bardhaman,2035,2225,2130,INR/quintal
+2023-03-15,rice,West Bengal,Bardhaman,Bardhaman,2090,2290,2190,INR/quintal
+2023-04-15,rice,West Bengal,Bardhaman,Bardhaman,2150,2350,2250,INR/quintal
+2023-05-15,rice,West Bengal,Bardhaman,Bardhaman,2190,2400,2295,INR/quintal
+2023-06-15,rice,West Bengal,Bardhaman,Bardhaman,2220,2430,2325,INR/quintal
+2023-07-15,rice,West Bengal,Bardhaman,Bardhaman,2215,2425,2320,INR/quintal
+2023-08-15,rice,West Bengal,Bardhaman,Bardhaman,2190,2400,2295,INR/quintal
+2023-09-15,rice,West Bengal,Bardhaman,Bardhaman,2155,2355,2255,INR/quintal
+2023-10-15,rice,West Bengal,Bardhaman,Bardhaman,2115,2315,2215,INR/quintal
+2023-11-15,rice,West Bengal,Bardhaman,Bardhaman,2090,2290,2190,INR/quintal
+2023-12-15,rice,West Bengal,Bardhaman,Bardhaman,2090,2290,2190,INR/quintal
+2024-01-15,rice,West Bengal,Bardhaman,Bardhaman,2110,2310,2210,INR/quintal
+2024-02-15,rice,West Bengal,Bardhaman,Bardhaman,2160,2360,2260,INR/quintal
+2024-03-15,rice,West Bengal,Bardhaman,Bardhaman,2220,2430,2325,INR/quintal
+2024-04-15,rice,West Bengal,Bardhaman,Bardhaman,2280,2500,2390,INR/quintal
+2024-05-15,rice,West Bengal,Bardhaman,Bardhaman,2330,2550,2440,INR/quintal
+2024-06-15,rice,West Bengal,Bardhaman,Bardhaman,2355,2575,2465,INR/quintal
+2024-07-15,rice,West Bengal,Bardhaman,Bardhaman,2355,2575,2465,INR/quintal
+2024-08-15,rice,West Bengal,Bardhaman,Bardhaman,2325,2545,2435,INR/quintal
+2024-09-15,rice,West Bengal,Bardhaman,Bardhaman,2285,2505,2395,INR/quintal
+2024-10-15,rice,West Bengal,Bardhaman,Bardhaman,2245,2455,2350,INR/quintal
+2024-11-15,rice,West Bengal,Bardhaman,Bardhaman,2215,2425,2320,INR/quintal
+2024-12-15,rice,West Bengal,Bardhaman,Bardhaman,2215,2425,2320,INR/quintal
+2025-01-15,rice,West Bengal,Bardhaman,Bardhaman,2240,2450,2345,INR/quintal
+2025-02-15,rice,West Bengal,Bardhaman,Bardhaman,2285,2505,2395,INR/quintal
+2025-03-15,rice,West Bengal,Bardhaman,Bardhaman,2350,2570,2460,INR/quintal
+2025-04-15,rice,West Bengal,Bardhaman,Bardhaman,2415,2645,2530,INR/quintal
+2025-05-15,rice,West Bengal,Bardhaman,Bardhaman,2465,2695,2580,INR/quintal
+2025-06-15,rice,West Bengal,Bardhaman,Bardhaman,2490,2720,2605,INR/quintal
+2025-07-15,rice,West Bengal,Bardhaman,Bardhaman,2490,2720,2605,INR/quintal
+2025-08-15,rice,West Bengal,Bardhaman,Bardhaman,2460,2690,2575,INR/quintal
+2025-09-15,rice,West Bengal,Bardhaman,Bardhaman,2415,2645,2530,INR/quintal
+2025-10-15,rice,West Bengal,Bardhaman,Bardhaman,2375,2595,2485,INR/quintal
+2025-11-15,rice,West Bengal,Bardhaman,Bardhaman,2340,2560,2450,INR/quintal
+2025-12-15,rice,West Bengal,Bardhaman,Bardhaman,2340,2560,2450,INR/quintal
+2026-01-15,rice,West Bengal,Bardhaman,Bardhaman,2365,2585,2475,INR/quintal
+2026-02-15,rice,West Bengal,Bardhaman,Bardhaman,2415,2645,2530,INR/quintal
+2026-03-15,rice,West Bengal,Bardhaman,Bardhaman,2480,2710,2595,INR/quintal
+2026-04-15,rice,West Bengal,Bardhaman,Bardhaman,2545,2785,2665,INR/quintal
+2026-05-15,rice,West Bengal,Bardhaman,Bardhaman,2600,2840,2720,INR/quintal
+2021-06-15,rice,Uttar Pradesh,Kanpur,Kanpur,1870,2050,1960,INR/quintal
+2021-07-15,rice,Uttar Pradesh,Kanpur,Kanpur,1855,2025,1940,INR/quintal
+2021-08-15,rice,Uttar Pradesh,Kanpur,Kanpur,1825,1995,1910,INR/quintal
+2021-09-15,rice,Uttar Pradesh,Kanpur,Kanpur,1795,1965,1880,INR/quintal
+2021-10-15,rice,Uttar Pradesh,Kanpur,Kanpur,1765,1935,1850,INR/quintal
+2021-11-15,rice,Uttar Pradesh,Kanpur,Kanpur,1760,1930,1845,INR/quintal
+2021-12-15,rice,Uttar Pradesh,Kanpur,Kanpur,1775,1945,1860,INR/quintal
+2022-01-15,rice,Uttar Pradesh,Kanpur,Kanpur,1815,1985,1900,INR/quintal
+2022-02-15,rice,Uttar Pradesh,Kanpur,Kanpur,1860,2040,1950,INR/quintal
+2022-03-15,rice,Uttar Pradesh,Kanpur,Kanpur,1920,2100,2010,INR/quintal
+2022-04-15,rice,Uttar Pradesh,Kanpur,Kanpur,1965,2145,2055,INR/quintal
+2022-05-15,rice,Uttar Pradesh,Kanpur,Kanpur,1990,2180,2085,INR/quintal
+2022-06-15,rice,Uttar Pradesh,Kanpur,Kanpur,1990,2180,2085,INR/quintal
+2022-07-15,rice,Uttar Pradesh,Kanpur,Kanpur,1975,2165,2070,INR/quintal
+2022-08-15,rice,Uttar Pradesh,Kanpur,Kanpur,1945,2125,2035,INR/quintal
+2022-09-15,rice,Uttar Pradesh,Kanpur,Kanpur,1910,2090,2000,INR/quintal
+2022-10-15,rice,Uttar Pradesh,Kanpur,Kanpur,1880,2060,1970,INR/quintal
+2022-11-15,rice,Uttar Pradesh,Kanpur,Kanpur,1875,2055,1965,INR/quintal
+2022-12-15,rice,Uttar Pradesh,Kanpur,Kanpur,1890,2070,1980,INR/quintal
+2023-01-15,rice,Uttar Pradesh,Kanpur,Kanpur,1930,2110,2020,INR/quintal
+2023-02-15,rice,Uttar Pradesh,Kanpur,Kanpur,1980,2170,2075,INR/quintal
+2023-03-15,rice,Uttar Pradesh,Kanpur,Kanpur,2040,2230,2135,INR/quintal
+2023-04-15,rice,Uttar Pradesh,Kanpur,Kanpur,2085,2285,2185,INR/quintal
+2023-05-15,rice,Uttar Pradesh,Kanpur,Kanpur,2110,2310,2210,INR/quintal
+2023-06-15,rice,Uttar Pradesh,Kanpur,Kanpur,2115,2315,2215,INR/quintal
+2023-07-15,rice,Uttar Pradesh,Kanpur,Kanpur,2095,2295,2195,INR/quintal
+2023-08-15,rice,Uttar Pradesh,Kanpur,Kanpur,2065,2255,2160,INR/quintal
+2023-09-15,rice,Uttar Pradesh,Kanpur,Kanpur,2025,2215,2120,INR/quintal
+2023-10-15,rice,Uttar Pradesh,Kanpur,Kanpur,1995,2185,2090,INR/quintal
+2023-11-15,rice,Uttar Pradesh,Kanpur,Kanpur,1985,2175,2080,INR/quintal
+2023-12-15,rice,Uttar Pradesh,Kanpur,Kanpur,2005,2195,2100,INR/quintal
+2024-01-15,rice,Uttar Pradesh,Kanpur,Kanpur,2045,2235,2140,INR/quintal
+2024-02-15,rice,Uttar Pradesh,Kanpur,Kanpur,2100,2300,2200,INR/quintal
+2024-03-15,rice,Uttar Pradesh,Kanpur,Kanpur,2160,2360,2260,INR/quintal
+2024-04-15,rice,Uttar Pradesh,Kanpur,Kanpur,2205,2415,2310,INR/quintal
+2024-05-15,rice,Uttar Pradesh,Kanpur,Kanpur,2235,2445,2340,INR/quintal
+2024-06-15,rice,Uttar Pradesh,Kanpur,Kanpur,2240,2450,2345,INR/quintal
+2024-07-15,rice,Uttar Pradesh,Kanpur,Kanpur,2220,2430,2325,INR/quintal
+2024-08-15,rice,Uttar Pradesh,Kanpur,Kanpur,2180,2390,2285,INR/quintal
+2024-09-15,rice,Uttar Pradesh,Kanpur,Kanpur,2145,2345,2245,INR/quintal
+2024-10-15,rice,Uttar Pradesh,Kanpur,Kanpur,2110,2310,2210,INR/quintal
+2024-11-15,rice,Uttar Pradesh,Kanpur,Kanpur,2100,2300,2200,INR/quintal
+2024-12-15,rice,Uttar Pradesh,Kanpur,Kanpur,2120,2320,2220,INR/quintal
+2025-01-15,rice,Uttar Pradesh,Kanpur,Kanpur,2160,2360,2260,INR/quintal
+2025-02-15,rice,Uttar Pradesh,Kanpur,Kanpur,2215,2425,2320,INR/quintal
+2025-03-15,rice,Uttar Pradesh,Kanpur,Kanpur,2280,2490,2385,INR/quintal
+2025-04-15,rice,Uttar Pradesh,Kanpur,Kanpur,2330,2550,2440,INR/quintal
+2025-05-15,rice,Uttar Pradesh,Kanpur,Kanpur,2360,2580,2470,INR/quintal
+2025-06-15,rice,Uttar Pradesh,Kanpur,Kanpur,2365,2585,2475,INR/quintal
+2025-07-15,rice,Uttar Pradesh,Kanpur,Kanpur,2340,2560,2450,INR/quintal
+2025-08-15,rice,Uttar Pradesh,Kanpur,Kanpur,2300,2520,2410,INR/quintal
+2025-09-15,rice,Uttar Pradesh,Kanpur,Kanpur,2260,2470,2365,INR/quintal
+2025-10-15,rice,Uttar Pradesh,Kanpur,Kanpur,2225,2435,2330,INR/quintal
+2025-11-15,rice,Uttar Pradesh,Kanpur,Kanpur,2215,2425,2320,INR/quintal
+2025-12-15,rice,Uttar Pradesh,Kanpur,Kanpur,2230,2440,2335,INR/quintal
+2026-01-15,rice,Uttar Pradesh,Kanpur,Kanpur,2275,2485,2380,INR/quintal
+2026-02-15,rice,Uttar Pradesh,Kanpur,Kanpur,2335,2555,2445,INR/quintal
+2026-03-15,rice,Uttar Pradesh,Kanpur,Kanpur,2400,2630,2515,INR/quintal
+2026-04-15,rice,Uttar Pradesh,Kanpur,Kanpur,2455,2685,2570,INR/quintal
+2026-05-15,rice,Uttar Pradesh,Kanpur,Kanpur,2485,2715,2600,INR/quintal
+2021-06-15,rice,Punjab,Ludhiana,Khanna,1870,2050,1960,INR/quintal
+2021-07-15,rice,Punjab,Ludhiana,Khanna,1845,2015,1930,INR/quintal
+2021-08-15,rice,Punjab,Ludhiana,Khanna,1810,1980,1895,INR/quintal
+2021-09-15,rice,Punjab,Ludhiana,Khanna,1780,1950,1865,INR/quintal
+2021-10-15,rice,Punjab,Ludhiana,Khanna,1770,1940,1855,INR/quintal
+2021-11-15,rice,Punjab,Ludhiana,Khanna,1775,1945,1860,INR/quintal
+2021-12-15,rice,Punjab,Ludhiana,Khanna,1810,1980,1895,INR/quintal
+2022-01-15,rice,Punjab,Ludhiana,Khanna,1855,2035,1945,INR/quintal
+2022-02-15,rice,Punjab,Ludhiana,Khanna,1910,2090,2000,INR/quintal
+2022-03-15,rice,Punjab,Ludhiana,Khanna,1960,2140,2050,INR/quintal
+2022-04-15,rice,Punjab,Ludhiana,Khanna,1985,2175,2080,INR/quintal
+2022-05-15,rice,Punjab,Ludhiana,Khanna,1995,2185,2090,INR/quintal
+2022-06-15,rice,Punjab,Ludhiana,Khanna,1980,2170,2075,INR/quintal
+2022-07-15,rice,Punjab,Ludhiana,Khanna,1955,2135,2045,INR/quintal
+2022-08-15,rice,Punjab,Ludhiana,Khanna,1915,2095,2005,INR/quintal
+2022-09-15,rice,Punjab,Ludhiana,Khanna,1885,2065,1975,INR/quintal
+2022-10-15,rice,Punjab,Ludhiana,Khanna,1870,2050,1960,INR/quintal
+2022-11-15,rice,Punjab,Ludhiana,Khanna,1880,2060,1970,INR/quintal
+2022-12-15,rice,Punjab,Ludhiana,Khanna,1915,2095,2005,INR/quintal
+2023-01-15,rice,Punjab,Ludhiana,Khanna,1965,2145,2055,INR/quintal
+2023-02-15,rice,Punjab,Ludhiana,Khanna,2015,2205,2110,INR/quintal
+2023-03-15,rice,Punjab,Ludhiana,Khanna,2070,2260,2165,INR/quintal
+2023-04-15,rice,Punjab,Ludhiana,Khanna,2095,2295,2195,INR/quintal
+2023-05-15,rice,Punjab,Ludhiana,Khanna,2105,2305,2205,INR/quintal
+2023-06-15,rice,Punjab,Ludhiana,Khanna,2090,2290,2190,INR/quintal
+2023-07-15,rice,Punjab,Ludhiana,Khanna,2060,2250,2155,INR/quintal
+2023-08-15,rice,Punjab,Ludhiana,Khanna,2020,2210,2115,INR/quintal
+2023-09-15,rice,Punjab,Ludhiana,Khanna,1985,2175,2080,INR/quintal
+2023-10-15,rice,Punjab,Ludhiana,Khanna,1970,2160,2065,INR/quintal
+2023-11-15,rice,Punjab,Ludhiana,Khanna,1980,2170,2075,INR/quintal
+2023-12-15,rice,Punjab,Ludhiana,Khanna,2015,2205,2110,INR/quintal
+2024-01-15,rice,Punjab,Ludhiana,Khanna,2070,2260,2165,INR/quintal
+2024-02-15,rice,Punjab,Ludhiana,Khanna,2125,2325,2225,INR/quintal
+2024-03-15,rice,Punjab,Ludhiana,Khanna,2175,2385,2280,INR/quintal
+2024-04-15,rice,Punjab,Ludhiana,Khanna,2210,2420,2315,INR/quintal
+2024-05-15,rice,Punjab,Ludhiana,Khanna,2220,2430,2325,INR/quintal
+2024-06-15,rice,Punjab,Ludhiana,Khanna,2200,2410,2305,INR/quintal
+2024-07-15,rice,Punjab,Ludhiana,Khanna,2170,2370,2270,INR/quintal
+2024-08-15,rice,Punjab,Ludhiana,Khanna,2125,2325,2225,INR/quintal
+2024-09-15,rice,Punjab,Ludhiana,Khanna,2090,2290,2190,INR/quintal
+2024-10-15,rice,Punjab,Ludhiana,Khanna,2075,2275,2175,INR/quintal
+2024-11-15,rice,Punjab,Ludhiana,Khanna,2085,2285,2185,INR/quintal
+2024-12-15,rice,Punjab,Ludhiana,Khanna,2120,2320,2220,INR/quintal
+2025-01-15,rice,Punjab,Ludhiana,Khanna,2175,2375,2275,INR/quintal
+2025-02-15,rice,Punjab,Ludhiana,Khanna,2235,2445,2340,INR/quintal
+2025-03-15,rice,Punjab,Ludhiana,Khanna,2285,2505,2395,INR/quintal
+2025-04-15,rice,Punjab,Ludhiana,Khanna,2320,2540,2430,INR/quintal
+2025-05-15,rice,Punjab,Ludhiana,Khanna,2330,2550,2440,INR/quintal
+2025-06-15,rice,Punjab,Ludhiana,Khanna,2310,2530,2420,INR/quintal
+2025-07-15,rice,Punjab,Ludhiana,Khanna,2280,2490,2385,INR/quintal
+2025-08-15,rice,Punjab,Ludhiana,Khanna,2230,2440,2335,INR/quintal
+2025-09-15,rice,Punjab,Ludhiana,Khanna,2195,2405,2300,INR/quintal
+2025-10-15,rice,Punjab,Ludhiana,Khanna,2175,2385,2280,INR/quintal
+2025-11-15,rice,Punjab,Ludhiana,Khanna,2185,2395,2290,INR/quintal
+2025-12-15,rice,Punjab,Ludhiana,Khanna,2225,2435,2330,INR/quintal
+2026-01-15,rice,Punjab,Ludhiana,Khanna,2280,2490,2385,INR/quintal
+2026-02-15,rice,Punjab,Ludhiana,Khanna,2340,2560,2450,INR/quintal
+2026-03-15,rice,Punjab,Ludhiana,Khanna,2395,2625,2510,INR/quintal
+2026-04-15,rice,Punjab,Ludhiana,Khanna,2430,2660,2545,INR/quintal
+2026-05-15,rice,Punjab,Ludhiana,Khanna,2440,2670,2555,INR/quintal
+2021-06-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1945,2125,2035,INR/quintal
+2021-07-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1905,2085,1995,INR/quintal
+2021-08-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1875,2055,1965,INR/quintal
+2021-09-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1855,2035,1945,INR/quintal
+2021-10-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1860,2040,1950,INR/quintal
+2021-11-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1890,2070,1980,INR/quintal
+2021-12-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1940,2120,2030,INR/quintal
+2022-01-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1990,2180,2085,INR/quintal
+2022-02-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2045,2235,2140,INR/quintal
+2022-03-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2080,2280,2180,INR/quintal
+2022-04-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2095,2295,2195,INR/quintal
+2022-05-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2090,2290,2190,INR/quintal
+2022-06-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2065,2255,2160,INR/quintal
+2022-07-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2025,2215,2120,INR/quintal
+2022-08-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1990,2180,2085,INR/quintal
+2022-09-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1970,2160,2065,INR/quintal
+2022-10-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,1975,2165,2070,INR/quintal
+2022-11-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2005,2195,2100,INR/quintal
+2022-12-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2055,2245,2150,INR/quintal
+2023-01-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2110,2310,2210,INR/quintal
+2023-02-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2170,2370,2270,INR/quintal
+2023-03-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2205,2415,2310,INR/quintal
+2023-04-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2220,2430,2325,INR/quintal
+2023-05-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2210,2420,2315,INR/quintal
+2023-06-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2180,2390,2285,INR/quintal
+2023-07-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2145,2345,2245,INR/quintal
+2023-08-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2105,2305,2205,INR/quintal
+2023-09-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2085,2285,2185,INR/quintal
+2023-10-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2090,2290,2190,INR/quintal
+2023-11-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2120,2320,2220,INR/quintal
+2023-12-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2170,2370,2270,INR/quintal
+2024-01-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2230,2440,2335,INR/quintal
+2024-02-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2285,2505,2395,INR/quintal
+2024-03-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2330,2550,2440,INR/quintal
+2024-04-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2345,2565,2455,INR/quintal
+2024-05-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2335,2555,2445,INR/quintal
+2024-06-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2300,2520,2410,INR/quintal
+2024-07-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2260,2470,2365,INR/quintal
+2024-08-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2220,2430,2325,INR/quintal
+2024-09-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2195,2405,2300,INR/quintal
+2024-10-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2200,2410,2305,INR/quintal
+2024-11-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2235,2445,2340,INR/quintal
+2024-12-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2285,2505,2395,INR/quintal
+2025-01-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2350,2570,2460,INR/quintal
+2025-02-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2410,2640,2525,INR/quintal
+2025-03-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2455,2685,2570,INR/quintal
+2025-04-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2470,2700,2585,INR/quintal
+2025-05-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2460,2690,2575,INR/quintal
+2025-06-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2420,2650,2535,INR/quintal
+2025-07-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2380,2600,2490,INR/quintal
+2025-08-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2335,2555,2445,INR/quintal
+2025-09-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2310,2530,2420,INR/quintal
+2025-10-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2315,2535,2425,INR/quintal
+2025-11-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2350,2570,2460,INR/quintal
+2025-12-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2400,2630,2515,INR/quintal
+2026-01-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2470,2700,2585,INR/quintal
+2026-02-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2530,2770,2650,INR/quintal
+2026-03-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2580,2820,2700,INR/quintal
+2026-04-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2595,2835,2715,INR/quintal
+2026-05-15,rice,Andhra Pradesh,Guntur,Guntur Mirchi & Grain Yard,2580,2820,2700,INR/quintal
+2021-06-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1865,2045,1955,INR/quintal
+2021-07-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1840,2010,1925,INR/quintal
+2021-08-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1815,1985,1900,INR/quintal
+2021-09-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1815,1985,1900,INR/quintal
+2021-10-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1840,2010,1925,INR/quintal
+2021-11-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1875,2055,1965,INR/quintal
+2021-12-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1930,2110,2020,INR/quintal
+2022-01-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1980,2170,2075,INR/quintal
+2022-02-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2025,2215,2120,INR/quintal
+2022-03-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2045,2235,2140,INR/quintal
+2022-04-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2040,2230,2135,INR/quintal
+2022-05-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2015,2205,2110,INR/quintal
+2022-06-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1980,2170,2075,INR/quintal
+2022-07-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1950,2130,2040,INR/quintal
+2022-08-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1925,2105,2015,INR/quintal
+2022-09-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1925,2105,2015,INR/quintal
+2022-10-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1945,2125,2035,INR/quintal
+2022-11-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,1985,2175,2080,INR/quintal
+2022-12-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2045,2235,2140,INR/quintal
+2023-01-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2100,2300,2200,INR/quintal
+2023-02-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2140,2340,2240,INR/quintal
+2023-03-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2165,2365,2265,INR/quintal
+2023-04-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2160,2360,2260,INR/quintal
+2023-05-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2135,2335,2235,INR/quintal
+2023-06-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2095,2295,2195,INR/quintal
+2023-07-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2060,2250,2155,INR/quintal
+2023-08-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2035,2225,2130,INR/quintal
+2023-09-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2030,2220,2125,INR/quintal
+2023-10-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2055,2245,2150,INR/quintal
+2023-11-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2095,2295,2195,INR/quintal
+2023-12-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2160,2360,2260,INR/quintal
+2024-01-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2215,2425,2320,INR/quintal
+2024-02-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2260,2470,2365,INR/quintal
+2024-03-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2280,2490,2385,INR/quintal
+2024-04-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2275,2485,2380,INR/quintal
+2024-05-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2250,2460,2355,INR/quintal
+2024-06-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2205,2415,2310,INR/quintal
+2024-07-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2170,2370,2270,INR/quintal
+2024-08-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2140,2340,2240,INR/quintal
+2024-09-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2140,2340,2240,INR/quintal
+2024-10-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2165,2365,2265,INR/quintal
+2024-11-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2210,2420,2315,INR/quintal
+2024-12-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2270,2480,2375,INR/quintal
+2025-01-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2330,2550,2440,INR/quintal
+2025-02-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2375,2595,2485,INR/quintal
+2025-03-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2395,2625,2510,INR/quintal
+2025-04-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2390,2620,2505,INR/quintal
+2025-05-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2365,2585,2475,INR/quintal
+2025-06-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2320,2540,2430,INR/quintal
+2025-07-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2280,2490,2385,INR/quintal
+2025-08-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2250,2460,2355,INR/quintal
+2025-09-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2245,2455,2350,INR/quintal
+2025-10-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2270,2480,2375,INR/quintal
+2025-11-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2320,2540,2430,INR/quintal
+2025-12-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2385,2605,2495,INR/quintal
+2026-01-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2445,2675,2560,INR/quintal
+2026-02-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2495,2725,2610,INR/quintal
+2026-03-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2515,2755,2635,INR/quintal
+2026-04-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2505,2745,2625,INR/quintal
+2026-05-15,rice,Telangana,Warangal,Warangal Enumamula Mandi,2480,2710,2595,INR/quintal
+2021-06-15,wheat,Uttar Pradesh,Meerut,Meerut,1830,2000,1915,INR/quintal
+2021-07-15,wheat,Uttar Pradesh,Meerut,Meerut,1805,1975,1890,INR/quintal
+2021-08-15,wheat,Uttar Pradesh,Meerut,Meerut,1795,1965,1880,INR/quintal
+2021-09-15,wheat,Uttar Pradesh,Meerut,Meerut,1815,1985,1900,INR/quintal
+2021-10-15,wheat,Uttar Pradesh,Meerut,Meerut,1850,2020,1935,INR/quintal
+2021-11-15,wheat,Uttar Pradesh,Meerut,Meerut,1900,2080,1990,INR/quintal
+2021-12-15,wheat,Uttar Pradesh,Meerut,Meerut,1955,2135,2045,INR/quintal
+2022-01-15,wheat,Uttar Pradesh,Meerut,Meerut,1995,2185,2090,INR/quintal
+2022-02-15,wheat,Uttar Pradesh,Meerut,Meerut,2020,2210,2115,INR/quintal
+2022-03-15,wheat,Uttar Pradesh,Meerut,Meerut,2025,2215,2120,INR/quintal
+2022-04-15,wheat,Uttar Pradesh,Meerut,Meerut,2005,2195,2100,INR/quintal
+2022-05-15,wheat,Uttar Pradesh,Meerut,Meerut,1970,2160,2065,INR/quintal
+2022-06-15,wheat,Uttar Pradesh,Meerut,Meerut,1935,2115,2025,INR/quintal
+2022-07-15,wheat,Uttar Pradesh,Meerut,Meerut,1905,2085,1995,INR/quintal
+2022-08-15,wheat,Uttar Pradesh,Meerut,Meerut,1900,2080,1990,INR/quintal
+2022-09-15,wheat,Uttar Pradesh,Meerut,Meerut,1915,2095,2005,INR/quintal
+2022-10-15,wheat,Uttar Pradesh,Meerut,Meerut,1955,2135,2045,INR/quintal
+2022-11-15,wheat,Uttar Pradesh,Meerut,Meerut,2005,2195,2100,INR/quintal
+2022-12-15,wheat,Uttar Pradesh,Meerut,Meerut,2065,2255,2160,INR/quintal
+2023-01-15,wheat,Uttar Pradesh,Meerut,Meerut,2110,2310,2210,INR/quintal
+2023-02-15,wheat,Uttar Pradesh,Meerut,Meerut,2135,2335,2235,INR/quintal
+2023-03-15,wheat,Uttar Pradesh,Meerut,Meerut,2135,2335,2235,INR/quintal
+2023-04-15,wheat,Uttar Pradesh,Meerut,Meerut,2115,2315,2215,INR/quintal
+2023-05-15,wheat,Uttar Pradesh,Meerut,Meerut,2080,2280,2180,INR/quintal
+2023-06-15,wheat,Uttar Pradesh,Meerut,Meerut,2040,2230,2135,INR/quintal
+2023-07-15,wheat,Uttar Pradesh,Meerut,Meerut,2010,2200,2105,INR/quintal
+2023-08-15,wheat,Uttar Pradesh,Meerut,Meerut,2005,2195,2100,INR/quintal
+2023-09-15,wheat,Uttar Pradesh,Meerut,Meerut,2020,2210,2115,INR/quintal
+2023-10-15,wheat,Uttar Pradesh,Meerut,Meerut,2065,2255,2160,INR/quintal
+2023-11-15,wheat,Uttar Pradesh,Meerut,Meerut,2115,2315,2215,INR/quintal
+2023-12-15,wheat,Uttar Pradesh,Meerut,Meerut,2175,2375,2275,INR/quintal
+2024-01-15,wheat,Uttar Pradesh,Meerut,Meerut,2220,2430,2325,INR/quintal
+2024-02-15,wheat,Uttar Pradesh,Meerut,Meerut,2250,2460,2355,INR/quintal
+2024-03-15,wheat,Uttar Pradesh,Meerut,Meerut,2250,2460,2355,INR/quintal
+2024-04-15,wheat,Uttar Pradesh,Meerut,Meerut,2225,2435,2330,INR/quintal
+2024-05-15,wheat,Uttar Pradesh,Meerut,Meerut,2185,2395,2290,INR/quintal
+2024-06-15,wheat,Uttar Pradesh,Meerut,Meerut,2150,2350,2250,INR/quintal
+2024-07-15,wheat,Uttar Pradesh,Meerut,Meerut,2115,2315,2215,INR/quintal
+2024-08-15,wheat,Uttar Pradesh,Meerut,Meerut,2105,2305,2205,INR/quintal
+2024-09-15,wheat,Uttar Pradesh,Meerut,Meerut,2125,2325,2225,INR/quintal
+2024-10-15,wheat,Uttar Pradesh,Meerut,Meerut,2170,2370,2270,INR/quintal
+2024-11-15,wheat,Uttar Pradesh,Meerut,Meerut,2225,2435,2330,INR/quintal
+2024-12-15,wheat,Uttar Pradesh,Meerut,Meerut,2285,2505,2395,INR/quintal
+2025-01-15,wheat,Uttar Pradesh,Meerut,Meerut,2335,2555,2445,INR/quintal
+2025-02-15,wheat,Uttar Pradesh,Meerut,Meerut,2365,2585,2475,INR/quintal
+2025-03-15,wheat,Uttar Pradesh,Meerut,Meerut,2365,2585,2475,INR/quintal
+2025-04-15,wheat,Uttar Pradesh,Meerut,Meerut,2340,2560,2450,INR/quintal
+2025-05-15,wheat,Uttar Pradesh,Meerut,Meerut,2295,2515,2405,INR/quintal
+2025-06-15,wheat,Uttar Pradesh,Meerut,Meerut,2255,2465,2360,INR/quintal
+2025-07-15,wheat,Uttar Pradesh,Meerut,Meerut,2220,2430,2325,INR/quintal
+2025-08-15,wheat,Uttar Pradesh,Meerut,Meerut,2210,2420,2315,INR/quintal
+2025-09-15,wheat,Uttar Pradesh,Meerut,Meerut,2230,2440,2335,INR/quintal
+2025-10-15,wheat,Uttar Pradesh,Meerut,Meerut,2275,2485,2380,INR/quintal
+2025-11-15,wheat,Uttar Pradesh,Meerut,Meerut,2335,2555,2445,INR/quintal
+2025-12-15,wheat,Uttar Pradesh,Meerut,Meerut,2395,2625,2510,INR/quintal
+2026-01-15,wheat,Uttar Pradesh,Meerut,Meerut,2450,2680,2565,INR/quintal
+2026-02-15,wheat,Uttar Pradesh,Meerut,Meerut,2480,2710,2595,INR/quintal
+2026-03-15,wheat,Uttar Pradesh,Meerut,Meerut,2480,2710,2595,INR/quintal
+2026-04-15,wheat,Uttar Pradesh,Meerut,Meerut,2450,2680,2565,INR/quintal
+2026-05-15,wheat,Uttar Pradesh,Meerut,Meerut,2405,2635,2520,INR/quintal
+2021-06-15,wheat,Punjab,Amritsar,Amritsar,1850,2020,1935,INR/quintal
+2021-07-15,wheat,Punjab,Amritsar,Amritsar,1835,2005,1920,INR/quintal
+2021-08-15,wheat,Punjab,Amritsar,Amritsar,1850,2020,1935,INR/quintal
+2021-09-15,wheat,Punjab,Amritsar,Amritsar,1880,2060,1970,INR/quintal
+2021-10-15,wheat,Punjab,Amritsar,Amritsar,1930,2110,2020,INR/quintal
+2021-11-15,wheat,Punjab,Amritsar,Amritsar,1985,2175,2080,INR/quintal
+2021-12-15,wheat,Punjab,Amritsar,Amritsar,2035,2225,2130,INR/quintal
+2022-01-15,wheat,Punjab,Amritsar,Amritsar,2065,2255,2160,INR/quintal
+2022-02-15,wheat,Punjab,Amritsar,Amritsar,2070,2270,2170,INR/quintal
+2022-03-15,wheat,Punjab,Amritsar,Amritsar,2060,2250,2155,INR/quintal
+2022-04-15,wheat,Punjab,Amritsar,Amritsar,2025,2215,2120,INR/quintal
+2022-05-15,wheat,Punjab,Amritsar,Amritsar,1985,2175,2080,INR/quintal
+2022-06-15,wheat,Punjab,Amritsar,Amritsar,1960,2140,2050,INR/quintal
+2022-07-15,wheat,Punjab,Amritsar,Amritsar,1945,2125,2035,INR/quintal
+2022-08-15,wheat,Punjab,Amritsar,Amritsar,1960,2140,2050,INR/quintal
+2022-09-15,wheat,Punjab,Amritsar,Amritsar,1990,2180,2085,INR/quintal
+2022-10-15,wheat,Punjab,Amritsar,Amritsar,2045,2235,2140,INR/quintal
+2022-11-15,wheat,Punjab,Amritsar,Amritsar,2100,2300,2200,INR/quintal
+2022-12-15,wheat,Punjab,Amritsar,Amritsar,2150,2350,2250,INR/quintal
+2023-01-15,wheat,Punjab,Amritsar,Amritsar,2180,2390,2285,INR/quintal
+2023-02-15,wheat,Punjab,Amritsar,Amritsar,2190,2400,2295,INR/quintal
+2023-03-15,wheat,Punjab,Amritsar,Amritsar,2175,2375,2275,INR/quintal
+2023-04-15,wheat,Punjab,Amritsar,Amritsar,2140,2340,2240,INR/quintal
+2023-05-15,wheat,Punjab,Amritsar,Amritsar,2100,2300,2200,INR/quintal
+2023-06-15,wheat,Punjab,Amritsar,Amritsar,2070,2260,2165,INR/quintal
+2023-07-15,wheat,Punjab,Amritsar,Amritsar,2055,2245,2150,INR/quintal
+2023-08-15,wheat,Punjab,Amritsar,Amritsar,2070,2260,2165,INR/quintal
+2023-09-15,wheat,Punjab,Amritsar,Amritsar,2100,2300,2200,INR/quintal
+2023-10-15,wheat,Punjab,Amritsar,Amritsar,2160,2360,2260,INR/quintal
+2023-11-15,wheat,Punjab,Amritsar,Amritsar,2215,2425,2320,INR/quintal
+2023-12-15,wheat,Punjab,Amritsar,Amritsar,2270,2480,2375,INR/quintal
+2024-01-15,wheat,Punjab,Amritsar,Amritsar,2300,2520,2410,INR/quintal
+2024-02-15,wheat,Punjab,Amritsar,Amritsar,2310,2530,2420,INR/quintal
+2024-03-15,wheat,Punjab,Amritsar,Amritsar,2290,2510,2400,INR/quintal
+2024-04-15,wheat,Punjab,Amritsar,Amritsar,2260,2470,2365,INR/quintal
+2024-05-15,wheat,Punjab,Amritsar,Amritsar,2215,2425,2320,INR/quintal
+2024-06-15,wheat,Punjab,Amritsar,Amritsar,2175,2385,2280,INR/quintal
+2024-07-15,wheat,Punjab,Amritsar,Amritsar,2165,2365,2265,INR/quintal
+2024-08-15,wheat,Punjab,Amritsar,Amritsar,2175,2385,2280,INR/quintal
+2024-09-15,wheat,Punjab,Amritsar,Amritsar,2210,2420,2315,INR/quintal
+2024-10-15,wheat,Punjab,Amritsar,Amritsar,2270,2480,2375,INR/quintal
+2024-11-15,wheat,Punjab,Amritsar,Amritsar,2335,2555,2445,INR/quintal
+2024-12-15,wheat,Punjab,Amritsar,Amritsar,2390,2610,2500,INR/quintal
+2025-01-15,wheat,Punjab,Amritsar,Amritsar,2420,2650,2535,INR/quintal
+2025-02-15,wheat,Punjab,Amritsar,Amritsar,2430,2660,2545,INR/quintal
+2025-03-15,wheat,Punjab,Amritsar,Amritsar,2410,2640,2525,INR/quintal
+2025-04-15,wheat,Punjab,Amritsar,Amritsar,2375,2595,2485,INR/quintal
+2025-05-15,wheat,Punjab,Amritsar,Amritsar,2325,2545,2435,INR/quintal
+2025-06-15,wheat,Punjab,Amritsar,Amritsar,2290,2510,2400,INR/quintal
+2025-07-15,wheat,Punjab,Amritsar,Amritsar,2275,2485,2380,INR/quintal
+2025-08-15,wheat,Punjab,Amritsar,Amritsar,2285,2505,2395,INR/quintal
+2025-09-15,wheat,Punjab,Amritsar,Amritsar,2325,2545,2435,INR/quintal
+2025-10-15,wheat,Punjab,Amritsar,Amritsar,2385,2605,2495,INR/quintal
+2025-11-15,wheat,Punjab,Amritsar,Amritsar,2450,2680,2565,INR/quintal
+2025-12-15,wheat,Punjab,Amritsar,Amritsar,2505,2745,2625,INR/quintal
+2026-01-15,wheat,Punjab,Amritsar,Amritsar,2540,2780,2660,INR/quintal
+2026-02-15,wheat,Punjab,Amritsar,Amritsar,2550,2790,2670,INR/quintal
+2026-03-15,wheat,Punjab,Amritsar,Amritsar,2530,2770,2650,INR/quintal
+2026-04-15,wheat,Punjab,Amritsar,Amritsar,2490,2720,2605,INR/quintal
+2026-05-15,wheat,Punjab,Amritsar,Amritsar,2440,2670,2555,INR/quintal
+2021-06-15,wheat,Madhya Pradesh,Indore,Indore,1775,1945,1860,INR/quintal
+2021-07-15,wheat,Madhya Pradesh,Indore,Indore,1780,1950,1865,INR/quintal
+2021-08-15,wheat,Madhya Pradesh,Indore,Indore,1810,1980,1895,INR/quintal
+2021-09-15,wheat,Madhya Pradesh,Indore,Indore,1855,2025,1940,INR/quintal
+2021-10-15,wheat,Madhya Pradesh,Indore,Indore,1905,2085,1995,INR/quintal
+2021-11-15,wheat,Madhya Pradesh,Indore,Indore,1960,2140,2050,INR/quintal
+2021-12-15,wheat,Madhya Pradesh,Indore,Indore,1990,2180,2085,INR/quintal
+2022-01-15,wheat,Madhya Pradesh,Indore,Indore,2005,2195,2100,INR/quintal
+2022-02-15,wheat,Madhya Pradesh,Indore,Indore,1995,2185,2090,INR/quintal
+2022-03-15,wheat,Madhya Pradesh,Indore,Indore,1965,2155,2060,INR/quintal
+2022-04-15,wheat,Madhya Pradesh,Indore,Indore,1935,2115,2025,INR/quintal
+2022-05-15,wheat,Madhya Pradesh,Indore,Indore,1900,2080,1990,INR/quintal
+2022-06-15,wheat,Madhya Pradesh,Indore,Indore,1885,2065,1975,INR/quintal
+2022-07-15,wheat,Madhya Pradesh,Indore,Indore,1890,2070,1980,INR/quintal
+2022-08-15,wheat,Madhya Pradesh,Indore,Indore,1920,2100,2010,INR/quintal
+2022-09-15,wheat,Madhya Pradesh,Indore,Indore,1965,2155,2060,INR/quintal
+2022-10-15,wheat,Madhya Pradesh,Indore,Indore,2025,2215,2120,INR/quintal
+2022-11-15,wheat,Madhya Pradesh,Indore,Indore,2075,2275,2175,INR/quintal
+2022-12-15,wheat,Madhya Pradesh,Indore,Indore,2115,2315,2215,INR/quintal
+2023-01-15,wheat,Madhya Pradesh,Indore,Indore,2130,2330,2230,INR/quintal
+2023-02-15,wheat,Madhya Pradesh,Indore,Indore,2115,2315,2215,INR/quintal
+2023-03-15,wheat,Madhya Pradesh,Indore,Indore,2085,2285,2185,INR/quintal
+2023-04-15,wheat,Madhya Pradesh,Indore,Indore,2050,2240,2145,INR/quintal
+2023-05-15,wheat,Madhya Pradesh,Indore,Indore,2015,2205,2110,INR/quintal
+2023-06-15,wheat,Madhya Pradesh,Indore,Indore,1995,2185,2090,INR/quintal
+2023-07-15,wheat,Madhya Pradesh,Indore,Indore,2000,2190,2095,INR/quintal
+2023-08-15,wheat,Madhya Pradesh,Indore,Indore,2035,2225,2130,INR/quintal
+2023-09-15,wheat,Madhya Pradesh,Indore,Indore,2080,2280,2180,INR/quintal
+2023-10-15,wheat,Madhya Pradesh,Indore,Indore,2145,2345,2245,INR/quintal
+2023-11-15,wheat,Madhya Pradesh,Indore,Indore,2195,2405,2300,INR/quintal
+2023-12-15,wheat,Madhya Pradesh,Indore,Indore,2235,2445,2340,INR/quintal
+2024-01-15,wheat,Madhya Pradesh,Indore,Indore,2250,2460,2355,INR/quintal
+2024-02-15,wheat,Madhya Pradesh,Indore,Indore,2240,2450,2345,INR/quintal
+2024-03-15,wheat,Madhya Pradesh,Indore,Indore,2205,2415,2310,INR/quintal
+2024-04-15,wheat,Madhya Pradesh,Indore,Indore,2165,2365,2265,INR/quintal
+2024-05-15,wheat,Madhya Pradesh,Indore,Indore,2130,2330,2230,INR/quintal
+2024-06-15,wheat,Madhya Pradesh,Indore,Indore,2110,2310,2210,INR/quintal
+2024-07-15,wheat,Madhya Pradesh,Indore,Indore,2115,2315,2215,INR/quintal
+2024-08-15,wheat,Madhya Pradesh,Indore,Indore,2145,2345,2245,INR/quintal
+2024-09-15,wheat,Madhya Pradesh,Indore,Indore,2195,2405,2300,INR/quintal
+2024-10-15,wheat,Madhya Pradesh,Indore,Indore,2260,2470,2365,INR/quintal
+2024-11-15,wheat,Madhya Pradesh,Indore,Indore,2315,2535,2425,INR/quintal
+2024-12-15,wheat,Madhya Pradesh,Indore,Indore,2355,2575,2465,INR/quintal
+2025-01-15,wheat,Madhya Pradesh,Indore,Indore,2370,2590,2480,INR/quintal
+2025-02-15,wheat,Madhya Pradesh,Indore,Indore,2360,2580,2470,INR/quintal
+2025-03-15,wheat,Madhya Pradesh,Indore,Indore,2325,2545,2435,INR/quintal
+2025-04-15,wheat,Madhya Pradesh,Indore,Indore,2280,2500,2390,INR/quintal
+2025-05-15,wheat,Madhya Pradesh,Indore,Indore,2240,2450,2345,INR/quintal
+2025-06-15,wheat,Madhya Pradesh,Indore,Indore,2220,2430,2325,INR/quintal
+2025-07-15,wheat,Madhya Pradesh,Indore,Indore,2225,2435,2330,INR/quintal
+2025-08-15,wheat,Madhya Pradesh,Indore,Indore,2260,2470,2365,INR/quintal
+2025-09-15,wheat,Madhya Pradesh,Indore,Indore,2310,2530,2420,INR/quintal
+2025-10-15,wheat,Madhya Pradesh,Indore,Indore,2380,2600,2490,INR/quintal
+2025-11-15,wheat,Madhya Pradesh,Indore,Indore,2435,2665,2550,INR/quintal
+2025-12-15,wheat,Madhya Pradesh,Indore,Indore,2480,2710,2595,INR/quintal
+2026-01-15,wheat,Madhya Pradesh,Indore,Indore,2495,2725,2610,INR/quintal
+2026-02-15,wheat,Madhya Pradesh,Indore,Indore,2480,2710,2595,INR/quintal
+2026-03-15,wheat,Madhya Pradesh,Indore,Indore,2445,2675,2560,INR/quintal
+2026-04-15,wheat,Madhya Pradesh,Indore,Indore,2395,2625,2510,INR/quintal
+2026-05-15,wheat,Madhya Pradesh,Indore,Indore,2355,2575,2465,INR/quintal
+2021-06-15,maize,Karnataka,Bangalore,Bangalore,1505,1645,1575,INR/quintal
+2021-07-15,maize,Karnataka,Bangalore,Bangalore,1525,1665,1595,INR/quintal
+2021-08-15,maize,Karnataka,Bangalore,Bangalore,1560,1710,1635,INR/quintal
+2021-09-15,maize,Karnataka,Bangalore,Bangalore,1610,1760,1685,INR/quintal
+2021-10-15,maize,Karnataka,Bangalore,Bangalore,1650,1810,1730,INR/quintal
+2021-11-15,maize,Karnataka,Bangalore,Bangalore,1685,1845,1765,INR/quintal
+2021-12-15,maize,Karnataka,Bangalore,Bangalore,1705,1865,1785,INR/quintal
+2022-01-15,maize,Karnataka,Bangalore,Bangalore,1705,1865,1785,INR/quintal
+2022-02-15,maize,Karnataka,Bangalore,Bangalore,1685,1845,1765,INR/quintal
+2022-03-15,maize,Karnataka,Bangalore,Bangalore,1655,1815,1735,INR/quintal
+2022-04-15,maize,Karnataka,Bangalore,Bangalore,1630,1780,1705,INR/quintal
+2022-05-15,maize,Karnataka,Bangalore,Bangalore,1610,1760,1685,INR/quintal
+2022-06-15,maize,Karnataka,Bangalore,Bangalore,1615,1765,1690,INR/quintal
+2022-07-15,maize,Karnataka,Bangalore,Bangalore,1635,1785,1710,INR/quintal
+2022-08-15,maize,Karnataka,Bangalore,Bangalore,1670,1830,1750,INR/quintal
+2022-09-15,maize,Karnataka,Bangalore,Bangalore,1720,1880,1800,INR/quintal
+2022-10-15,maize,Karnataka,Bangalore,Bangalore,1765,1935,1850,INR/quintal
+2022-11-15,maize,Karnataka,Bangalore,Bangalore,1805,1975,1890,INR/quintal
+2022-12-15,maize,Karnataka,Bangalore,Bangalore,1825,1995,1910,INR/quintal
+2023-01-15,maize,Karnataka,Bangalore,Bangalore,1820,1990,1905,INR/quintal
+2023-02-15,maize,Karnataka,Bangalore,Bangalore,1800,1970,1885,INR/quintal
+2023-03-15,maize,Karnataka,Bangalore,Bangalore,1765,1935,1850,INR/quintal
+2023-04-15,maize,Karnataka,Bangalore,Bangalore,1740,1900,1820,INR/quintal
+2023-05-15,maize,Karnataka,Bangalore,Bangalore,1720,1880,1800,INR/quintal
+2023-06-15,maize,Karnataka,Bangalore,Bangalore,1720,1880,1800,INR/quintal
+2023-07-15,maize,Karnataka,Bangalore,Bangalore,1745,1905,1825,INR/quintal
+2023-08-15,maize,Karnataka,Bangalore,Bangalore,1780,1950,1865,INR/quintal
+2023-09-15,maize,Karnataka,Bangalore,Bangalore,1835,2005,1920,INR/quintal
+2023-10-15,maize,Karnataka,Bangalore,Bangalore,1885,2065,1975,INR/quintal
+2023-11-15,maize,Karnataka,Bangalore,Bangalore,1925,2105,2015,INR/quintal
+2023-12-15,maize,Karnataka,Bangalore,Bangalore,1940,2120,2030,INR/quintal
+2024-01-15,maize,Karnataka,Bangalore,Bangalore,1940,2120,2030,INR/quintal
+2024-02-15,maize,Karnataka,Bangalore,Bangalore,1915,2095,2005,INR/quintal
+2024-03-15,maize,Karnataka,Bangalore,Bangalore,1880,2060,1970,INR/quintal
+2024-04-15,maize,Karnataka,Bangalore,Bangalore,1850,2020,1935,INR/quintal
+2024-05-15,maize,Karnataka,Bangalore,Bangalore,1830,2000,1915,INR/quintal
+2024-06-15,maize,Karnataka,Bangalore,Bangalore,1830,2000,1915,INR/quintal
+2024-07-15,maize,Karnataka,Bangalore,Bangalore,1855,2025,1940,INR/quintal
+2024-08-15,maize,Karnataka,Bangalore,Bangalore,1895,2075,1985,INR/quintal
+2024-09-15,maize,Karnataka,Bangalore,Bangalore,1950,2130,2040,INR/quintal
+2024-10-15,maize,Karnataka,Bangalore,Bangalore,2000,2190,2095,INR/quintal
+2024-11-15,maize,Karnataka,Bangalore,Bangalore,2040,2230,2135,INR/quintal
+2024-12-15,maize,Karnataka,Bangalore,Bangalore,2060,2250,2155,INR/quintal
+2025-01-15,maize,Karnataka,Bangalore,Bangalore,2055,2245,2150,INR/quintal
+2025-02-15,maize,Karnataka,Bangalore,Bangalore,2030,2220,2125,INR/quintal
+2025-03-15,maize,Karnataka,Bangalore,Bangalore,1990,2180,2085,INR/quintal
+2025-04-15,maize,Karnataka,Bangalore,Bangalore,1960,2140,2050,INR/quintal
+2025-05-15,maize,Karnataka,Bangalore,Bangalore,1935,2115,2025,INR/quintal
+2025-06-15,maize,Karnataka,Bangalore,Bangalore,1935,2115,2025,INR/quintal
+2025-07-15,maize,Karnataka,Bangalore,Bangalore,1960,2140,2050,INR/quintal
+2025-08-15,maize,Karnataka,Bangalore,Bangalore,2005,2195,2100,INR/quintal
+2025-09-15,maize,Karnataka,Bangalore,Bangalore,2060,2250,2155,INR/quintal
+2025-10-15,maize,Karnataka,Bangalore,Bangalore,2115,2315,2215,INR/quintal
+2025-11-15,maize,Karnataka,Bangalore,Bangalore,2160,2360,2260,INR/quintal
+2025-12-15,maize,Karnataka,Bangalore,Bangalore,2175,2385,2280,INR/quintal
+2026-01-15,maize,Karnataka,Bangalore,Bangalore,2175,2375,2275,INR/quintal
+2026-02-15,maize,Karnataka,Bangalore,Bangalore,2145,2345,2245,INR/quintal
+2026-03-15,maize,Karnataka,Bangalore,Bangalore,2105,2305,2205,INR/quintal
+2026-04-15,maize,Karnataka,Bangalore,Bangalore,2070,2260,2165,INR/quintal
+2026-05-15,maize,Karnataka,Bangalore,Bangalore,2045,2235,2140,INR/quintal
+2021-06-15,maize,Maharashtra,Pune,Pune,1555,1705,1630,INR/quintal
+2021-07-15,maize,Maharashtra,Pune,Pune,1590,1740,1665,INR/quintal
+2021-08-15,maize,Maharashtra,Pune,Pune,1635,1785,1710,INR/quintal
+2021-09-15,maize,Maharashtra,Pune,Pune,1680,1840,1760,INR/quintal
+2021-10-15,maize,Maharashtra,Pune,Pune,1720,1880,1800,INR/quintal
+2021-11-15,maize,Maharashtra,Pune,Pune,1740,1900,1820,INR/quintal
+2021-12-15,maize,Maharashtra,Pune,Pune,1745,1905,1825,INR/quintal
+2022-01-15,maize,Maharashtra,Pune,Pune,1725,1885,1805,INR/quintal
+2022-02-15,maize,Maharashtra,Pune,Pune,1695,1855,1775,INR/quintal
+2022-03-15,maize,Maharashtra,Pune,Pune,1660,1820,1740,INR/quintal
+2022-04-15,maize,Maharashtra,Pune,Pune,1645,1795,1720,INR/quintal
+2022-05-15,maize,Maharashtra,Pune,Pune,1640,1790,1715,INR/quintal
+2022-06-15,maize,Maharashtra,Pune,Pune,1650,1810,1730,INR/quintal
+2022-07-15,maize,Maharashtra,Pune,Pune,1685,1845,1765,INR/quintal
+2022-08-15,maize,Maharashtra,Pune,Pune,1735,1895,1815,INR/quintal
+2022-09-15,maize,Maharashtra,Pune,Pune,1780,1950,1865,INR/quintal
+2022-10-15,maize,Maharashtra,Pune,Pune,1820,1990,1905,INR/quintal
+2022-11-15,maize,Maharashtra,Pune,Pune,1845,2015,1930,INR/quintal
+2022-12-15,maize,Maharashtra,Pune,Pune,1845,2015,1930,INR/quintal
+2023-01-15,maize,Maharashtra,Pune,Pune,1825,1995,1910,INR/quintal
+2023-02-15,maize,Maharashtra,Pune,Pune,1795,1965,1880,INR/quintal
+2023-03-15,maize,Maharashtra,Pune,Pune,1760,1930,1845,INR/quintal
+2023-04-15,maize,Maharashtra,Pune,Pune,1740,1900,1820,INR/quintal
+2023-05-15,maize,Maharashtra,Pune,Pune,1735,1895,1815,INR/quintal
+2023-06-15,maize,Maharashtra,Pune,Pune,1750,1910,1830,INR/quintal
+2023-07-15,maize,Maharashtra,Pune,Pune,1785,1955,1870,INR/quintal
+2023-08-15,maize,Maharashtra,Pune,Pune,1835,2005,1920,INR/quintal
+2023-09-15,maize,Maharashtra,Pune,Pune,1880,2060,1970,INR/quintal
+2023-10-15,maize,Maharashtra,Pune,Pune,1925,2105,2015,INR/quintal
+2023-11-15,maize,Maharashtra,Pune,Pune,1950,2130,2040,INR/quintal
+2023-12-15,maize,Maharashtra,Pune,Pune,1950,2130,2040,INR/quintal
+2024-01-15,maize,Maharashtra,Pune,Pune,1925,2105,2015,INR/quintal
+2024-02-15,maize,Maharashtra,Pune,Pune,1890,2070,1980,INR/quintal
+2024-03-15,maize,Maharashtra,Pune,Pune,1855,2035,1945,INR/quintal
+2024-04-15,maize,Maharashtra,Pune,Pune,1835,2005,1920,INR/quintal
+2024-05-15,maize,Maharashtra,Pune,Pune,1830,2000,1915,INR/quintal
+2024-06-15,maize,Maharashtra,Pune,Pune,1845,2015,1930,INR/quintal
+2024-07-15,maize,Maharashtra,Pune,Pune,1880,2060,1970,INR/quintal
+2024-08-15,maize,Maharashtra,Pune,Pune,1935,2115,2025,INR/quintal
+2024-09-15,maize,Maharashtra,Pune,Pune,1985,2175,2080,INR/quintal
+2024-10-15,maize,Maharashtra,Pune,Pune,2025,2215,2120,INR/quintal
+2024-11-15,maize,Maharashtra,Pune,Pune,2050,2240,2145,INR/quintal
+2024-12-15,maize,Maharashtra,Pune,Pune,2050,2240,2145,INR/quintal
+2025-01-15,maize,Maharashtra,Pune,Pune,2030,2220,2125,INR/quintal
+2025-02-15,maize,Maharashtra,Pune,Pune,1990,2180,2085,INR/quintal
+2025-03-15,maize,Maharashtra,Pune,Pune,1955,2135,2045,INR/quintal
+2025-04-15,maize,Maharashtra,Pune,Pune,1930,2110,2020,INR/quintal
+2025-05-15,maize,Maharashtra,Pune,Pune,1920,2100,2010,INR/quintal
+2025-06-15,maize,Maharashtra,Pune,Pune,1940,2120,2030,INR/quintal
+2025-07-15,maize,Maharashtra,Pune,Pune,1975,2165,2070,INR/quintal
+2025-08-15,maize,Maharashtra,Pune,Pune,2030,2220,2125,INR/quintal
+2025-09-15,maize,Maharashtra,Pune,Pune,2085,2285,2185,INR/quintal
+2025-10-15,maize,Maharashtra,Pune,Pune,2130,2330,2230,INR/quintal
+2025-11-15,maize,Maharashtra,Pune,Pune,2155,2355,2255,INR/quintal
+2025-12-15,maize,Maharashtra,Pune,Pune,2155,2355,2255,INR/quintal
+2026-01-15,maize,Maharashtra,Pune,Pune,2130,2330,2230,INR/quintal
+2026-02-15,maize,Maharashtra,Pune,Pune,2090,2290,2190,INR/quintal
+2026-03-15,maize,Maharashtra,Pune,Pune,2055,2245,2150,INR/quintal
+2026-04-15,maize,Maharashtra,Pune,Pune,2025,2215,2120,INR/quintal
+2026-05-15,maize,Maharashtra,Pune,Pune,2015,2205,2110,INR/quintal
+2021-06-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1595,1745,1670,INR/quintal
+2021-07-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1640,1790,1715,INR/quintal
+2021-08-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1685,1845,1765,INR/quintal
+2021-09-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1730,1890,1810,INR/quintal
+2021-10-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1750,1920,1835,INR/quintal
+2021-11-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1760,1930,1845,INR/quintal
+2021-12-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1750,1910,1830,INR/quintal
+2022-01-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1720,1880,1800,INR/quintal
+2022-02-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1690,1850,1770,INR/quintal
+2022-03-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1665,1825,1745,INR/quintal
+2022-04-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1655,1815,1735,INR/quintal
+2022-05-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1665,1825,1745,INR/quintal
+2022-06-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1700,1860,1780,INR/quintal
+2022-07-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1750,1910,1830,INR/quintal
+2022-08-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1795,1965,1880,INR/quintal
+2022-09-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1840,2010,1925,INR/quintal
+2022-10-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1865,2045,1955,INR/quintal
+2022-11-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1870,2050,1960,INR/quintal
+2022-12-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1855,2035,1945,INR/quintal
+2023-01-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1830,2000,1915,INR/quintal
+2023-02-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1795,1965,1880,INR/quintal
+2023-03-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1770,1940,1855,INR/quintal
+2023-04-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1760,1930,1845,INR/quintal
+2023-05-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1770,1940,1855,INR/quintal
+2023-06-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1805,1975,1890,INR/quintal
+2023-07-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1855,2025,1940,INR/quintal
+2023-08-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1905,2085,1995,INR/quintal
+2023-09-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1955,2135,2045,INR/quintal
+2023-10-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1980,2170,2075,INR/quintal
+2023-11-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1985,2175,2080,INR/quintal
+2023-12-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1970,2160,2065,INR/quintal
+2024-01-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1940,2120,2030,INR/quintal
+2024-02-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1905,2085,1995,INR/quintal
+2024-03-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1875,2055,1965,INR/quintal
+2024-04-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1860,2040,1950,INR/quintal
+2024-05-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1875,2055,1965,INR/quintal
+2024-06-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1910,2090,2000,INR/quintal
+2024-07-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1965,2145,2055,INR/quintal
+2024-08-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2015,2205,2110,INR/quintal
+2024-09-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2065,2255,2160,INR/quintal
+2024-10-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2090,2290,2190,INR/quintal
+2024-11-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2100,2300,2200,INR/quintal
+2024-12-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2080,2280,2180,INR/quintal
+2025-01-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2050,2240,2145,INR/quintal
+2025-02-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2010,2200,2105,INR/quintal
+2025-03-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1980,2170,2075,INR/quintal
+2025-04-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1965,2155,2060,INR/quintal
+2025-05-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,1980,2170,2075,INR/quintal
+2025-06-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2015,2205,2110,INR/quintal
+2025-07-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2070,2260,2165,INR/quintal
+2025-08-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2125,2325,2225,INR/quintal
+2025-09-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2175,2385,2280,INR/quintal
+2025-10-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2205,2415,2310,INR/quintal
+2025-11-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2215,2425,2320,INR/quintal
+2025-12-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2195,2405,2300,INR/quintal
+2026-01-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2160,2360,2260,INR/quintal
+2026-02-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2120,2320,2220,INR/quintal
+2026-03-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2085,2285,2185,INR/quintal
+2026-04-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2070,2270,2170,INR/quintal
+2026-05-15,maize,Telangana,Nizamabad,Nizamabad Shraddhanand Gunj,2085,2285,2185,INR/quintal
+2021-06-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5085,5565,5325,INR/quintal
+2021-07-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5230,5720,5475,INR/quintal
+2021-08-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5360,5860,5610,INR/quintal
+2021-09-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5445,5955,5700,INR/quintal
+2021-10-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5470,5990,5730,INR/quintal
+2021-11-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5435,5945,5690,INR/quintal
+2021-12-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5355,5855,5605,INR/quintal
+2022-01-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5250,5750,5500,INR/quintal
+2022-02-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5160,5650,5405,INR/quintal
+2022-03-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5115,5595,5355,INR/quintal
+2022-04-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5130,5610,5370,INR/quintal
+2022-05-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5205,5695,5450,INR/quintal
+2022-06-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5330,5830,5580,INR/quintal
+2022-07-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5475,5995,5735,INR/quintal
+2022-08-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5610,6140,5875,INR/quintal
+2022-09-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5700,6240,5970,INR/quintal
+2022-10-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5730,6270,6000,INR/quintal
+2022-11-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5690,6230,5960,INR/quintal
+2022-12-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5605,6135,5870,INR/quintal
+2023-01-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5495,6015,5755,INR/quintal
+2023-02-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5405,5915,5660,INR/quintal
+2023-03-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5355,5855,5605,INR/quintal
+2023-04-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5365,5875,5620,INR/quintal
+2023-05-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5445,5955,5700,INR/quintal
+2023-06-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5575,6105,5840,INR/quintal
+2023-07-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5730,6270,6000,INR/quintal
+2023-08-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5870,6420,6145,INR/quintal
+2023-09-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5960,6520,6240,INR/quintal
+2023-10-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5990,6550,6270,INR/quintal
+2023-11-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5950,6510,6230,INR/quintal
+2023-12-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5860,6410,6135,INR/quintal
+2024-01-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5745,6285,6015,INR/quintal
+2024-02-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5645,6175,5910,INR/quintal
+2024-03-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5590,6120,5855,INR/quintal
+2024-04-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5605,6135,5870,INR/quintal
+2024-05-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5685,6225,5955,INR/quintal
+2024-06-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5820,6370,6095,INR/quintal
+2024-07-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5980,6540,6260,INR/quintal
+2024-08-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6120,6700,6410,INR/quintal
+2024-09-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6220,6810,6515,INR/quintal
+2024-10-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6250,6840,6545,INR/quintal
+2024-11-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6210,6790,6500,INR/quintal
+2024-12-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6110,6690,6400,INR/quintal
+2025-01-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5995,6555,6275,INR/quintal
+2025-02-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5890,6440,6165,INR/quintal
+2025-03-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5830,6380,6105,INR/quintal
+2025-04-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5840,6390,6115,INR/quintal
+2025-05-15,cotton,Gujarat,Ahmedabad,Ahmedabad,5925,6485,6205,INR/quintal
+2025-06-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6065,6635,6350,INR/quintal
+2025-07-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6230,6820,6525,INR/quintal
+2025-08-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6380,6980,6680,INR/quintal
+2025-09-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6480,7090,6785,INR/quintal
+2025-10-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6510,7120,6815,INR/quintal
+2025-11-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6465,7075,6770,INR/quintal
+2025-12-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6360,6960,6660,INR/quintal
+2026-01-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6235,6825,6530,INR/quintal
+2026-02-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6125,6705,6415,INR/quintal
+2026-03-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6065,6635,6350,INR/quintal
+2026-04-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6080,6650,6365,INR/quintal
+2026-05-15,cotton,Gujarat,Ahmedabad,Ahmedabad,6165,6745,6455,INR/quintal
+2021-06-15,cotton,Maharashtra,Nagpur,Nagpur,5080,5560,5320,INR/quintal
+2021-07-15,cotton,Maharashtra,Nagpur,Nagpur,5215,5705,5460,INR/quintal
+2021-08-15,cotton,Maharashtra,Nagpur,Nagpur,5310,5810,5560,INR/quintal
+2021-09-15,cotton,Maharashtra,Nagpur,Nagpur,5355,5855,5605,INR/quintal
+2021-10-15,cotton,Maharashtra,Nagpur,Nagpur,5335,5835,5585,INR/quintal
+2021-11-15,cotton,Maharashtra,Nagpur,Nagpur,5260,5760,5510,INR/quintal
+2021-12-15,cotton,Maharashtra,Nagpur,Nagpur,5165,5655,5410,INR/quintal
+2022-01-15,cotton,Maharashtra,Nagpur,Nagpur,5070,5550,5310,INR/quintal
+2022-02-15,cotton,Maharashtra,Nagpur,Nagpur,5015,5485,5250,INR/quintal
+2022-03-15,cotton,Maharashtra,Nagpur,Nagpur,5015,5485,5250,INR/quintal
+2022-04-15,cotton,Maharashtra,Nagpur,Nagpur,5075,5555,5315,INR/quintal
+2022-05-15,cotton,Maharashtra,Nagpur,Nagpur,5190,5680,5435,INR/quintal
+2022-06-15,cotton,Maharashtra,Nagpur,Nagpur,5330,5830,5580,INR/quintal
+2022-07-15,cotton,Maharashtra,Nagpur,Nagpur,5465,5985,5725,INR/quintal
+2022-08-15,cotton,Maharashtra,Nagpur,Nagpur,5570,6090,5830,INR/quintal
+2022-09-15,cotton,Maharashtra,Nagpur,Nagpur,5615,6145,5880,INR/quintal
+2022-10-15,cotton,Maharashtra,Nagpur,Nagpur,5590,6120,5855,INR/quintal
+2022-11-15,cotton,Maharashtra,Nagpur,Nagpur,5515,6035,5775,INR/quintal
+2022-12-15,cotton,Maharashtra,Nagpur,Nagpur,5415,5925,5670,INR/quintal
+2023-01-15,cotton,Maharashtra,Nagpur,Nagpur,5315,5815,5565,INR/quintal
+2023-02-15,cotton,Maharashtra,Nagpur,Nagpur,5250,5750,5500,INR/quintal
+2023-03-15,cotton,Maharashtra,Nagpur,Nagpur,5250,5750,5500,INR/quintal
+2023-04-15,cotton,Maharashtra,Nagpur,Nagpur,5315,5815,5565,INR/quintal
+2023-05-15,cotton,Maharashtra,Nagpur,Nagpur,5435,5945,5690,INR/quintal
+2023-06-15,cotton,Maharashtra,Nagpur,Nagpur,5580,6110,5845,INR/quintal
+2023-07-15,cotton,Maharashtra,Nagpur,Nagpur,5725,6265,5995,INR/quintal
+2023-08-15,cotton,Maharashtra,Nagpur,Nagpur,5830,6380,6105,INR/quintal
+2023-09-15,cotton,Maharashtra,Nagpur,Nagpur,5875,6425,6150,INR/quintal
+2023-10-15,cotton,Maharashtra,Nagpur,Nagpur,5850,6400,6125,INR/quintal
+2023-11-15,cotton,Maharashtra,Nagpur,Nagpur,5770,6310,6040,INR/quintal
+2023-12-15,cotton,Maharashtra,Nagpur,Nagpur,5660,6190,5925,INR/quintal
+2024-01-15,cotton,Maharashtra,Nagpur,Nagpur,5560,6080,5820,INR/quintal
+2024-02-15,cotton,Maharashtra,Nagpur,Nagpur,5490,6010,5750,INR/quintal
+2024-03-15,cotton,Maharashtra,Nagpur,Nagpur,5485,6005,5745,INR/quintal
+2024-04-15,cotton,Maharashtra,Nagpur,Nagpur,5555,6075,5815,INR/quintal
+2024-05-15,cotton,Maharashtra,Nagpur,Nagpur,5675,6215,5945,INR/quintal
+2024-06-15,cotton,Maharashtra,Nagpur,Nagpur,5830,6380,6105,INR/quintal
+2024-07-15,cotton,Maharashtra,Nagpur,Nagpur,5980,6540,6260,INR/quintal
+2024-08-15,cotton,Maharashtra,Nagpur,Nagpur,6090,6660,6375,INR/quintal
+2024-09-15,cotton,Maharashtra,Nagpur,Nagpur,6130,6710,6420,INR/quintal
+2024-10-15,cotton,Maharashtra,Nagpur,Nagpur,6105,6685,6395,INR/quintal
+2024-11-15,cotton,Maharashtra,Nagpur,Nagpur,6020,6590,6305,INR/quintal
+2024-12-15,cotton,Maharashtra,Nagpur,Nagpur,5905,6465,6185,INR/quintal
+2025-01-15,cotton,Maharashtra,Nagpur,Nagpur,5795,6345,6070,INR/quintal
+2025-02-15,cotton,Maharashtra,Nagpur,Nagpur,5730,6270,6000,INR/quintal
+2025-03-15,cotton,Maharashtra,Nagpur,Nagpur,5725,6265,5995,INR/quintal
+2025-04-15,cotton,Maharashtra,Nagpur,Nagpur,5790,6340,6065,INR/quintal
+2025-05-15,cotton,Maharashtra,Nagpur,Nagpur,5920,6480,6200,INR/quintal
+2025-06-15,cotton,Maharashtra,Nagpur,Nagpur,6080,6650,6365,INR/quintal
+2025-07-15,cotton,Maharashtra,Nagpur,Nagpur,6230,6820,6525,INR/quintal
+2025-08-15,cotton,Maharashtra,Nagpur,Nagpur,6345,6945,6645,INR/quintal
+2025-09-15,cotton,Maharashtra,Nagpur,Nagpur,6395,6995,6695,INR/quintal
+2025-10-15,cotton,Maharashtra,Nagpur,Nagpur,6365,6965,6665,INR/quintal
+2025-11-15,cotton,Maharashtra,Nagpur,Nagpur,6275,6865,6570,INR/quintal
+2025-12-15,cotton,Maharashtra,Nagpur,Nagpur,6155,6735,6445,INR/quintal
+2026-01-15,cotton,Maharashtra,Nagpur,Nagpur,6040,6610,6325,INR/quintal
+2026-02-15,cotton,Maharashtra,Nagpur,Nagpur,5970,6530,6250,INR/quintal
+2026-03-15,cotton,Maharashtra,Nagpur,Nagpur,5965,6525,6245,INR/quintal
+2026-04-15,cotton,Maharashtra,Nagpur,Nagpur,6030,6600,6315,INR/quintal
+2026-05-15,cotton,Maharashtra,Nagpur,Nagpur,6165,6745,6455,INR/quintal
+2021-06-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5315,5815,5565,INR/quintal
+2021-07-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5425,5935,5680,INR/quintal
+2021-08-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5485,6005,5745,INR/quintal
+2021-09-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5480,6000,5740,INR/quintal
+2021-10-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5420,5930,5675,INR/quintal
+2021-11-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5325,5825,5575,INR/quintal
+2021-12-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5225,5715,5470,INR/quintal
+2022-01-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5150,5640,5395,INR/quintal
+2022-02-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5140,5620,5380,INR/quintal
+2022-03-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5185,5675,5430,INR/quintal
+2022-04-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5295,5795,5545,INR/quintal
+2022-05-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5435,5945,5690,INR/quintal
+2022-06-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5580,6110,5845,INR/quintal
+2022-07-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5695,6235,5965,INR/quintal
+2022-08-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5760,6300,6030,INR/quintal
+2022-09-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5755,6295,6025,INR/quintal
+2022-10-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5685,6225,5955,INR/quintal
+2022-11-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5585,6115,5850,INR/quintal
+2022-12-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5480,6000,5740,INR/quintal
+2023-01-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5405,5915,5660,INR/quintal
+2023-02-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5385,5895,5640,INR/quintal
+2023-03-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5440,5950,5695,INR/quintal
+2023-04-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5550,6070,5810,INR/quintal
+2023-05-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5695,6235,5965,INR/quintal
+2023-06-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5850,6400,6125,INR/quintal
+2023-07-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5970,6530,6250,INR/quintal
+2023-08-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6030,6600,6315,INR/quintal
+2023-09-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6025,6595,6310,INR/quintal
+2023-10-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5955,6515,6235,INR/quintal
+2023-11-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5850,6400,6125,INR/quintal
+2023-12-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5735,6275,6005,INR/quintal
+2024-01-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5660,6190,5925,INR/quintal
+2024-02-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5640,6170,5905,INR/quintal
+2024-03-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5690,6230,5960,INR/quintal
+2024-04-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5805,6355,6080,INR/quintal
+2024-05-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5960,6520,6240,INR/quintal
+2024-06-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6115,6695,6405,INR/quintal
+2024-07-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6240,6830,6535,INR/quintal
+2024-08-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6310,6900,6605,INR/quintal
+2024-09-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6300,6890,6595,INR/quintal
+2024-10-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6220,6810,6515,INR/quintal
+2024-11-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6110,6690,6400,INR/quintal
+2024-12-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5995,6555,6275,INR/quintal
+2025-01-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5910,6470,6190,INR/quintal
+2025-02-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5890,6440,6165,INR/quintal
+2025-03-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,5940,6500,6220,INR/quintal
+2025-04-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6060,6630,6345,INR/quintal
+2025-05-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6220,6810,6515,INR/quintal
+2025-06-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6385,6985,6685,INR/quintal
+2025-07-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6515,7125,6820,INR/quintal
+2025-08-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6580,7200,6890,INR/quintal
+2025-09-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6570,7190,6880,INR/quintal
+2025-10-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6495,7105,6800,INR/quintal
+2025-11-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6375,6975,6675,INR/quintal
+2025-12-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6250,6840,6545,INR/quintal
+2026-01-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6165,6745,6455,INR/quintal
+2026-02-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6140,6720,6430,INR/quintal
+2026-03-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6195,6775,6485,INR/quintal
+2026-04-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6315,6915,6615,INR/quintal
+2026-05-15,cotton,Telangana,Warangal,Warangal Enumamula Mandi,6485,7095,6790,INR/quintal
+2021-06-15,chickpea,Madhya Pradesh,Sehore,Sehore,4445,4865,4655,INR/quintal
+2021-07-15,chickpea,Madhya Pradesh,Sehore,Sehore,4510,4930,4720,INR/quintal
+2021-08-15,chickpea,Madhya Pradesh,Sehore,Sehore,4515,4945,4730,INR/quintal
+2021-09-15,chickpea,Madhya Pradesh,Sehore,Sehore,4475,4895,4685,INR/quintal
+2021-10-15,chickpea,Madhya Pradesh,Sehore,Sehore,4405,4815,4610,INR/quintal
+2021-11-15,chickpea,Madhya Pradesh,Sehore,Sehore,4315,4725,4520,INR/quintal
+2021-12-15,chickpea,Madhya Pradesh,Sehore,Sehore,4255,4655,4455,INR/quintal
+2022-01-15,chickpea,Madhya Pradesh,Sehore,Sehore,4225,4625,4425,INR/quintal
+2022-02-15,chickpea,Madhya Pradesh,Sehore,Sehore,4255,4655,4455,INR/quintal
+2022-03-15,chickpea,Madhya Pradesh,Sehore,Sehore,4335,4745,4540,INR/quintal
+2022-04-15,chickpea,Madhya Pradesh,Sehore,Sehore,4445,4865,4655,INR/quintal
+2022-05-15,chickpea,Madhya Pradesh,Sehore,Sehore,4570,5000,4785,INR/quintal
+2022-06-15,chickpea,Madhya Pradesh,Sehore,Sehore,4675,5115,4895,INR/quintal
+2022-07-15,chickpea,Madhya Pradesh,Sehore,Sehore,4735,5185,4960,INR/quintal
+2022-08-15,chickpea,Madhya Pradesh,Sehore,Sehore,4740,5190,4965,INR/quintal
+2022-09-15,chickpea,Madhya Pradesh,Sehore,Sehore,4700,5140,4920,INR/quintal
+2022-10-15,chickpea,Madhya Pradesh,Sehore,Sehore,4620,5060,4840,INR/quintal
+2022-11-15,chickpea,Madhya Pradesh,Sehore,Sehore,4530,4960,4745,INR/quintal
+2022-12-15,chickpea,Madhya Pradesh,Sehore,Sehore,4465,4885,4675,INR/quintal
+2023-01-15,chickpea,Madhya Pradesh,Sehore,Sehore,4435,4855,4645,INR/quintal
+2023-02-15,chickpea,Madhya Pradesh,Sehore,Sehore,4465,4885,4675,INR/quintal
+2023-03-15,chickpea,Madhya Pradesh,Sehore,Sehore,4545,4975,4760,INR/quintal
+2023-04-15,chickpea,Madhya Pradesh,Sehore,Sehore,4660,5100,4880,INR/quintal
+2023-05-15,chickpea,Madhya Pradesh,Sehore,Sehore,4790,5240,5015,INR/quintal
+2023-06-15,chickpea,Madhya Pradesh,Sehore,Sehore,4900,5360,5130,INR/quintal
+2023-07-15,chickpea,Madhya Pradesh,Sehore,Sehore,4960,5430,5195,INR/quintal
+2023-08-15,chickpea,Madhya Pradesh,Sehore,Sehore,4970,5440,5205,INR/quintal
+2023-09-15,chickpea,Madhya Pradesh,Sehore,Sehore,4925,5385,5155,INR/quintal
+2023-10-15,chickpea,Madhya Pradesh,Sehore,Sehore,4840,5300,5070,INR/quintal
+2023-11-15,chickpea,Madhya Pradesh,Sehore,Sehore,4745,5195,4970,INR/quintal
+2023-12-15,chickpea,Madhya Pradesh,Sehore,Sehore,4675,5115,4895,INR/quintal
+2024-01-15,chickpea,Madhya Pradesh,Sehore,Sehore,4640,5080,4860,INR/quintal
+2024-02-15,chickpea,Madhya Pradesh,Sehore,Sehore,4675,5115,4895,INR/quintal
+2024-03-15,chickpea,Madhya Pradesh,Sehore,Sehore,4755,5205,4980,INR/quintal
+2024-04-15,chickpea,Madhya Pradesh,Sehore,Sehore,4880,5340,5110,INR/quintal
+2024-05-15,chickpea,Madhya Pradesh,Sehore,Sehore,5010,5480,5245,INR/quintal
+2024-06-15,chickpea,Madhya Pradesh,Sehore,Sehore,5125,5605,5365,INR/quintal
+2024-07-15,chickpea,Madhya Pradesh,Sehore,Sehore,5190,5680,5435,INR/quintal
+2024-08-15,chickpea,Madhya Pradesh,Sehore,Sehore,5195,5685,5440,INR/quintal
+2024-09-15,chickpea,Madhya Pradesh,Sehore,Sehore,5145,5635,5390,INR/quintal
+2024-10-15,chickpea,Madhya Pradesh,Sehore,Sehore,5055,5535,5295,INR/quintal
+2024-11-15,chickpea,Madhya Pradesh,Sehore,Sehore,4960,5430,5195,INR/quintal
+2024-12-15,chickpea,Madhya Pradesh,Sehore,Sehore,4880,5340,5110,INR/quintal
+2025-01-15,chickpea,Madhya Pradesh,Sehore,Sehore,4850,5310,5080,INR/quintal
+2025-02-15,chickpea,Madhya Pradesh,Sehore,Sehore,4880,5340,5110,INR/quintal
+2025-03-15,chickpea,Madhya Pradesh,Sehore,Sehore,4965,5435,5200,INR/quintal
+2025-04-15,chickpea,Madhya Pradesh,Sehore,Sehore,5095,5575,5335,INR/quintal
+2025-05-15,chickpea,Madhya Pradesh,Sehore,Sehore,5235,5725,5480,INR/quintal
+2025-06-15,chickpea,Madhya Pradesh,Sehore,Sehore,5350,5850,5600,INR/quintal
+2025-07-15,chickpea,Madhya Pradesh,Sehore,Sehore,5415,5925,5670,INR/quintal
+2025-08-15,chickpea,Madhya Pradesh,Sehore,Sehore,5425,5935,5680,INR/quintal
+2025-09-15,chickpea,Madhya Pradesh,Sehore,Sehore,5370,5880,5625,INR/quintal
+2025-10-15,chickpea,Madhya Pradesh,Sehore,Sehore,5275,5775,5525,INR/quintal
+2025-11-15,chickpea,Madhya Pradesh,Sehore,Sehore,5175,5665,5420,INR/quintal
+2025-12-15,chickpea,Madhya Pradesh,Sehore,Sehore,5090,5570,5330,INR/quintal
+2026-01-15,chickpea,Madhya Pradesh,Sehore,Sehore,5060,5540,5300,INR/quintal
+2026-02-15,chickpea,Madhya Pradesh,Sehore,Sehore,5090,5570,5330,INR/quintal
+2026-03-15,chickpea,Madhya Pradesh,Sehore,Sehore,5180,5670,5425,INR/quintal
+2026-04-15,chickpea,Madhya Pradesh,Sehore,Sehore,5310,5810,5560,INR/quintal
+2026-05-15,chickpea,Madhya Pradesh,Sehore,Sehore,5455,5965,5710,INR/quintal
+2021-06-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4430,4850,4640,INR/quintal
+2021-07-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4455,4875,4665,INR/quintal
+2021-08-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4420,4840,4630,INR/quintal
+2021-09-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4355,4765,4560,INR/quintal
+2021-10-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4275,4675,4475,INR/quintal
+2021-11-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4200,4600,4400,INR/quintal
+2021-12-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4165,4555,4360,INR/quintal
+2022-01-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4180,4570,4375,INR/quintal
+2022-02-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4245,4645,4445,INR/quintal
+2022-03-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4350,4760,4555,INR/quintal
+2022-04-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4470,4890,4680,INR/quintal
+2022-05-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4575,5005,4790,INR/quintal
+2022-06-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4645,5085,4865,INR/quintal
+2022-07-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4670,5110,4890,INR/quintal
+2022-08-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4635,5075,4855,INR/quintal
+2022-09-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4565,4995,4780,INR/quintal
+2022-10-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4475,4895,4685,INR/quintal
+2022-11-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4400,4810,4605,INR/quintal
+2022-12-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4360,4770,4565,INR/quintal
+2023-01-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4375,4785,4580,INR/quintal
+2023-02-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4445,4865,4655,INR/quintal
+2023-03-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4550,4980,4765,INR/quintal
+2023-04-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4675,5115,4895,INR/quintal
+2023-05-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4790,5240,5015,INR/quintal
+2023-06-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4860,5320,5090,INR/quintal
+2023-07-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4885,5345,5115,INR/quintal
+2023-08-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4845,5305,5075,INR/quintal
+2023-09-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4770,5220,4995,INR/quintal
+2023-10-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4680,5120,4900,INR/quintal
+2023-11-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4600,5030,4815,INR/quintal
+2023-12-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4560,4990,4775,INR/quintal
+2024-01-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4575,5005,4790,INR/quintal
+2024-02-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4640,5080,4860,INR/quintal
+2024-03-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4755,5205,4980,INR/quintal
+2024-04-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4885,5345,5115,INR/quintal
+2024-05-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5000,5470,5235,INR/quintal
+2024-06-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5075,5555,5315,INR/quintal
+2024-07-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5100,5580,5340,INR/quintal
+2024-08-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5060,5540,5300,INR/quintal
+2024-09-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4980,5450,5215,INR/quintal
+2024-10-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4885,5345,5115,INR/quintal
+2024-11-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4800,5250,5025,INR/quintal
+2024-12-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4755,5205,4980,INR/quintal
+2025-01-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4770,5220,4995,INR/quintal
+2025-02-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4840,5300,5070,INR/quintal
+2025-03-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4955,5425,5190,INR/quintal
+2025-04-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5095,5575,5335,INR/quintal
+2025-05-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5215,5705,5460,INR/quintal
+2025-06-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5290,5790,5540,INR/quintal
+2025-07-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5315,5815,5565,INR/quintal
+2025-08-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5270,5770,5520,INR/quintal
+2025-09-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5190,5680,5435,INR/quintal
+2025-10-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5085,5565,5325,INR/quintal
+2025-11-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5000,5470,5235,INR/quintal
+2025-12-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4950,5420,5185,INR/quintal
+2026-01-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,4965,5435,5200,INR/quintal
+2026-02-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5040,5520,5280,INR/quintal
+2026-03-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5160,5650,5405,INR/quintal
+2026-04-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5300,5800,5550,INR/quintal
+2026-05-15,chickpea,Maharashtra,Ahmednagar,Ahmednagar,5425,5935,5680,INR/quintal
+2021-06-15,pigeonpeas,Maharashtra,Pune,Pune,5785,6335,6060,INR/quintal
+2021-07-15,pigeonpeas,Maharashtra,Pune,Pune,5765,6305,6035,INR/quintal
+2021-08-15,pigeonpeas,Maharashtra,Pune,Pune,5680,6220,5950,INR/quintal
+2021-09-15,pigeonpeas,Maharashtra,Pune,Pune,5575,6105,5840,INR/quintal
+2021-10-15,pigeonpeas,Maharashtra,Pune,Pune,5475,5995,5735,INR/quintal
+2021-11-15,pigeonpeas,Maharashtra,Pune,Pune,5415,5925,5670,INR/quintal
+2021-12-15,pigeonpeas,Maharashtra,Pune,Pune,5420,5930,5675,INR/quintal
+2022-01-15,pigeonpeas,Maharashtra,Pune,Pune,5490,6010,5750,INR/quintal
+2022-02-15,pigeonpeas,Maharashtra,Pune,Pune,5615,6145,5880,INR/quintal
+2022-03-15,pigeonpeas,Maharashtra,Pune,Pune,5770,6310,6040,INR/quintal
+2022-04-15,pigeonpeas,Maharashtra,Pune,Pune,5915,6475,6195,INR/quintal
+2022-05-15,pigeonpeas,Maharashtra,Pune,Pune,6025,6595,6310,INR/quintal
+2022-06-15,pigeonpeas,Maharashtra,Pune,Pune,6065,6635,6350,INR/quintal
+2022-07-15,pigeonpeas,Maharashtra,Pune,Pune,6040,6610,6325,INR/quintal
+2022-08-15,pigeonpeas,Maharashtra,Pune,Pune,5955,6515,6235,INR/quintal
+2022-09-15,pigeonpeas,Maharashtra,Pune,Pune,5845,6395,6120,INR/quintal
+2022-10-15,pigeonpeas,Maharashtra,Pune,Pune,5740,6280,6010,INR/quintal
+2022-11-15,pigeonpeas,Maharashtra,Pune,Pune,5675,6205,5940,INR/quintal
+2022-12-15,pigeonpeas,Maharashtra,Pune,Pune,5675,6215,5945,INR/quintal
+2023-01-15,pigeonpeas,Maharashtra,Pune,Pune,5750,6290,6020,INR/quintal
+2023-02-15,pigeonpeas,Maharashtra,Pune,Pune,5880,6430,6155,INR/quintal
+2023-03-15,pigeonpeas,Maharashtra,Pune,Pune,6040,6610,6325,INR/quintal
+2023-04-15,pigeonpeas,Maharashtra,Pune,Pune,6195,6775,6485,INR/quintal
+2023-05-15,pigeonpeas,Maharashtra,Pune,Pune,6305,6895,6600,INR/quintal
+2023-06-15,pigeonpeas,Maharashtra,Pune,Pune,6345,6945,6645,INR/quintal
+2023-07-15,pigeonpeas,Maharashtra,Pune,Pune,6315,6915,6615,INR/quintal
+2023-08-15,pigeonpeas,Maharashtra,Pune,Pune,6225,6815,6520,INR/quintal
+2023-09-15,pigeonpeas,Maharashtra,Pune,Pune,6110,6690,6400,INR/quintal
+2023-10-15,pigeonpeas,Maharashtra,Pune,Pune,5995,6565,6280,INR/quintal
+2023-11-15,pigeonpeas,Maharashtra,Pune,Pune,5930,6490,6210,INR/quintal
+2023-12-15,pigeonpeas,Maharashtra,Pune,Pune,5930,6490,6210,INR/quintal
+2024-01-15,pigeonpeas,Maharashtra,Pune,Pune,6005,6575,6290,INR/quintal
+2024-02-15,pigeonpeas,Maharashtra,Pune,Pune,6140,6720,6430,INR/quintal
+2024-03-15,pigeonpeas,Maharashtra,Pune,Pune,6310,6900,6605,INR/quintal
+2024-04-15,pigeonpeas,Maharashtra,Pune,Pune,6470,7080,6775,INR/quintal
+2024-05-15,pigeonpeas,Maharashtra,Pune,Pune,6580,7200,6890,INR/quintal
+2024-06-15,pigeonpeas,Maharashtra,Pune,Pune,6630,7250,6940,INR/quintal
+2024-07-15,pigeonpeas,Maharashtra,Pune,Pune,6595,7215,6905,INR/quintal
+2024-08-15,pigeonpeas,Maharashtra,Pune,Pune,6505,7115,6810,INR/quintal
+2024-09-15,pigeonpeas,Maharashtra,Pune,Pune,6375,6975,6675,INR/quintal
+2024-10-15,pigeonpeas,Maharashtra,Pune,Pune,6260,6850,6555,INR/quintal
+2024-11-15,pigeonpeas,Maharashtra,Pune,Pune,6190,6770,6480,INR/quintal
+2024-12-15,pigeonpeas,Maharashtra,Pune,Pune,6190,6770,6480,INR/quintal
+2025-01-15,pigeonpeas,Maharashtra,Pune,Pune,6265,6855,6560,INR/quintal
+2025-02-15,pigeonpeas,Maharashtra,Pune,Pune,6410,7010,6710,INR/quintal
+2025-03-15,pigeonpeas,Maharashtra,Pune,Pune,6580,7200,6890,INR/quintal
+2025-04-15,pigeonpeas,Maharashtra,Pune,Pune,6740,7380,7060,INR/quintal
+2025-05-15,pigeonpeas,Maharashtra,Pune,Pune,6860,7510,7185,INR/quintal
+2025-06-15,pigeonpeas,Maharashtra,Pune,Pune,6905,7555,7230,INR/quintal
+2025-07-15,pigeonpeas,Maharashtra,Pune,Pune,6870,7520,7195,INR/quintal
+2025-08-15,pigeonpeas,Maharashtra,Pune,Pune,6775,7415,7095,INR/quintal
+2025-09-15,pigeonpeas,Maharashtra,Pune,Pune,6640,7270,6955,INR/quintal
+2025-10-15,pigeonpeas,Maharashtra,Pune,Pune,6525,7135,6830,INR/quintal
+2025-11-15,pigeonpeas,Maharashtra,Pune,Pune,6445,7055,6750,INR/quintal
+2025-12-15,pigeonpeas,Maharashtra,Pune,Pune,6440,7050,6745,INR/quintal
+2026-01-15,pigeonpeas,Maharashtra,Pune,Pune,6525,7135,6830,INR/quintal
+2026-02-15,pigeonpeas,Maharashtra,Pune,Pune,6670,7300,6985,INR/quintal
+2026-03-15,pigeonpeas,Maharashtra,Pune,Pune,6845,7495,7170,INR/quintal
+2026-04-15,pigeonpeas,Maharashtra,Pune,Pune,7020,7680,7350,INR/quintal
+2026-05-15,pigeonpeas,Maharashtra,Pune,Pune,7140,7810,7475,INR/quintal
+2021-06-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5855,6405,6130,INR/quintal
+2021-07-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5785,6335,6060,INR/quintal
+2021-08-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5680,6220,5950,INR/quintal
+2021-09-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5570,6100,5835,INR/quintal
+2021-10-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5500,6020,5760,INR/quintal
+2021-11-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5485,6005,5745,INR/quintal
+2021-12-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5540,6060,5800,INR/quintal
+2022-01-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5655,6185,5920,INR/quintal
+2022-02-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5805,6355,6080,INR/quintal
+2022-03-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5960,6520,6240,INR/quintal
+2022-04-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6080,6650,6365,INR/quintal
+2022-05-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6140,6720,6430,INR/quintal
+2022-06-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6125,6705,6415,INR/quintal
+2022-07-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6055,6625,6340,INR/quintal
+2022-08-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5940,6500,6220,INR/quintal
+2022-09-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5830,6380,6105,INR/quintal
+2022-10-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5755,6295,6025,INR/quintal
+2022-11-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5735,6275,6005,INR/quintal
+2022-12-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5790,6340,6065,INR/quintal
+2023-01-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5910,6470,6190,INR/quintal
+2023-02-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6070,6640,6355,INR/quintal
+2023-03-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6225,6815,6520,INR/quintal
+2023-04-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6350,6950,6650,INR/quintal
+2023-05-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6415,7015,6715,INR/quintal
+2023-06-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6400,7000,6700,INR/quintal
+2023-07-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6320,6920,6620,INR/quintal
+2023-08-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6205,6785,6495,INR/quintal
+2023-09-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6090,6660,6375,INR/quintal
+2023-10-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6000,6570,6285,INR/quintal
+2023-11-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,5990,6550,6270,INR/quintal
+2023-12-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6045,6615,6330,INR/quintal
+2024-01-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6170,6750,6460,INR/quintal
+2024-02-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6330,6930,6630,INR/quintal
+2024-03-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6500,7110,6805,INR/quintal
+2024-04-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6625,7245,6935,INR/quintal
+2024-05-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6685,7315,7000,INR/quintal
+2024-06-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6670,7300,6985,INR/quintal
+2024-07-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6590,7210,6900,INR/quintal
+2024-08-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6465,7075,6770,INR/quintal
+2024-09-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6340,6940,6640,INR/quintal
+2024-10-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6255,6845,6550,INR/quintal
+2024-11-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6235,6825,6530,INR/quintal
+2024-12-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6300,6890,6595,INR/quintal
+2025-01-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6420,7030,6725,INR/quintal
+2025-02-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6595,7215,6905,INR/quintal
+2025-03-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6765,7405,7085,INR/quintal
+2025-04-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6895,7545,7220,INR/quintal
+2025-05-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6960,7620,7290,INR/quintal
+2025-06-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6945,7595,7270,INR/quintal
+2025-07-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6855,7505,7180,INR/quintal
+2025-08-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6730,7360,7045,INR/quintal
+2025-09-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6600,7220,6910,INR/quintal
+2025-10-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6510,7120,6815,INR/quintal
+2025-11-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6490,7100,6795,INR/quintal
+2025-12-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6545,7165,6855,INR/quintal
+2026-01-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6680,7310,6995,INR/quintal
+2026-02-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,6855,7505,7180,INR/quintal
+2026-03-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,7035,7695,7365,INR/quintal
+2026-04-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,7170,7850,7510,INR/quintal
+2026-05-15,pigeonpeas,Karnataka,Gulbarga,Gulbarga,7235,7915,7575,INR/quintal
+2021-06-15,groundnut,Gujarat,Junagadh,Junagadh,4810,5260,5035,INR/quintal
+2021-07-15,groundnut,Gujarat,Junagadh,Junagadh,4725,5175,4950,INR/quintal
+2021-08-15,groundnut,Gujarat,Junagadh,Junagadh,4635,5075,4855,INR/quintal
+2021-09-15,groundnut,Gujarat,Junagadh,Junagadh,4570,5000,4785,INR/quintal
+2021-10-15,groundnut,Gujarat,Junagadh,Junagadh,4545,4975,4760,INR/quintal
+2021-11-15,groundnut,Gujarat,Junagadh,Junagadh,4580,5010,4795,INR/quintal
+2021-12-15,groundnut,Gujarat,Junagadh,Junagadh,4665,5105,4885,INR/quintal
+2022-01-15,groundnut,Gujarat,Junagadh,Junagadh,4790,5240,5015,INR/quintal
+2022-02-15,groundnut,Gujarat,Junagadh,Junagadh,4925,5385,5155,INR/quintal
+2022-03-15,groundnut,Gujarat,Junagadh,Junagadh,5035,5505,5270,INR/quintal
+2022-04-15,groundnut,Gujarat,Junagadh,Junagadh,5095,5575,5335,INR/quintal
+2022-05-15,groundnut,Gujarat,Junagadh,Junagadh,5100,5580,5340,INR/quintal
+2022-06-15,groundnut,Gujarat,Junagadh,Junagadh,5050,5530,5290,INR/quintal
+2022-07-15,groundnut,Gujarat,Junagadh,Junagadh,4965,5435,5200,INR/quintal
+2022-08-15,groundnut,Gujarat,Junagadh,Junagadh,4870,5330,5100,INR/quintal
+2022-09-15,groundnut,Gujarat,Junagadh,Junagadh,4800,5250,5025,INR/quintal
+2022-10-15,groundnut,Gujarat,Junagadh,Junagadh,4770,5220,4995,INR/quintal
+2022-11-15,groundnut,Gujarat,Junagadh,Junagadh,4810,5260,5035,INR/quintal
+2022-12-15,groundnut,Gujarat,Junagadh,Junagadh,4900,5360,5130,INR/quintal
+2023-01-15,groundnut,Gujarat,Junagadh,Junagadh,5025,5495,5260,INR/quintal
+2023-02-15,groundnut,Gujarat,Junagadh,Junagadh,5160,5650,5405,INR/quintal
+2023-03-15,groundnut,Gujarat,Junagadh,Junagadh,5275,5775,5525,INR/quintal
+2023-04-15,groundnut,Gujarat,Junagadh,Junagadh,5345,5845,5595,INR/quintal
+2023-05-15,groundnut,Gujarat,Junagadh,Junagadh,5350,5850,5600,INR/quintal
+2023-06-15,groundnut,Gujarat,Junagadh,Junagadh,5295,5795,5545,INR/quintal
+2023-07-15,groundnut,Gujarat,Junagadh,Junagadh,5205,5695,5450,INR/quintal
+2023-08-15,groundnut,Gujarat,Junagadh,Junagadh,5105,5585,5345,INR/quintal
+2023-09-15,groundnut,Gujarat,Junagadh,Junagadh,5030,5500,5265,INR/quintal
+2023-10-15,groundnut,Gujarat,Junagadh,Junagadh,5000,5470,5235,INR/quintal
+2023-11-15,groundnut,Gujarat,Junagadh,Junagadh,5035,5505,5270,INR/quintal
+2023-12-15,groundnut,Gujarat,Junagadh,Junagadh,5130,5610,5370,INR/quintal
+2024-01-15,groundnut,Gujarat,Junagadh,Junagadh,5260,5760,5510,INR/quintal
+2024-02-15,groundnut,Gujarat,Junagadh,Junagadh,5405,5915,5660,INR/quintal
+2024-03-15,groundnut,Gujarat,Junagadh,Junagadh,5520,6040,5780,INR/quintal
+2024-04-15,groundnut,Gujarat,Junagadh,Junagadh,5590,6120,5855,INR/quintal
+2024-05-15,groundnut,Gujarat,Junagadh,Junagadh,5590,6120,5855,INR/quintal
+2024-06-15,groundnut,Gujarat,Junagadh,Junagadh,5540,6060,5800,INR/quintal
+2024-07-15,groundnut,Gujarat,Junagadh,Junagadh,5445,5955,5700,INR/quintal
+2024-08-15,groundnut,Gujarat,Junagadh,Junagadh,5340,5840,5590,INR/quintal
+2024-09-15,groundnut,Gujarat,Junagadh,Junagadh,5255,5755,5505,INR/quintal
+2024-10-15,groundnut,Gujarat,Junagadh,Junagadh,5225,5715,5470,INR/quintal
+2024-11-15,groundnut,Gujarat,Junagadh,Junagadh,5260,5760,5510,INR/quintal
+2024-12-15,groundnut,Gujarat,Junagadh,Junagadh,5360,5860,5610,INR/quintal
+2025-01-15,groundnut,Gujarat,Junagadh,Junagadh,5495,6015,5755,INR/quintal
+2025-02-15,groundnut,Gujarat,Junagadh,Junagadh,5645,6175,5910,INR/quintal
+2025-03-15,groundnut,Gujarat,Junagadh,Junagadh,5770,6310,6040,INR/quintal
+2025-04-15,groundnut,Gujarat,Junagadh,Junagadh,5835,6385,6110,INR/quintal
+2025-05-15,groundnut,Gujarat,Junagadh,Junagadh,5840,6390,6115,INR/quintal
+2025-06-15,groundnut,Gujarat,Junagadh,Junagadh,5785,6325,6055,INR/quintal
+2025-07-15,groundnut,Gujarat,Junagadh,Junagadh,5680,6220,5950,INR/quintal
+2025-08-15,groundnut,Gujarat,Junagadh,Junagadh,5570,6090,5830,INR/quintal
+2025-09-15,groundnut,Gujarat,Junagadh,Junagadh,5480,6000,5740,INR/quintal
+2025-10-15,groundnut,Gujarat,Junagadh,Junagadh,5455,5965,5710,INR/quintal
+2025-11-15,groundnut,Gujarat,Junagadh,Junagadh,5485,6005,5745,INR/quintal
+2025-12-15,groundnut,Gujarat,Junagadh,Junagadh,5585,6115,5850,INR/quintal
+2026-01-15,groundnut,Gujarat,Junagadh,Junagadh,5730,6270,6000,INR/quintal
+2026-02-15,groundnut,Gujarat,Junagadh,Junagadh,5885,6435,6160,INR/quintal
+2026-03-15,groundnut,Gujarat,Junagadh,Junagadh,6010,6580,6295,INR/quintal
+2026-04-15,groundnut,Gujarat,Junagadh,Junagadh,6085,6655,6370,INR/quintal
+2026-05-15,groundnut,Gujarat,Junagadh,Junagadh,6090,6660,6375,INR/quintal
+2021-06-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4590,5020,4805,INR/quintal
+2021-07-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4500,4920,4710,INR/quintal
+2021-08-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4425,4845,4635,INR/quintal
+2021-09-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4390,4800,4595,INR/quintal
+2021-10-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4405,4825,4615,INR/quintal
+2021-11-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4480,4900,4690,INR/quintal
+2021-12-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4590,5020,4805,INR/quintal
+2022-01-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4720,5160,4940,INR/quintal
+2022-02-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4830,5280,5055,INR/quintal
+2022-03-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4900,5360,5130,INR/quintal
+2022-04-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4920,5380,5150,INR/quintal
+2022-05-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4880,5340,5110,INR/quintal
+2022-06-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4805,5255,5030,INR/quintal
+2022-07-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4715,5155,4935,INR/quintal
+2022-08-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4630,5070,4850,INR/quintal
+2022-09-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4595,5025,4810,INR/quintal
+2022-10-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4615,5045,4830,INR/quintal
+2022-11-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4685,5125,4905,INR/quintal
+2022-12-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4805,5255,5030,INR/quintal
+2023-01-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4935,5395,5165,INR/quintal
+2023-02-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5045,5525,5285,INR/quintal
+2023-03-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5125,5605,5365,INR/quintal
+2023-04-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5145,5625,5385,INR/quintal
+2023-05-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5100,5580,5340,INR/quintal
+2023-06-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5020,5490,5255,INR/quintal
+2023-07-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4925,5385,5155,INR/quintal
+2023-08-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4835,5295,5065,INR/quintal
+2023-09-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4800,5250,5025,INR/quintal
+2023-10-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4820,5270,5045,INR/quintal
+2023-11-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,4895,5355,5125,INR/quintal
+2023-12-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5015,5485,5250,INR/quintal
+2024-01-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5145,5635,5390,INR/quintal
+2024-02-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5270,5770,5520,INR/quintal
+2024-03-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5350,5850,5600,INR/quintal
+2024-04-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5360,5870,5615,INR/quintal
+2024-05-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5325,5825,5575,INR/quintal
+2024-06-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5235,5725,5480,INR/quintal
+2024-07-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5135,5615,5375,INR/quintal
+2024-08-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5045,5525,5285,INR/quintal
+2024-09-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5005,5475,5240,INR/quintal
+2024-10-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5020,5490,5255,INR/quintal
+2024-11-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5100,5580,5340,INR/quintal
+2024-12-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5225,5715,5470,INR/quintal
+2025-01-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5365,5875,5620,INR/quintal
+2025-02-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5490,6010,5750,INR/quintal
+2025-03-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5570,6090,5830,INR/quintal
+2025-04-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5585,6115,5850,INR/quintal
+2025-05-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5545,6065,5805,INR/quintal
+2025-06-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5455,5965,5710,INR/quintal
+2025-07-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5345,5845,5595,INR/quintal
+2025-08-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5250,5750,5500,INR/quintal
+2025-09-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5210,5700,5455,INR/quintal
+2025-10-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5225,5715,5470,INR/quintal
+2025-11-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5305,5805,5555,INR/quintal
+2025-12-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5435,5945,5690,INR/quintal
+2026-01-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5580,6110,5845,INR/quintal
+2026-02-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5710,6250,5980,INR/quintal
+2026-03-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5790,6340,6065,INR/quintal
+2026-04-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5810,6360,6085,INR/quintal
+2026-05-15,groundnut,Andhra Pradesh,Kurnool,Kurnool,5765,6305,6035,INR/quintal
+2021-06-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3890,4260,4075,INR/quintal
+2021-07-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3820,4180,4000,INR/quintal
+2021-08-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3775,4135,3955,INR/quintal
+2021-09-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3780,4140,3960,INR/quintal
+2021-10-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3830,4190,4010,INR/quintal
+2021-11-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3920,4290,4105,INR/quintal
+2021-12-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4025,4405,4215,INR/quintal
+2022-01-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4125,4515,4320,INR/quintal
+2022-02-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4190,4590,4390,INR/quintal
+2022-03-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4220,4620,4420,INR/quintal
+2022-04-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4195,4595,4395,INR/quintal
+2022-05-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4135,4525,4330,INR/quintal
+2022-06-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4055,4435,4245,INR/quintal
+2022-07-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3980,4360,4170,INR/quintal
+2022-08-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3935,4305,4120,INR/quintal
+2022-09-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3940,4310,4125,INR/quintal
+2022-10-15,soybean,Madhya Pradesh,Ujjain,Ujjain,3990,4370,4180,INR/quintal
+2022-11-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4085,4465,4275,INR/quintal
+2022-12-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4190,4590,4390,INR/quintal
+2023-01-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4295,4695,4495,INR/quintal
+2023-02-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4365,4775,4570,INR/quintal
+2023-03-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4395,4805,4600,INR/quintal
+2023-04-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4370,4780,4575,INR/quintal
+2023-05-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4300,4710,4505,INR/quintal
+2023-06-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4215,4615,4415,INR/quintal
+2023-07-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4140,4530,4335,INR/quintal
+2023-08-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4090,4480,4285,INR/quintal
+2023-09-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4095,4485,4290,INR/quintal
+2023-10-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4150,4540,4345,INR/quintal
+2023-11-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4245,4645,4445,INR/quintal
+2023-12-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4355,4765,4560,INR/quintal
+2024-01-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4465,4885,4675,INR/quintal
+2024-02-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4535,4965,4750,INR/quintal
+2024-03-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4565,4995,4780,INR/quintal
+2024-04-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4535,4965,4750,INR/quintal
+2024-05-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4470,4890,4680,INR/quintal
+2024-06-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4385,4795,4590,INR/quintal
+2024-07-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4300,4710,4505,INR/quintal
+2024-08-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4255,4655,4455,INR/quintal
+2024-09-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4255,4655,4455,INR/quintal
+2024-10-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4305,4715,4510,INR/quintal
+2024-11-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4405,4825,4615,INR/quintal
+2024-12-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4520,4950,4735,INR/quintal
+2025-01-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4630,5070,4850,INR/quintal
+2025-02-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4710,5150,4930,INR/quintal
+2025-03-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4735,5185,4960,INR/quintal
+2025-04-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4710,5150,4930,INR/quintal
+2025-05-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4635,5075,4855,INR/quintal
+2025-06-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4545,4975,4760,INR/quintal
+2025-07-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4460,4880,4670,INR/quintal
+2025-08-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4410,4830,4620,INR/quintal
+2025-09-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4410,4830,4620,INR/quintal
+2025-10-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4470,4890,4680,INR/quintal
+2025-11-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4570,5000,4785,INR/quintal
+2025-12-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4690,5130,4910,INR/quintal
+2026-01-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4805,5255,5030,INR/quintal
+2026-02-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4880,5340,5110,INR/quintal
+2026-03-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4910,5370,5140,INR/quintal
+2026-04-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4880,5340,5110,INR/quintal
+2026-05-15,soybean,Madhya Pradesh,Ujjain,Ujjain,4805,5255,5030,INR/quintal
+2021-06-15,soybean,Maharashtra,Washim,Washim,3775,4135,3955,INR/quintal
+2021-07-15,soybean,Maharashtra,Washim,Washim,3730,4080,3905,INR/quintal
+2021-08-15,soybean,Maharashtra,Washim,Washim,3720,4070,3895,INR/quintal
+2021-09-15,soybean,Maharashtra,Washim,Washim,3760,4110,3935,INR/quintal
+2021-10-15,soybean,Maharashtra,Washim,Washim,3840,4200,4020,INR/quintal
+2021-11-15,soybean,Maharashtra,Washim,Washim,3940,4310,4125,INR/quintal
+2021-12-15,soybean,Maharashtra,Washim,Washim,4040,4420,4230,INR/quintal
+2022-01-15,soybean,Maharashtra,Washim,Washim,4120,4510,4315,INR/quintal
+2022-02-15,soybean,Maharashtra,Washim,Washim,4155,4545,4350,INR/quintal
+2022-03-15,soybean,Maharashtra,Washim,Washim,4145,4535,4340,INR/quintal
+2022-04-15,soybean,Maharashtra,Washim,Washim,4090,4480,4285,INR/quintal
+2022-05-15,soybean,Maharashtra,Washim,Washim,4010,4390,4200,INR/quintal
+2022-06-15,soybean,Maharashtra,Washim,Washim,3935,4305,4120,INR/quintal
+2022-07-15,soybean,Maharashtra,Washim,Washim,3885,4255,4070,INR/quintal
+2022-08-15,soybean,Maharashtra,Washim,Washim,3875,4245,4060,INR/quintal
+2022-09-15,soybean,Maharashtra,Washim,Washim,3915,4285,4100,INR/quintal
+2022-10-15,soybean,Maharashtra,Washim,Washim,3995,4375,4185,INR/quintal
+2022-11-15,soybean,Maharashtra,Washim,Washim,4100,4490,4295,INR/quintal
+2022-12-15,soybean,Maharashtra,Washim,Washim,4205,4605,4405,INR/quintal
+2023-01-15,soybean,Maharashtra,Washim,Washim,4290,4690,4490,INR/quintal
+2023-02-15,soybean,Maharashtra,Washim,Washim,4325,4735,4530,INR/quintal
+2023-03-15,soybean,Maharashtra,Washim,Washim,4310,4720,4515,INR/quintal
+2023-04-15,soybean,Maharashtra,Washim,Washim,4260,4660,4460,INR/quintal
+2023-05-15,soybean,Maharashtra,Washim,Washim,4180,4570,4375,INR/quintal
+2023-06-15,soybean,Maharashtra,Washim,Washim,4095,4485,4290,INR/quintal
+2023-07-15,soybean,Maharashtra,Washim,Washim,4040,4420,4230,INR/quintal
+2023-08-15,soybean,Maharashtra,Washim,Washim,4030,4410,4220,INR/quintal
+2023-09-15,soybean,Maharashtra,Washim,Washim,4075,4455,4265,INR/quintal
+2023-10-15,soybean,Maharashtra,Washim,Washim,4155,4545,4350,INR/quintal
+2023-11-15,soybean,Maharashtra,Washim,Washim,4265,4665,4465,INR/quintal
+2023-12-15,soybean,Maharashtra,Washim,Washim,4375,4785,4580,INR/quintal
+2024-01-15,soybean,Maharashtra,Washim,Washim,4460,4880,4670,INR/quintal
+2024-02-15,soybean,Maharashtra,Washim,Washim,4500,4920,4710,INR/quintal
+2024-03-15,soybean,Maharashtra,Washim,Washim,4485,4905,4695,INR/quintal
+2024-04-15,soybean,Maharashtra,Washim,Washim,4420,4840,4630,INR/quintal
+2024-05-15,soybean,Maharashtra,Washim,Washim,4340,4750,4545,INR/quintal
+2024-06-15,soybean,Maharashtra,Washim,Washim,4255,4655,4455,INR/quintal
+2024-07-15,soybean,Maharashtra,Washim,Washim,4195,4595,4395,INR/quintal
+2024-08-15,soybean,Maharashtra,Washim,Washim,4190,4580,4385,INR/quintal
+2024-09-15,soybean,Maharashtra,Washim,Washim,4230,4630,4430,INR/quintal
+2024-10-15,soybean,Maharashtra,Washim,Washim,4315,4725,4520,INR/quintal
+2024-11-15,soybean,Maharashtra,Washim,Washim,4430,4850,4640,INR/quintal
+2024-12-15,soybean,Maharashtra,Washim,Washim,4540,4970,4755,INR/quintal
+2025-01-15,soybean,Maharashtra,Washim,Washim,4625,5065,4845,INR/quintal
+2025-02-15,soybean,Maharashtra,Washim,Washim,4665,5105,4885,INR/quintal
+2025-03-15,soybean,Maharashtra,Washim,Washim,4650,5090,4870,INR/quintal
+2025-04-15,soybean,Maharashtra,Washim,Washim,4590,5020,4805,INR/quintal
+2025-05-15,soybean,Maharashtra,Washim,Washim,4505,4925,4715,INR/quintal
+2025-06-15,soybean,Maharashtra,Washim,Washim,4415,4835,4625,INR/quintal
+2025-07-15,soybean,Maharashtra,Washim,Washim,4355,4765,4560,INR/quintal
+2025-08-15,soybean,Maharashtra,Washim,Washim,4345,4755,4550,INR/quintal
+2025-09-15,soybean,Maharashtra,Washim,Washim,4385,4795,4590,INR/quintal
+2025-10-15,soybean,Maharashtra,Washim,Washim,4475,4895,4685,INR/quintal
+2025-11-15,soybean,Maharashtra,Washim,Washim,4595,5025,4810,INR/quintal
+2025-12-15,soybean,Maharashtra,Washim,Washim,4710,5150,4930,INR/quintal
+2026-01-15,soybean,Maharashtra,Washim,Washim,4800,5250,5025,INR/quintal
+2026-02-15,soybean,Maharashtra,Washim,Washim,4835,5295,5065,INR/quintal
+2026-03-15,soybean,Maharashtra,Washim,Washim,4825,5275,5050,INR/quintal
+2026-04-15,soybean,Maharashtra,Washim,Washim,4755,5205,4980,INR/quintal
+2026-05-15,soybean,Maharashtra,Washim,Washim,4665,5105,4885,INR/quintal
+2021-06-15,mustard,Rajasthan,Alwar,Alwar,4325,4735,4530,INR/quintal
+2021-07-15,mustard,Rajasthan,Alwar,Alwar,4305,4715,4510,INR/quintal
+2021-08-15,mustard,Rajasthan,Alwar,Alwar,4340,4750,4545,INR/quintal
+2021-09-15,mustard,Rajasthan,Alwar,Alwar,4425,4845,4635,INR/quintal
+2021-10-15,mustard,Rajasthan,Alwar,Alwar,4545,4975,4760,INR/quintal
+2021-11-15,mustard,Rajasthan,Alwar,Alwar,4670,5110,4890,INR/quintal
+2021-12-15,mustard,Rajasthan,Alwar,Alwar,4775,5225,5000,INR/quintal
+2022-01-15,mustard,Rajasthan,Alwar,Alwar,4830,5290,5060,INR/quintal
+2022-02-15,mustard,Rajasthan,Alwar,Alwar,4835,5295,5065,INR/quintal
+2022-03-15,mustard,Rajasthan,Alwar,Alwar,4790,5240,5015,INR/quintal
+2022-04-15,mustard,Rajasthan,Alwar,Alwar,4710,5150,4930,INR/quintal
+2022-05-15,mustard,Rajasthan,Alwar,Alwar,4615,5055,4835,INR/quintal
+2022-06-15,mustard,Rajasthan,Alwar,Alwar,4555,4985,4770,INR/quintal
+2022-07-15,mustard,Rajasthan,Alwar,Alwar,4530,4960,4745,INR/quintal
+2022-08-15,mustard,Rajasthan,Alwar,Alwar,4570,5000,4785,INR/quintal
+2022-09-15,mustard,Rajasthan,Alwar,Alwar,4660,5100,4880,INR/quintal
+2022-10-15,mustard,Rajasthan,Alwar,Alwar,4785,5235,5010,INR/quintal
+2022-11-15,mustard,Rajasthan,Alwar,Alwar,4915,5375,5145,INR/quintal
+2022-12-15,mustard,Rajasthan,Alwar,Alwar,5020,5490,5255,INR/quintal
+2023-01-15,mustard,Rajasthan,Alwar,Alwar,5080,5560,5320,INR/quintal
+2023-02-15,mustard,Rajasthan,Alwar,Alwar,5085,5565,5325,INR/quintal
+2023-03-15,mustard,Rajasthan,Alwar,Alwar,5035,5505,5270,INR/quintal
+2023-04-15,mustard,Rajasthan,Alwar,Alwar,4945,5415,5180,INR/quintal
+2023-05-15,mustard,Rajasthan,Alwar,Alwar,4850,5310,5080,INR/quintal
+2023-06-15,mustard,Rajasthan,Alwar,Alwar,4780,5230,5005,INR/quintal
+2023-07-15,mustard,Rajasthan,Alwar,Alwar,4760,5210,4985,INR/quintal
+2023-08-15,mustard,Rajasthan,Alwar,Alwar,4800,5250,5025,INR/quintal
+2023-09-15,mustard,Rajasthan,Alwar,Alwar,4890,5350,5120,INR/quintal
+2023-10-15,mustard,Rajasthan,Alwar,Alwar,5020,5490,5255,INR/quintal
+2023-11-15,mustard,Rajasthan,Alwar,Alwar,5150,5640,5395,INR/quintal
+2023-12-15,mustard,Rajasthan,Alwar,Alwar,5265,5765,5515,INR/quintal
+2024-01-15,mustard,Rajasthan,Alwar,Alwar,5330,5830,5580,INR/quintal
+2024-02-15,mustard,Rajasthan,Alwar,Alwar,5330,5830,5580,INR/quintal
+2024-03-15,mustard,Rajasthan,Alwar,Alwar,5275,5775,5525,INR/quintal
+2024-04-15,mustard,Rajasthan,Alwar,Alwar,5185,5675,5430,INR/quintal
+2024-05-15,mustard,Rajasthan,Alwar,Alwar,5085,5565,5325,INR/quintal
+2024-06-15,mustard,Rajasthan,Alwar,Alwar,5010,5480,5245,INR/quintal
+2024-07-15,mustard,Rajasthan,Alwar,Alwar,4985,5455,5220,INR/quintal
+2024-08-15,mustard,Rajasthan,Alwar,Alwar,5025,5495,5260,INR/quintal
+2024-09-15,mustard,Rajasthan,Alwar,Alwar,5120,5600,5360,INR/quintal
+2024-10-15,mustard,Rajasthan,Alwar,Alwar,5250,5750,5500,INR/quintal
+2024-11-15,mustard,Rajasthan,Alwar,Alwar,5395,5905,5650,INR/quintal
+2024-12-15,mustard,Rajasthan,Alwar,Alwar,5510,6030,5770,INR/quintal
+2025-01-15,mustard,Rajasthan,Alwar,Alwar,5575,6105,5840,INR/quintal
+2025-02-15,mustard,Rajasthan,Alwar,Alwar,5575,6105,5840,INR/quintal
+2025-03-15,mustard,Rajasthan,Alwar,Alwar,5520,6040,5780,INR/quintal
+2025-04-15,mustard,Rajasthan,Alwar,Alwar,5420,5930,5675,INR/quintal
+2025-05-15,mustard,Rajasthan,Alwar,Alwar,5315,5815,5565,INR/quintal
+2025-06-15,mustard,Rajasthan,Alwar,Alwar,5240,5730,5485,INR/quintal
+2025-07-15,mustard,Rajasthan,Alwar,Alwar,5210,5700,5455,INR/quintal
+2025-08-15,mustard,Rajasthan,Alwar,Alwar,5250,5750,5500,INR/quintal
+2025-09-15,mustard,Rajasthan,Alwar,Alwar,5355,5855,5605,INR/quintal
+2025-10-15,mustard,Rajasthan,Alwar,Alwar,5490,6010,5750,INR/quintal
+2025-11-15,mustard,Rajasthan,Alwar,Alwar,5640,6170,5905,INR/quintal
+2025-12-15,mustard,Rajasthan,Alwar,Alwar,5760,6300,6030,INR/quintal
+2026-01-15,mustard,Rajasthan,Alwar,Alwar,5825,6375,6100,INR/quintal
+2026-02-15,mustard,Rajasthan,Alwar,Alwar,5825,6375,6100,INR/quintal
+2026-03-15,mustard,Rajasthan,Alwar,Alwar,5765,6305,6035,INR/quintal
+2026-04-15,mustard,Rajasthan,Alwar,Alwar,5660,6190,5925,INR/quintal
+2026-05-15,mustard,Rajasthan,Alwar,Alwar,5550,6070,5810,INR/quintal
+2021-06-15,mustard,Uttar Pradesh,Agra,Agra,4200,4600,4400,INR/quintal
+2021-07-15,mustard,Uttar Pradesh,Agra,Agra,4220,4620,4420,INR/quintal
+2021-08-15,mustard,Uttar Pradesh,Agra,Agra,4295,4695,4495,INR/quintal
+2021-09-15,mustard,Uttar Pradesh,Agra,Agra,4405,4815,4610,INR/quintal
+2021-10-15,mustard,Uttar Pradesh,Agra,Agra,4525,4955,4740,INR/quintal
+2021-11-15,mustard,Uttar Pradesh,Agra,Agra,4630,5070,4850,INR/quintal
+2021-12-15,mustard,Uttar Pradesh,Agra,Agra,4705,5145,4925,INR/quintal
+2022-01-15,mustard,Uttar Pradesh,Agra,Agra,4720,5160,4940,INR/quintal
+2022-02-15,mustard,Uttar Pradesh,Agra,Agra,4680,5120,4900,INR/quintal
+2022-03-15,mustard,Uttar Pradesh,Agra,Agra,4605,5035,4820,INR/quintal
+2022-04-15,mustard,Uttar Pradesh,Agra,Agra,4515,4945,4730,INR/quintal
+2022-05-15,mustard,Uttar Pradesh,Agra,Agra,4445,4865,4655,INR/quintal
+2022-06-15,mustard,Uttar Pradesh,Agra,Agra,4410,4830,4620,INR/quintal
+2022-07-15,mustard,Uttar Pradesh,Agra,Agra,4435,4855,4645,INR/quintal
+2022-08-15,mustard,Uttar Pradesh,Agra,Agra,4510,4930,4720,INR/quintal
+2022-09-15,mustard,Uttar Pradesh,Agra,Agra,4620,5060,4840,INR/quintal
+2022-10-15,mustard,Uttar Pradesh,Agra,Agra,4750,5200,4975,INR/quintal
+2022-11-15,mustard,Uttar Pradesh,Agra,Agra,4860,5320,5090,INR/quintal
+2022-12-15,mustard,Uttar Pradesh,Agra,Agra,4935,5395,5165,INR/quintal
+2023-01-15,mustard,Uttar Pradesh,Agra,Agra,4945,5415,5180,INR/quintal
+2023-02-15,mustard,Uttar Pradesh,Agra,Agra,4910,5370,5140,INR/quintal
+2023-03-15,mustard,Uttar Pradesh,Agra,Agra,4830,5280,5055,INR/quintal
+2023-04-15,mustard,Uttar Pradesh,Agra,Agra,4735,5185,4960,INR/quintal
+2023-05-15,mustard,Uttar Pradesh,Agra,Agra,4660,5100,4880,INR/quintal
+2023-06-15,mustard,Uttar Pradesh,Agra,Agra,4620,5060,4840,INR/quintal
+2023-07-15,mustard,Uttar Pradesh,Agra,Agra,4645,5085,4865,INR/quintal
+2023-08-15,mustard,Uttar Pradesh,Agra,Agra,4720,5170,4945,INR/quintal
+2023-09-15,mustard,Uttar Pradesh,Agra,Agra,4840,5300,5070,INR/quintal
+2023-10-15,mustard,Uttar Pradesh,Agra,Agra,4975,5445,5210,INR/quintal
+2023-11-15,mustard,Uttar Pradesh,Agra,Agra,5090,5570,5330,INR/quintal
+2023-12-15,mustard,Uttar Pradesh,Agra,Agra,5160,5650,5405,INR/quintal
+2024-01-15,mustard,Uttar Pradesh,Agra,Agra,5180,5670,5425,INR/quintal
+2024-02-15,mustard,Uttar Pradesh,Agra,Agra,5140,5620,5380,INR/quintal
+2024-03-15,mustard,Uttar Pradesh,Agra,Agra,5050,5530,5290,INR/quintal
+2024-04-15,mustard,Uttar Pradesh,Agra,Agra,4950,5420,5185,INR/quintal
+2024-05-15,mustard,Uttar Pradesh,Agra,Agra,4870,5330,5100,INR/quintal
+2024-06-15,mustard,Uttar Pradesh,Agra,Agra,4835,5295,5065,INR/quintal
+2024-07-15,mustard,Uttar Pradesh,Agra,Agra,4855,5315,5085,INR/quintal
+2024-08-15,mustard,Uttar Pradesh,Agra,Agra,4935,5405,5170,INR/quintal
+2024-09-15,mustard,Uttar Pradesh,Agra,Agra,5060,5540,5300,INR/quintal
+2024-10-15,mustard,Uttar Pradesh,Agra,Agra,5200,5690,5445,INR/quintal
+2024-11-15,mustard,Uttar Pradesh,Agra,Agra,5320,5820,5570,INR/quintal
+2024-12-15,mustard,Uttar Pradesh,Agra,Agra,5395,5905,5650,INR/quintal
+2025-01-15,mustard,Uttar Pradesh,Agra,Agra,5410,5920,5665,INR/quintal
+2025-02-15,mustard,Uttar Pradesh,Agra,Agra,5360,5870,5615,INR/quintal
+2025-03-15,mustard,Uttar Pradesh,Agra,Agra,5275,5775,5525,INR/quintal
+2025-04-15,mustard,Uttar Pradesh,Agra,Agra,5170,5660,5415,INR/quintal
+2025-05-15,mustard,Uttar Pradesh,Agra,Agra,5085,5565,5325,INR/quintal
+2025-06-15,mustard,Uttar Pradesh,Agra,Agra,5045,5525,5285,INR/quintal
+2025-07-15,mustard,Uttar Pradesh,Agra,Agra,5070,5550,5310,INR/quintal
+2025-08-15,mustard,Uttar Pradesh,Agra,Agra,5150,5640,5395,INR/quintal
+2025-09-15,mustard,Uttar Pradesh,Agra,Agra,5280,5780,5530,INR/quintal
+2025-10-15,mustard,Uttar Pradesh,Agra,Agra,5425,5935,5680,INR/quintal
+2025-11-15,mustard,Uttar Pradesh,Agra,Agra,5550,6070,5810,INR/quintal
+2025-12-15,mustard,Uttar Pradesh,Agra,Agra,5625,6155,5890,INR/quintal
+2026-01-15,mustard,Uttar Pradesh,Agra,Agra,5640,6170,5905,INR/quintal
+2026-02-15,mustard,Uttar Pradesh,Agra,Agra,5590,6120,5855,INR/quintal
+2026-03-15,mustard,Uttar Pradesh,Agra,Agra,5500,6020,5760,INR/quintal
+2026-04-15,mustard,Uttar Pradesh,Agra,Agra,5390,5900,5645,INR/quintal
+2026-05-15,mustard,Uttar Pradesh,Agra,Agra,5300,5800,5550,INR/quintal
+2021-06-15,sugarcane,Uttar Pradesh,Meerut,Meerut,285,315,300,INR/quintal
+2021-07-15,sugarcane,Uttar Pradesh,Meerut,Meerut,290,320,305,INR/quintal
+2021-08-15,sugarcane,Uttar Pradesh,Meerut,Meerut,295,325,310,INR/quintal
+2021-09-15,sugarcane,Uttar Pradesh,Meerut,Meerut,305,335,320,INR/quintal
+2021-10-15,sugarcane,Uttar Pradesh,Meerut,Meerut,315,345,330,INR/quintal
+2021-11-15,sugarcane,Uttar Pradesh,Meerut,Meerut,320,350,335,INR/quintal
+2021-12-15,sugarcane,Uttar Pradesh,Meerut,Meerut,320,350,335,INR/quintal
+2022-01-15,sugarcane,Uttar Pradesh,Meerut,Meerut,320,350,335,INR/quintal
+2022-02-15,sugarcane,Uttar Pradesh,Meerut,Meerut,315,345,330,INR/quintal
+2022-03-15,sugarcane,Uttar Pradesh,Meerut,Meerut,305,335,320,INR/quintal
+2022-04-15,sugarcane,Uttar Pradesh,Meerut,Meerut,300,330,315,INR/quintal
+2022-05-15,sugarcane,Uttar Pradesh,Meerut,Meerut,300,330,315,INR/quintal
+2022-06-15,sugarcane,Uttar Pradesh,Meerut,Meerut,300,330,315,INR/quintal
+2022-07-15,sugarcane,Uttar Pradesh,Meerut,Meerut,305,335,320,INR/quintal
+2022-08-15,sugarcane,Uttar Pradesh,Meerut,Meerut,310,340,325,INR/quintal
+2022-09-15,sugarcane,Uttar Pradesh,Meerut,Meerut,320,350,335,INR/quintal
+2022-10-15,sugarcane,Uttar Pradesh,Meerut,Meerut,325,355,340,INR/quintal
+2022-11-15,sugarcane,Uttar Pradesh,Meerut,Meerut,335,365,350,INR/quintal
+2022-12-15,sugarcane,Uttar Pradesh,Meerut,Meerut,335,365,350,INR/quintal
+2023-01-15,sugarcane,Uttar Pradesh,Meerut,Meerut,335,365,350,INR/quintal
+2023-02-15,sugarcane,Uttar Pradesh,Meerut,Meerut,325,355,340,INR/quintal
+2023-03-15,sugarcane,Uttar Pradesh,Meerut,Meerut,320,350,335,INR/quintal
+2023-04-15,sugarcane,Uttar Pradesh,Meerut,Meerut,315,345,330,INR/quintal
+2023-05-15,sugarcane,Uttar Pradesh,Meerut,Meerut,310,340,325,INR/quintal
+2023-06-15,sugarcane,Uttar Pradesh,Meerut,Meerut,310,340,325,INR/quintal
+2023-07-15,sugarcane,Uttar Pradesh,Meerut,Meerut,315,345,330,INR/quintal
+2023-08-15,sugarcane,Uttar Pradesh,Meerut,Meerut,325,355,340,INR/quintal
+2023-09-15,sugarcane,Uttar Pradesh,Meerut,Meerut,330,360,345,INR/quintal
+2023-10-15,sugarcane,Uttar Pradesh,Meerut,Meerut,340,370,355,INR/quintal
+2023-11-15,sugarcane,Uttar Pradesh,Meerut,Meerut,345,375,360,INR/quintal
+2023-12-15,sugarcane,Uttar Pradesh,Meerut,Meerut,350,380,365,INR/quintal
+2024-01-15,sugarcane,Uttar Pradesh,Meerut,Meerut,345,375,360,INR/quintal
+2024-02-15,sugarcane,Uttar Pradesh,Meerut,Meerut,340,370,355,INR/quintal
+2024-03-15,sugarcane,Uttar Pradesh,Meerut,Meerut,335,365,350,INR/quintal
+2024-04-15,sugarcane,Uttar Pradesh,Meerut,Meerut,325,355,340,INR/quintal
+2024-05-15,sugarcane,Uttar Pradesh,Meerut,Meerut,325,355,340,INR/quintal
+2024-06-15,sugarcane,Uttar Pradesh,Meerut,Meerut,325,355,340,INR/quintal
+2024-07-15,sugarcane,Uttar Pradesh,Meerut,Meerut,330,360,345,INR/quintal
+2024-08-15,sugarcane,Uttar Pradesh,Meerut,Meerut,335,365,350,INR/quintal
+2024-09-15,sugarcane,Uttar Pradesh,Meerut,Meerut,345,375,360,INR/quintal
+2024-10-15,sugarcane,Uttar Pradesh,Meerut,Meerut,355,385,370,INR/quintal
+2024-11-15,sugarcane,Uttar Pradesh,Meerut,Meerut,360,390,375,INR/quintal
+2024-12-15,sugarcane,Uttar Pradesh,Meerut,Meerut,360,390,375,INR/quintal
+2025-01-15,sugarcane,Uttar Pradesh,Meerut,Meerut,360,390,375,INR/quintal
+2025-02-15,sugarcane,Uttar Pradesh,Meerut,Meerut,355,385,370,INR/quintal
+2025-03-15,sugarcane,Uttar Pradesh,Meerut,Meerut,345,375,360,INR/quintal
+2025-04-15,sugarcane,Uttar Pradesh,Meerut,Meerut,340,370,355,INR/quintal
+2025-05-15,sugarcane,Uttar Pradesh,Meerut,Meerut,335,365,350,INR/quintal
+2025-06-15,sugarcane,Uttar Pradesh,Meerut,Meerut,335,365,350,INR/quintal
+2025-07-15,sugarcane,Uttar Pradesh,Meerut,Meerut,340,370,355,INR/quintal
+2025-08-15,sugarcane,Uttar Pradesh,Meerut,Meerut,350,380,365,INR/quintal
+2025-09-15,sugarcane,Uttar Pradesh,Meerut,Meerut,360,390,375,INR/quintal
+2025-10-15,sugarcane,Uttar Pradesh,Meerut,Meerut,370,400,385,INR/quintal
+2025-11-15,sugarcane,Uttar Pradesh,Meerut,Meerut,370,410,390,INR/quintal
+2025-12-15,sugarcane,Uttar Pradesh,Meerut,Meerut,370,410,390,INR/quintal
+2026-01-15,sugarcane,Uttar Pradesh,Meerut,Meerut,370,410,390,INR/quintal
+2026-02-15,sugarcane,Uttar Pradesh,Meerut,Meerut,365,395,380,INR/quintal
+2026-03-15,sugarcane,Uttar Pradesh,Meerut,Meerut,360,390,375,INR/quintal
+2026-04-15,sugarcane,Uttar Pradesh,Meerut,Meerut,355,385,370,INR/quintal
+2026-05-15,sugarcane,Uttar Pradesh,Meerut,Meerut,350,380,365,INR/quintal
+2021-06-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,280,310,295,INR/quintal
+2021-07-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,285,315,300,INR/quintal
+2021-08-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,295,325,310,INR/quintal
+2021-09-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,300,330,315,INR/quintal
+2021-10-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,305,335,320,INR/quintal
+2021-11-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,310,340,325,INR/quintal
+2021-12-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,310,340,325,INR/quintal
+2022-01-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,305,335,320,INR/quintal
+2022-02-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,300,330,315,INR/quintal
+2022-03-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,290,320,305,INR/quintal
+2022-04-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,290,320,305,INR/quintal
+2022-05-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,290,320,305,INR/quintal
+2022-06-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,290,320,305,INR/quintal
+2022-07-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,300,330,315,INR/quintal
+2022-08-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,305,335,320,INR/quintal
+2022-09-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,315,345,330,INR/quintal
+2022-10-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,320,350,335,INR/quintal
+2022-11-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,325,355,340,INR/quintal
+2022-12-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,320,350,335,INR/quintal
+2023-01-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,320,350,335,INR/quintal
+2023-02-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,310,340,325,INR/quintal
+2023-03-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,305,335,320,INR/quintal
+2023-04-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,300,330,315,INR/quintal
+2023-05-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,300,330,315,INR/quintal
+2023-06-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,305,335,320,INR/quintal
+2023-07-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,310,340,325,INR/quintal
+2023-08-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,320,350,335,INR/quintal
+2023-09-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,330,360,345,INR/quintal
+2023-10-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,335,365,350,INR/quintal
+2023-11-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,335,365,350,INR/quintal
+2023-12-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,335,365,350,INR/quintal
+2024-01-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,330,360,345,INR/quintal
+2024-02-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,325,355,340,INR/quintal
+2024-03-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,320,350,335,INR/quintal
+2024-04-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,315,345,330,INR/quintal
+2024-05-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,315,345,330,INR/quintal
+2024-06-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,315,345,330,INR/quintal
+2024-07-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,325,355,340,INR/quintal
+2024-08-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,335,365,350,INR/quintal
+2024-09-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,340,370,355,INR/quintal
+2024-10-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,350,380,365,INR/quintal
+2024-11-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,350,380,365,INR/quintal
+2024-12-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,350,380,365,INR/quintal
+2025-01-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,345,375,360,INR/quintal
+2025-02-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,340,370,355,INR/quintal
+2025-03-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,330,360,345,INR/quintal
+2025-04-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,325,355,340,INR/quintal
+2025-05-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,325,355,340,INR/quintal
+2025-06-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,330,360,345,INR/quintal
+2025-07-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,335,365,350,INR/quintal
+2025-08-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,345,375,360,INR/quintal
+2025-09-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,355,385,370,INR/quintal
+2025-10-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,360,390,375,INR/quintal
+2025-11-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,365,395,380,INR/quintal
+2025-12-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,365,395,380,INR/quintal
+2026-01-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,360,390,375,INR/quintal
+2026-02-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,350,380,365,INR/quintal
+2026-03-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,345,375,360,INR/quintal
+2026-04-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,340,370,355,INR/quintal
+2026-05-15,sugarcane,Maharashtra,Kolhapur,Kolhapur,340,370,355,INR/quintal

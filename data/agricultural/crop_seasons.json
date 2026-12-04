@@ -1,0 +1,439 @@
+{
+  "seasons": {
+    "kharif": {
+      "months": "June - October",
+      "description": "Monsoon season crops, sown with onset of monsoon",
+      "crops": [
+        "rice", "maize", "cotton", "jute", "groundnut", "soybean",
+        "pigeonpeas", "blackgram", "mungbean", "sorghum", "pearl_millet",
+        "sugarcane", "turmeric", "ginger"
+      ]
+    },
+    "rabi": {
+      "months": "October - March",
+      "description": "Winter season crops, sown after monsoon",
+      "crops": [
+        "wheat", "barley", "chickpea", "lentil", "mustard", "linseed",
+        "peas", "sunflower", "safflower", "coriander", "cumin", "fennel"
+      ]
+    },
+    "zaid": {
+      "months": "March - June",
+      "description": "Summer season crops, grown with irrigation",
+      "crops": [
+        "watermelon", "muskmelon", "cucumber", "bitter_gourd", "bottle_gourd",
+        "pumpkin", "fodder_maize", "fodder_sorghum", "moong", "urd"
+      ]
+    }
+  },
+  "crop_details": {
+    "rice": {
+      "seasons": ["kharif"],
+      "sowing": "June - July",
+      "harvesting": "October - December",
+      "suitable_states": ["West Bengal", "Uttar Pradesh", "Andhra Pradesh", "Punjab", "Tamil Nadu", "Odisha", "Bihar", "Chhattisgarh", "Assam", "Haryana"],
+      "temperature_range": "20-35°C",
+      "rainfall_requirement": "1000-2000 mm",
+      "weather_suitability": {
+        "temperature": "High temperature during growth, cooler during ripening",
+        "humidity": "High humidity preferred (70-90%)",
+        "rainfall": "Heavy rainfall or assured irrigation essential"
+      }
+    },
+    "wheat": {
+      "seasons": ["rabi"],
+      "sowing": "November - December",
+      "harvesting": "March - April",
+      "suitable_states": ["Uttar Pradesh", "Punjab", "Haryana", "Madhya Pradesh", "Rajasthan", "Bihar", "Gujarat", "Maharashtra"],
+      "temperature_range": "12-25°C",
+      "rainfall_requirement": "500-750 mm",
+      "weather_suitability": {
+        "temperature": "Cool temperature during growth, warm during maturity",
+        "humidity": "Moderate humidity (50-70%)",
+        "rainfall": "Low to moderate rainfall, irrigation critical"
+      }
+    },
+    "maize": {
+      "seasons": ["kharif", "rabi", "zaid"],
+      "sowing": "Kharif: June-July, Rabi: Oct-Nov, Zaid: Feb-March",
+      "harvesting": "Kharif: Sep-Oct, Rabi: Feb-Mar, Zaid: May-June",
+      "suitable_states": ["Karnataka", "Madhya Pradesh", "Maharashtra", "Andhra Pradesh", "Tamil Nadu", "Rajasthan", "Uttar Pradesh", "Bihar"],
+      "temperature_range": "18-30°C",
+      "rainfall_requirement": "500-800 mm",
+      "weather_suitability": {
+        "temperature": "Warm temperatures throughout growth",
+        "humidity": "Moderate humidity (60-80%)",
+        "rainfall": "Well-distributed rainfall, sensitive to waterlogging"
+      }
+    },
+    "cotton": {
+      "seasons": ["kharif"],
+      "sowing": "April - June",
+      "harvesting": "October - February",
+      "suitable_states": ["Gujarat", "Maharashtra", "Telangana", "Andhra Pradesh", "Punjab", "Haryana", "Rajasthan", "Madhya Pradesh", "Karnataka", "Tamil Nadu"],
+      "temperature_range": "21-30°C",
+      "rainfall_requirement": "500-850 mm",
+      "weather_suitability": {
+        "temperature": "High temperature for germination and growth",
+        "humidity": "Low humidity during boll opening",
+        "rainfall": "Moderate rainfall, excessive rain damages bolls"
+      }
+    },
+    "chickpea": {
+      "seasons": ["rabi"],
+      "sowing": "October - November",
+      "harvesting": "February - March",
+      "suitable_states": ["Madhya Pradesh", "Maharashtra", "Uttar Pradesh", "Andhra Pradesh", "Karnataka", "Rajasthan", "Chhattisgarh"],
+      "temperature_range": "10-25°C",
+      "rainfall_requirement": "400-600 mm",
+      "weather_suitability": {
+        "temperature": "Cool dry weather during growth",
+        "humidity": "Low humidity preferred",
+        "rainfall": "Drought tolerant, excess moisture harmful"
+      }
+    },
+    "pigeonpeas": {
+      "seasons": ["kharif"],
+      "sowing": "June - July",
+      "harvesting": "December - February",
+      "suitable_states": ["Maharashtra", "Uttar Pradesh", "Karnataka", "Madhya Pradesh", "Gujarat", "Andhra Pradesh", "Tamil Nadu"],
+      "temperature_range": "20-30°C",
+      "rainfall_requirement": "600-1000 mm",
+      "weather_suitability": {
+        "temperature": "Warm temperature throughout",
+        "humidity": "Moderate humidity",
+        "rainfall": "Well-distributed rainfall, deep rooted crop"
+      }
+    },
+    "muskmelon": {
+      "seasons": ["zaid"],
+      "sowing": "February - March",
+      "harvesting": "April - June",
+      "suitable_states": ["Punjab", "Haryana", "Uttar Pradesh", "Rajasthan", "Madhya Pradesh", "Maharashtra", "Andhra Pradesh"],
+      "temperature_range": "24-30°C",
+      "rainfall_requirement": "300-500 mm",
+      "weather_suitability": {
+        "temperature": "Hot dry weather for sweet fruit",
+        "humidity": "Low humidity during fruiting",
+        "rainfall": "Low rainfall, irrigation managed"
+      }
+    },
+    "watermelon": {
+      "seasons": ["zaid"],
+      "sowing": "February - March",
+      "harvesting": "April - June",
+      "suitable_states": ["Uttar Pradesh", "Andhra Pradesh", "Karnataka", "Tamil Nadu", "Maharashtra", "Gujarat", "Rajasthan", "Punjab"],
+      "temperature_range": "24-35°C",
+      "rainfall_requirement": "300-500 mm",
+      "weather_suitability": {
+        "temperature": "Hot weather essential for fruit development",
+        "humidity": "Low humidity during ripening",
+        "rainfall": "Minimal rainfall, controlled irrigation"
+      }
+    },
+    "groundnut": {
+      "seasons": ["kharif", "rabi"],
+      "sowing": "Kharif: June-July, Rabi: Nov-Dec",
+      "harvesting": "Kharif: Oct-Nov, Rabi: Mar-Apr",
+      "suitable_states": ["Gujarat", "Andhra Pradesh", "Tamil Nadu", "Karnataka", "Maharashtra", "Rajasthan", "Madhya Pradesh"],
+      "temperature_range": "25-30°C",
+      "rainfall_requirement": "500-750 mm",
+      "weather_suitability": {
+        "temperature": "Warm temperature for pod development",
+        "humidity": "Moderate humidity",
+        "rainfall": "Well-distributed, no waterlogging"
+      }
+    },
+    "soybean": {
+      "seasons": ["kharif"],
+      "sowing": "June - July",
+      "harvesting": "September - October",
+      "suitable_states": ["Madhya Pradesh", "Maharashtra", "Rajasthan", "Karnataka", "Telangana", "Andhra Pradesh", "Chhattisgarh"],
+      "temperature_range": "20-30°C",
+      "rainfall_requirement": "600-900 mm",
+      "weather_suitability": {
+        "temperature": "Warm temperature, sensitive to frost",
+        "humidity": "Moderate to high humidity",
+        "rainfall": "Good rainfall distribution essential"
+      }
+    },
+    "mustard": {
+      "seasons": ["rabi"],
+      "sowing": "October - November",
+      "harvesting": "February - March",
+      "suitable_states": ["Rajasthan", "Uttar Pradesh", "Madhya Pradesh", "Haryana", "Gujarat", "West Bengal", "Assam"],
+      "temperature_range": "10-25°C",
+      "rainfall_requirement": "350-500 mm",
+      "weather_suitability": {
+        "temperature": "Cool temperature for growth",
+        "humidity": "Low humidity preferred",
+        "rainfall": "Low rainfall, drought tolerant"
+      }
+    },
+    "sugarcane": {
+      "seasons": ["kharif"],
+      "sowing": "February - March (spring), October - November (autumn)",
+      "harvesting": "10-18 months after planting",
+      "suitable_states": ["Uttar Pradesh", "Maharashtra", "Karnataka", "Tamil Nadu", "Andhra Pradesh", "Gujarat", "Bihar", "Haryana", "Punjab"],
+      "temperature_range": "20-35°C",
+      "rainfall_requirement": "1000-1500 mm",
+      "weather_suitability": {
+        "temperature": "High temperature for growth, cooler for ripening",
+        "humidity": "High humidity (70-90%)",
+        "rainfall": "High rainfall or assured irrigation"
+      }
+    },
+    "jute": {
+      "seasons": ["kharif"],
+      "sowing": "March - May",
+      "harvesting": "July - September",
+      "suitable_states": ["West Bengal", "Bihar", "Assam", "Odisha", "Meghalaya"],
+      "temperature_range": "24-35°C",
+      "rainfall_requirement": "1500-2500 mm",
+      "weather_suitability": {
+        "temperature": "High temperature and humidity",
+        "humidity": "Very high humidity (80-90%)",
+        "rainfall": "Heavy rainfall essential"
+      }
+    },
+    "blackgram": {
+      "seasons": ["kharif", "rabi"],
+      "sowing": "Kharif: June-July, Rabi: Oct-Nov",
+      "harvesting": "Kharif: Sep-Oct, Rabi: Feb-Mar",
+      "suitable_states": ["Andhra Pradesh", "Maharashtra", "Madhya Pradesh", "Tamil Nadu", "Uttar Pradesh", "Karnataka", "Rajasthan"],
+      "temperature_range": "25-35°C",
+      "rainfall_requirement": "600-900 mm",
+      "weather_suitability": {
+        "temperature": "Hot weather tolerant",
+        "humidity": "Moderate humidity",
+        "rainfall": "Moderate rainfall, good drainage needed"
+      }
+    },
+    "mungbean": {
+      "seasons": ["kharif", "zaid", "rabi"],
+      "sowing": "Kharif: June-July, Zaid: March-April, Rabi: Oct-Nov",
+      "harvesting": "60-75 days after sowing",
+      "suitable_states": ["Rajasthan", "Maharashtra", "Andhra Pradesh", "Karnataka", "Madhya Pradesh", "Tamil Nadu", "Uttar Pradesh"],
+      "temperature_range": "25-35°C",
+      "rainfall_requirement": "400-600 mm",
+      "weather_suitability": {
+        "temperature": "Hot weather tolerant",
+        "humidity": "Low to moderate humidity",
+        "rainfall": "Drought tolerant, short duration crop"
+      }
+    },
+    "sorghum": {
+      "seasons": ["kharif", "rabi"],
+      "sowing": "Kharif: June-July, Rabi: Oct-Nov",
+      "harvesting": "Kharif: Oct-Nov, Rabi: Feb-Mar",
+      "suitable_states": ["Maharashtra", "Karnataka", "Andhra Pradesh", "Tamil Nadu", "Madhya Pradesh", "Rajasthan", "Uttar Pradesh"],
+      "temperature_range": "25-35°C",
+      "rainfall_requirement": "400-800 mm",
+      "weather_suitability": {
+        "temperature": "High temperature tolerant",
+        "humidity": "Low humidity preferred",
+        "rainfall": "Drought tolerant crop"
+      }
+    },
+    "pearl_millet": {
+      "seasons": ["kharif"],
+      "sowing": "June - July",
+      "harvesting": "September - October",
+      "suitable_states": ["Rajasthan", "Maharashtra", "Gujarat", "Uttar Pradesh", "Haryana", "Karnataka", "Andhra Pradesh"],
+      "temperature_range": "25-35°C",
+      "rainfall_requirement": "300-600 mm",
+      "weather_suitability": {
+        "temperature": "Very high temperature tolerant",
+        "humidity": "Low humidity",
+        "rainfall": "Highly drought tolerant"
+      }
+    },
+    "lentil": {
+      "seasons": ["rabi"],
+      "sowing": "October - November",
+      "harvesting": "February - March",
+      "suitable_states": ["Uttar Pradesh", "Madhya Pradesh", "Bihar", "West Bengal", "Chhattisgarh", "Jharkhand"],
+      "temperature_range": "10-25°C",
+      "rainfall_requirement": "300-500 mm",
+      "weather_suitability": {
+        "temperature": "Cool temperature for growth",
+        "humidity": "Low humidity",
+        "rainfall": "Low rainfall, drought tolerant"
+      }
+    },
+    "sunflower": {
+      "seasons": ["rabi", "zaid"],
+      "sowing": "Rabi: Nov-Dec, Zaid: Jan-Feb",
+      "harvesting": "Rabi: Mar-Apr, Zaid: Apr-May",
+      "suitable_states": ["Karnataka", "Maharashtra", "Andhra Pradesh", "Tamil Nadu", "Telangana", "Bihar", "Uttar Pradesh"],
+      "temperature_range": "20-28°C",
+      "rainfall_requirement": "400-600 mm",
+      "weather_suitability": {
+        "temperature": "Moderate temperature",
+        "humidity": "Low humidity during flowering",
+        "rainfall": "Moderate, well-distributed"
+      }
+    },
+    "coconut": {
+      "seasons": ["perennial"],
+      "sowing": "Year-round (best: June-Sept)",
+      "harvesting": "Year-round (12-13 months after flowering)",
+      "suitable_states": ["Kerala", "Tamil Nadu", "Karnataka", "Andhra Pradesh", "Odisha", "West Bengal", "Maharashtra", "Gujarat", "Goa"],
+      "temperature_range": "20-32°C",
+      "rainfall_requirement": "1000-2000 mm",
+      "weather_suitability": {
+        "temperature": "Tropical, frost-free",
+        "humidity": "High humidity (80-90%)",
+        "rainfall": "Well-distributed rainfall"
+      }
+    },
+    "banana": {
+      "seasons": ["perennial"],
+      "sowing": "Year-round (best: Feb-May, Aug-Oct)",
+      "harvesting": "Year-round (11-14 months after planting)",
+      "suitable_states": ["Tamil Nadu", "Maharashtra", "Gujarat", "Andhra Pradesh", "Karnataka", "Kerala", "Bihar", "Uttar Pradesh", "Madhya Pradesh"],
+      "temperature_range": "20-35°C",
+      "rainfall_requirement": "1000-2000 mm",
+      "weather_suitability": {
+        "temperature": "Warm tropical climate",
+        "humidity": "High humidity (75-85%)",
+        "rainfall": "High rainfall or irrigation"
+      }
+    },
+    "mango": {
+      "seasons": ["perennial"],
+      "sowing": "July - August",
+      "harvesting": "March - July (3-4 years after planting)",
+      "suitable_states": ["Uttar Pradesh", "Andhra Pradesh", "Karnataka", "Bihar", "Gujarat", "Maharashtra", "Tamil Nadu", "Odisha", "West Bengal"],
+      "temperature_range": "20-35°C",
+      "rainfall_requirement": "750-1000 mm",
+      "weather_suitability": {
+        "temperature": "Tropical/subtropical, frost-free",
+        "humidity": "Moderate humidity",
+        "rainfall": "Dry weather during flowering essential"
+      }
+    },
+    "orange": {
+      "seasons": ["perennial"],
+      "sowing": "July - August",
+      "harvesting": "November - February (3-4 years after planting)",
+      "suitable_states": ["Maharashtra", "Madhya Pradesh", "Punjab", "Rajasthan", "Haryana", "Andhra Pradesh", "Telangana", "Karnataka"],
+      "temperature_range": "15-30°C",
+      "rainfall_requirement": "750-1250 mm",
+      "weather_suitability": {
+        "temperature": "Subtropical, frost-sensitive",
+        "humidity": "Moderate humidity",
+        "rainfall": "Well-distributed rainfall"
+      }
+    },
+    "apple": {
+      "seasons": ["perennial"],
+      "sowing": "December - March",
+      "harvesting": "July - October (4-5 years after planting)",
+      "suitable_states": ["Jammu & Kashmir", "Himachal Pradesh", "Uttarakhand", "Arunachal Pradesh", "Nagaland"],
+      "temperature_range": "10-25°C",
+      "rainfall_requirement": "1000-1250 mm",
+      "weather_suitability": {
+        "temperature": "Temperate, requires chilling hours",
+        "humidity": "Moderate humidity",
+        "rainfall": "Well-distributed, snow beneficial"
+      }
+    },
+    "pomegranate": {
+      "seasons": ["perennial"],
+      "sowing": "July - August, February - March",
+      "harvesting": "Year-round (2-3 years after planting)",
+      "suitable_states": ["Maharashtra", "Karnataka", "Gujarat", "Andhra Pradesh", "Tamil Nadu", "Rajasthan", "Madhya Pradesh"],
+      "temperature_range": "15-30°C",
+      "rainfall_requirement": "500-800 mm",
+      "weather_suitability": {
+        "temperature": "Hot dry summers, cool winters",
+        "humidity": "Low humidity during fruiting",
+        "rainfall": "Low rainfall, drought tolerant"
+      }
+    },
+    "coffee": {
+      "seasons": ["perennial"],
+      "sowing": "June - September",
+      "harvesting": "November - March (3-4 years after planting)",
+      "suitable_states": ["Karnataka", "Kerala", "Tamil Nadu", "Andhra Pradesh", "Odisha"],
+      "temperature_range": "15-28°C",
+      "rainfall_requirement": "1500-2500 mm",
+      "weather_suitability": {
+        "temperature": "Cool tropical, shade-grown",
+        "humidity": "High humidity (70-85%)",
+        "rainfall": "Well-distributed heavy rainfall"
+      }
+    },
+    "grapes": {
+      "seasons": ["perennial"],
+      "sowing": "January - February",
+      "harvesting": "January - May (2-3 years after planting)",
+      "suitable_states": ["Maharashtra", "Karnataka", "Tamil Nadu", "Andhra Pradesh", "Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh"],
+      "temperature_range": "15-35°C",
+      "rainfall_requirement": "500-800 mm",
+      "weather_suitability": {
+        "temperature": "Hot dry weather for ripening",
+        "humidity": "Low humidity during harvest",
+        "rainfall": "Low rainfall, irrigation managed"
+      }
+    },
+    "papaya": {
+      "seasons": ["perennial"],
+      "sowing": "Year-round (best: June-Sept, Feb-Mar)",
+      "harvesting": "Year-round (9-12 months after planting)",
+      "suitable_states": ["Andhra Pradesh", "Karnataka", "Maharashtra", "Gujarat", "Tamil Nadu", "Kerala", "West Bengal", "Assam", "Madhya Pradesh"],
+      "temperature_range": "20-35°C",
+      "rainfall_requirement": "1000-1500 mm",
+      "weather_suitability": {
+        "temperature": "Tropical, frost-sensitive",
+        "humidity": "Moderate to high humidity",
+        "rainfall": "Well-distributed rainfall"
+      }
+    },
+    "kidneybeans": {
+      "seasons": ["kharif", "rabi"],
+      "sowing": "Kharif: June-July, Rabi: Oct-Nov",
+      "harvesting": "Kharif: Oct-Nov, Rabi: Feb-Mar",
+      "suitable_states": ["Himachal Pradesh", "Jammu & Kashmir", "Uttarakhand", "Maharashtra", "Karnataka", "Tamil Nadu", "Andhra Pradesh"],
+      "temperature_range": "15-25°C",
+      "rainfall_requirement": "600-1000 mm",
+      "weather_suitability": {
+        "temperature": "Cool to moderate temperature",
+        "humidity": "Moderate humidity",
+        "rainfall": "Well-distributed rainfall"
+      }
+    }
+  },
+  "state_season_mapping": {
+    "Andhra Pradesh": ["kharif", "rabi", "zaid"],
+    "Arunachal Pradesh": ["kharif", "rabi"],
+    "Assam": ["kharif", "rabi"],
+    "Bihar": ["kharif", "rabi", "zaid"],
+    "Chhattisgarh": ["kharif", "rabi"],
+    "Goa": ["kharif", "rabi"],
+    "Gujarat": ["kharif", "rabi", "zaid"],
+    "Haryana": ["kharif", "rabi", "zaid"],
+    "Himachal Pradesh": ["kharif", "rabi"],
+    "Jammu & Kashmir": ["kharif", "rabi"],
+    "Jharkhand": ["kharif", "rabi"],
+    "Karnataka": ["kharif", "rabi", "zaid"],
+    "Kerala": ["kharif", "rabi", "zaid"],
+    "Madhya Pradesh": ["kharif", "rabi", "zaid"],
+    "Maharashtra": ["kharif", "rabi", "zaid"],
+    "Manipur": ["kharif", "rabi"],
+    "Meghalaya": ["kharif", "rabi"],
+    "Mizoram": ["kharif", "rabi"],
+    "Nagaland": ["kharif", "rabi"],
+    "Odisha": ["kharif", "rabi", "zaid"],
+    "Punjab": ["kharif", "rabi", "zaid"],
+    "Rajasthan": ["kharif", "rabi", "zaid"],
+    "Sikkim": ["kharif", "rabi"],
+    "Tamil Nadu": ["kharif", "rabi", "zaid"],
+    "Telangana": ["kharif", "rabi", "zaid"],
+    "Tripura": ["kharif", "rabi"],
+    "Uttar Pradesh": ["kharif", "rabi", "zaid"],
+    "Uttarakhand": ["kharif", "rabi"],
+    "West Bengal": ["kharif", "rabi", "zaid"]
+  }
+}

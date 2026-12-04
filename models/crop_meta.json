@@ -1,0 +1,124 @@
+{
+ "model": "RandomForest",
+ "features": [
+  "N",
+  "P",
+  "K",
+  "temperature",
+  "humidity",
+  "ph",
+  "rainfall"
+ ],
+ "scores": {
+  "LogisticRegression": {
+   "cv_acc": 0.8693,
+   "test_acc": 0.8659
+  },
+  "KNN": {
+   "cv_acc": 0.8313,
+   "test_acc": 0.8
+  },
+  "SVM": {
+   "cv_acc": 0.8727,
+   "test_acc": 0.8705
+  },
+  "RandomForest": {
+   "cv_acc": 0.8733,
+   "test_acc": 0.8705
+  },
+  "GradientBoosting": {
+   "cv_acc": 0.8432,
+   "test_acc": 0.8364
+  }
+ },
+ "importance": [
+  [
+   "N",
+   0.353
+  ],
+  [
+   "humidity",
+   0.2714
+  ],
+  [
+   "P",
+   0.2561
+  ],
+  [
+   "rainfall",
+   0.2368
+  ],
+  [
+   "K",
+   0.2027
+  ],
+  [
+   "temperature",
+   0.0464
+  ],
+  [
+   "ph",
+   -0.0027
+  ]
+ ],
+ "robustness": {
+  "5%": {
+   "N": 0.0077,
+   "P": 0.0074,
+   "K": 0.0077,
+   "temperature": 0.0141,
+   "humidity": 0.0136,
+   "ph": 0.0109,
+   "rainfall": 0.0142
+  },
+  "10%": {
+   "N": 0.017,
+   "P": 0.0138,
+   "K": 0.0155,
+   "temperature": 0.0271,
+   "humidity": 0.0295,
+   "ph": 0.0153,
+   "rainfall": 0.0253
+  },
+  "20%": {
+   "N": 0.0368,
+   "P": 0.0302,
+   "K": 0.0253,
+   "temperature": 0.0447,
+   "humidity": 0.0561,
+   "ph": 0.0253,
+   "rainfall": 0.043
+  }
+ },
+ "support_threshold": 1.2334725453553979,
+ "ranges": {
+  "N": [
+   8.87,
+   202.49
+  ],
+  "P": [
+   4.48,
+   216.7
+  ],
+  "K": [
+   2.26,
+   396.68
+  ],
+  "temperature": [
+   12.83,
+   46.26
+  ],
+  "humidity": [
+   11.77,
+   100.0
+  ],
+  "ph": [
+   4.11,
+   9.89
+  ],
+  "rainfall": [
+   4.2,
+   371.25
+  ]
+ }
+}

@@ -1,0 +1,398 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "district": "Kurnool",
+    "town_or_village": "Kurnool",
+    "pincode": "518001",
+    "latitude": 15.8281,
+    "longitude": 78.0373,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "Kurnool",
+    "town_or_village": "Adoni",
+    "pincode": "518301",
+    "latitude": 15.6275,
+    "longitude": 77.275,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "town_or_village": "Guntur",
+    "pincode": "522002",
+    "latitude": 16.3067,
+    "longitude": 80.4365,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "town_or_village": "Tenali",
+    "pincode": "522201",
+    "latitude": 16.2428,
+    "longitude": 80.64,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "Krishna",
+    "town_or_village": "Vijayawada",
+    "pincode": "520001",
+    "latitude": 16.5062,
+    "longitude": 80.648,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "East Godavari",
+    "town_or_village": "Rajahmundry",
+    "pincode": "533101",
+    "latitude": 17.0005,
+    "longitude": 81.804,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "Anantapur",
+    "town_or_village": "Anantapur",
+    "pincode": "515001",
+    "latitude": 14.6819,
+    "longitude": 77.6006,
+    "typical_soil_type": "red"
+  },
+  {
+    "state": "Telangana",
+    "district": "Warangal",
+    "town_or_village": "Warangal",
+    "pincode": "506002",
+    "latitude": 17.9689,
+    "longitude": 79.5941,
+    "typical_soil_type": "red"
+  },
+  {
+    "state": "Telangana",
+    "district": "Nizamabad",
+    "town_or_village": "Nizamabad",
+    "pincode": "503001",
+    "latitude": 18.6725,
+    "longitude": 78.0941,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Telangana",
+    "district": "Karimnagar",
+    "town_or_village": "Karimnagar",
+    "pincode": "505001",
+    "latitude": 18.4386,
+    "longitude": 79.1288,
+    "typical_soil_type": "red"
+  },
+  {
+    "state": "Telangana",
+    "district": "Khammam",
+    "town_or_village": "Khammam",
+    "pincode": "507001",
+    "latitude": 17.2473,
+    "longitude": 80.1514,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Telangana",
+    "district": "Nalgonda",
+    "town_or_village": "Nalgonda",
+    "pincode": "508001",
+    "latitude": 17.0575,
+    "longitude": 79.2684,
+    "typical_soil_type": "red"
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Pune",
+    "town_or_village": "Pune",
+    "pincode": "411037",
+    "latitude": 18.4876,
+    "longitude": 73.8689,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Pune",
+    "town_or_village": "Baramati",
+    "pincode": "413102",
+    "latitude": 18.1517,
+    "longitude": 74.5768,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "town_or_village": "Nagpur",
+    "pincode": "440001",
+    "latitude": 21.1458,
+    "longitude": 79.0882,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Ahmednagar",
+    "town_or_village": "Ahmednagar",
+    "pincode": "414001",
+    "latitude": 19.0948,
+    "longitude": 74.748,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Kolhapur",
+    "town_or_village": "Kolhapur",
+    "pincode": "416001",
+    "latitude": 16.705,
+    "longitude": 74.2433,
+    "typical_soil_type": "red"
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Washim",
+    "town_or_village": "Washim",
+    "pincode": "444505",
+    "latitude": 20.1119,
+    "longitude": 77.1319,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Maharashtra",
+    "district": "Nashik",
+    "town_or_village": "Lasalgaon",
+    "pincode": "422306",
+    "latitude": 20.1451,
+    "longitude": 74.2392,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Karnataka",
+    "district": "Bangalore",
+    "town_or_village": "Yeshwanthpur",
+    "pincode": "560022",
+    "latitude": 13.0285,
+    "longitude": 77.5409,
+    "typical_soil_type": "red"
+  },
+  {
+    "state": "Karnataka",
+    "district": "Gulbarga",
+    "town_or_village": "Kalaburagi",
+    "pincode": "585101",
+    "latitude": 17.3297,
+    "longitude": 76.8343,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Karnataka",
+    "district": "Mysore",
+    "town_or_village": "Mysuru",
+    "pincode": "570001",
+    "latitude": 12.2958,
+    "longitude": 76.6394,
+    "typical_soil_type": "red"
+  },
+  {
+    "state": "Punjab",
+    "district": "Ludhiana",
+    "town_or_village": "Khanna",
+    "pincode": "141401",
+    "latitude": 30.7071,
+    "longitude": 76.2167,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Punjab",
+    "district": "Ludhiana",
+    "town_or_village": "Jagraon",
+    "pincode": "142026",
+    "latitude": 30.7875,
+    "longitude": 75.4731,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Punjab",
+    "district": "Amritsar",
+    "town_or_village": "Amritsar",
+    "pincode": "143001",
+    "latitude": 31.634,
+    "longitude": 74.8723,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "district": "Meerut",
+    "town_or_village": "Meerut",
+    "pincode": "250002",
+    "latitude": 28.9845,
+    "longitude": 77.7064,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "district": "Kanpur",
+    "town_or_village": "Kanpur",
+    "pincode": "208001",
+    "latitude": 26.4499,
+    "longitude": 80.3319,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "district": "Agra",
+    "town_or_village": "Agra",
+    "pincode": "282001",
+    "latitude": 27.1767,
+    "longitude": 78.0081,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "district": "Indore",
+    "town_or_village": "Indore",
+    "pincode": "452001",
+    "latitude": 22.7196,
+    "longitude": 75.8577,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "district": "Ujjain",
+    "town_or_village": "Ujjain",
+    "pincode": "456001",
+    "latitude": 23.1765,
+    "longitude": 75.7885,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Madhya Pradesh",
+    "district": "Sehore",
+    "town_or_village": "Sehore",
+    "pincode": "466001",
+    "latitude": 23.203,
+    "longitude": 77.0844,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "town_or_village": "Ahmedabad",
+    "pincode": "380001",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Gujarat",
+    "district": "Junagadh",
+    "town_or_village": "Junagadh",
+    "pincode": "362001",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Gujarat",
+    "district": "Rajkot",
+    "town_or_village": "Rajkot",
+    "pincode": "360001",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "West Bengal",
+    "district": "Bardhaman",
+    "town_or_village": "Bardhaman",
+    "pincode": "713101",
+    "latitude": 23.2324,
+    "longitude": 87.8615,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "West Bengal",
+    "district": "Hooghly",
+    "town_or_village": "Tarakeswar",
+    "pincode": "712410",
+    "latitude": 22.8855,
+    "longitude": 88.0156,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Rajasthan",
+    "district": "Alwar",
+    "town_or_village": "Alwar",
+    "pincode": "301001",
+    "latitude": 27.553,
+    "longitude": 76.6346,
+    "typical_soil_type": "sandy"
+  },
+  {
+    "state": "Rajasthan",
+    "district": "Kota",
+    "town_or_village": "Kota",
+    "pincode": "324001",
+    "latitude": 25.2138,
+    "longitude": 75.8648,
+    "typical_soil_type": "black"
+  },
+  {
+    "state": "Tamil Nadu",
+    "district": "Thanjavur",
+    "town_or_village": "Thanjavur",
+    "pincode": "613001",
+    "latitude": 10.787,
+    "longitude": 79.1378,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Tamil Nadu",
+    "district": "Coimbatore",
+    "town_or_village": "Coimbatore",
+    "pincode": "641001",
+    "latitude": 11.0168,
+    "longitude": 76.9558,
+    "typical_soil_type": "red"
+  },
+  {
+    "state": "Haryana",
+    "district": "Karnal",
+    "town_or_village": "Karnal",
+    "pincode": "132001",
+    "latitude": 29.6857,
+    "longitude": 76.9905,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Bihar",
+    "district": "Patna",
+    "town_or_village": "Patna",
+    "pincode": "800001",
+    "latitude": 25.5941,
+    "longitude": 85.1376,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Odisha",
+    "district": "Cuttack",
+    "town_or_village": "Cuttack",
+    "pincode": "753001",
+    "latitude": 20.4625,
+    "longitude": 85.883,
+    "typical_soil_type": "alluvial"
+  },
+  {
+    "state": "Kerala",
+    "district": "Thrissur",
+    "town_or_village": "Thrissur",
+    "pincode": "680001",
+    "latitude": 10.5276,
+    "longitude": 76.2144,
+    "typical_soil_type": "laterite"
+  }
+]

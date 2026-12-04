@@ -1,0 +1,17 @@
+# Python 3.14 Windows 64-bit compatible
+# Model trained with scikit-learn 1.9.x - preserve compatibility
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.10.1
+python-dotenv==1.0.1
+scikit-learn==1.9.1
+pandas==3.1.1
+numpy==2.5.5
+joblib==1.6.0
+scipy==1.18.1
+requests==2.34.2
+pymysql==1.1.1
+mysql-connector-python==9.2.0
+pytest==8.3.5
+httpx==0.28.1

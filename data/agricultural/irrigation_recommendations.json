@@ -1,0 +1,453 @@
+{
+  "crop_water_requirements": {
+    "rice": {
+      "total_water_mm": "1000-1500",
+      "peak_daily_mm": "6-8",
+      "critical_stages": ["tillering", "panicle_initiation", "flowering", "grain_filling"],
+      "growth_stage_coefficients": {
+        "germination": 1.0,
+        "vegetative": 1.1,
+        "tillering": 1.2,
+        "panicle_initiation": 1.3,
+        "flowering": 1.2,
+        "grain_filling": 1.0,
+        "maturity": 0.5
+      }
+    },
+    "wheat": {
+      "total_water_mm": "450-650",
+      "peak_daily_mm": "4-6",
+      "critical_stages": ["crown_root_initiation", "tillering", "jointing", "flowering", "grain_filling"],
+      "growth_stage_coefficients": {
+        "germination": 0.7,
+        "vegetative": 0.8,
+        "tillering": 1.0,
+        "jointing": 1.1,
+        "flowering": 1.15,
+        "grain_filling": 1.0,
+        "maturity": 0.4
+      }
+    },
+    "maize": {
+      "total_water_mm": "500-800",
+      "peak_daily_mm": "5-7",
+      "critical_stages": ["knee_high", "tasseling", "silking", "grain_filling"],
+      "growth_stage_coefficients": {
+        "germination": 0.6,
+        "vegetative": 0.8,
+        "knee_high": 1.0,
+        "tasseling": 1.2,
+        "silking": 1.15,
+        "grain_filling": 1.0,
+        "maturity": 0.5
+      }
+    },
+    "cotton": {
+      "total_water_mm": "700-1200",
+      "peak_daily_mm": "5-8",
+      "critical_stages": ["squaring", "flowering", "boll_development", "boll_opening"],
+      "growth_stage_coefficients": {
+        "germination": 0.5,
+        "vegetative": 0.8,
+        "squaring": 1.0,
+        "flowering": 1.2,
+        "boll_development": 1.1,
+        "boll_opening": 0.7,
+        "maturity": 0.4
+      }
+    },
+    "chickpea": {
+      "total_water_mm": "300-400",
+      "peak_daily_mm": "3-4",
+      "critical_stages": ["pre_flowering", "flowering", "pod_filling"],
+      "growth_stage_coefficients": {
+        "germination": 0.6,
+        "vegetative": 0.7,
+        "pre_flowering": 0.9,
+        "flowering": 1.1,
+        "pod_filling": 1.0,
+        "maturity": 0.4
+      }
+    },
+    "pigeonpeas": {
+      "total_water_mm": "600-800",
+      "peak_daily_mm": "4-5",
+      "critical_stages": ["branching", "flowering", "pod_filling"],
+      "growth_stage_coefficients": {
+        "germination": 0.6,
+        "vegetative": 0.8,
+        "branching": 0.9,
+        "flowering": 1.1,
+        "pod_filling": 1.0,
+        "maturity": 0.5
+      }
+    },
+    "muskmelon": {
+      "total_water_mm": "400-600",
+      "peak_daily_mm": "4-6",
+      "critical_stages": ["vine_growth", "flowering", "fruit_set", "fruit_development"],
+      "growth_stage_coefficients": {
+        "germination": 0.7,
+        "vegetative": 0.9,
+        "vine_growth": 1.0,
+        "flowering": 1.1,
+        "fruit_set": 1.15,
+        "fruit_development": 1.0,
+        "maturity": 0.5
+      }
+    },
+    "watermelon": {
+      "total_water_mm": "400-600",
+      "peak_daily_mm": "4-6",
+      "critical_stages": ["vine_growth", "flowering", "fruit_set", "fruit_development"],
+      "growth_stage_coefficients": {
+        "germination": 0.7,
+        "vegetative": 0.9,
+        "vine_growth": 1.0,
+        "flowering": 1.1,
+        "fruit_set": 1.15,
+        "fruit_development": 1.0,
+        "maturity": 0.4
+      }
+    },
+    "groundnut": {
+      "total_water_mm": "500-700",
+      "peak_daily_mm": "4-6",
+      "critical_stages": ["pegging", "pod_development"],
+      "growth_stage_coefficients": {
+        "germination": 0.6,
+        "vegetative": 0.8,
+        "flowering": 1.0,
+        "pegging": 1.2,
+        "pod_development": 1.1,
+        "maturity": 0.5
+      }
+    },
+    "soybean": {
+      "total_water_mm": "450-650",
+      "peak_daily_mm": "4-5",
+      "critical_stages": ["flowering", "pod_filling"],
+      "growth_stage_coefficients": {
+        "germination": 0.6,
+        "vegetative": 0.8,
+        "flowering": 1.1,
+        "pod_filling": 1.1,
+        "maturity": 0.5
+      }
+    },
+    "mustard": {
+      "total_water_mm": "300-400",
+      "peak_daily_mm": "3-4",
+      "critical_stages": ["branching", "flowering", "siliqua_formation"],
+      "growth_stage_coefficients": {
+        "germination": 0.6,
+        "vegetative": 0.7,
+        "branching": 0.9,
+        "flowering": 1.1,
+        "siliqua_formation": 1.0,
+        "maturity": 0.4
+      }
+    },
+    "sugarcane": {
+      "total_water_mm": "1500-2500",
+      "peak_daily_mm": "6-10",
+      "critical_stages": ["tillering", "grand_growth", "maturity"],
+      "growth_stage_coefficients": {
+        "germination": 0.5,
+        "tillering": 1.0,
+        "grand_growth": 1.25,
+        "maturity": 0.7,
+        "ripening": 0.5
+      }
+    },
+    "sunflower": {
+      "total_water_mm": "400-600",
+      "peak_daily_mm": "4-6",
+      "critical_stages": ["button_stage", "flowering", "seed_filling"],
+      "growth_stage_coefficients": {
+        "germination": 0.5,
+        "vegetative": 0.8,
+        "button_stage": 1.0,
+        "flowering": 1.15,
+        "seed_filling": 1.0,
+        "maturity": 0.4
+      }
+    },
+    "sorghum": {
+      "total_water_mm": "400-550",
+      "peak_daily_mm": "4-5",
+      "critical_stages": ["boot_stage", "flowering", "grain_filling"],
+      "growth_stage_coefficients": {
+        "germination": 0.5,
+        "vegetative": 0.8,
+        "boot_stage": 1.1,
+        "flowering": 1.15,
+        "grain_filling": 1.0,
+        "maturity": 0.5
+      }
+    },
+    "pearl_millet": {
+      "total_water_mm": "300-450",
+      "peak_daily_mm": "3-4",
+      "critical_stages": ["tillering", "boot_stage", "grain_filling"],
+      "growth_stage_coefficients": {
+        "germination": 0.5,
+        "vegetative": 0.7,
+        "tillering": 0.9,
+        "boot_stage": 1.1,
+        "grain_filling": 1.0,
+        "maturity": 0.4
+      }
+    }
+  },
+  "soil_type_adjustments": {
+    "sandy": {
+      "water_holding_capacity": "Low (50-100 mm/m)",
+      "infiltration_rate": "High (25-50 mm/hr)",
+      "frequency_multiplier": 1.5,
+      "amount_multiplier": 0.7,
+      "recommended_methods": ["drip", "sprinkler"],
+      "notes": "Frequent light irrigation needed, high percolation losses"
+    },
+    "loamy": {
+      "water_holding_capacity": "Medium (150-200 mm/m)",
+      "infiltration_rate": "Medium (10-25 mm/hr)",
+      "frequency_multiplier": 1.0,
+      "amount_multiplier": 1.0,
+      "recommended_methods": ["drip", "sprinkler", "surface"],
+      "notes": "Ideal for most irrigation methods, good water retention"
+    },
+    "clayey": {
+      "water_holding_capacity": "High (200-250 mm/m)",
+      "infiltration_rate": "Low (1-5 mm/hr)",
+      "frequency_multiplier": 0.7,
+      "amount_multiplier": 1.3,
+      "recommended_methods": ["surface", "sprinkler (low intensity)"],
+      "notes": "Less frequent but deeper irrigation, avoid waterlogging"
+    },
+    "black": {
+      "water_holding_capacity": "Very High (200-300 mm/m)",
+      "infiltration_rate": "Very Low (0.5-2 mm/hr)",
+      "frequency_multiplier": 0.6,
+      "amount_multiplier": 1.5,
+      "recommended_methods": ["surface", "furrow"],
+      "notes": "High water retention, cracks on drying, careful scheduling needed"
+    },
+    "red": {
+      "water_holding_capacity": "Low-Medium (100-150 mm/m)",
+      "infiltration_rate": "Medium-High (15-30 mm/hr)",
+      "frequency_multiplier": 1.2,
+      "amount_multiplier": 0.9,
+      "recommended_methods": ["drip", "sprinkler"],
+      "notes": "Good drainage, moderate frequency irrigation"
+    },
+    "laterite": {
+      "water_holding_capacity": "Low (50-100 mm/m)",
+      "infiltration_rate": "High (20-40 mm/hr)",
+      "frequency_multiplier": 1.5,
+      "amount_multiplier": 0.7,
+      "recommended_methods": ["drip", "sprinkler"],
+      "notes": "High leaching, frequent light irrigation essential"
+    },
+    "alluvial": {
+      "water_holding_capacity": "Medium-High (150-220 mm/m)",
+      "infiltration_rate": "Medium (8-20 mm/hr)",
+      "frequency_multiplier": 0.9,
+      "amount_multiplier": 1.1,
+      "recommended_methods": ["surface", "sprinkler", "drip"],
+      "notes": "Fertile soils, good for surface irrigation"
+    },
+    "desert": {
+      "water_holding_capacity": "Very Low (30-60 mm/m)",
+      "infiltration_rate": "Very High (30-60 mm/hr)",
+      "frequency_multiplier": 2.0,
+      "amount_multiplier": 0.5,
+      "recommended_methods": ["drip", "subsurface drip"],
+      "notes": "Extreme water scarcity, drip irrigation mandatory"
+    }
+  },
+  "irrigation_methods": {
+    "drip": {
+      "description": "Water applied directly to root zone through emitters",
+      "efficiency": "90-95%",
+      "water_saving": "40-60% compared to surface",
+      "suitable_crops": "Row crops, orchards, vegetables, cotton, sugarcane",
+      "advantages": [
+        "Highest water use efficiency",
+        "Fertigation possible",
+        "Reduced weed growth",
+        "Suitable for saline water",
+        "Automation friendly"
+      ],
+      "limitations": [
+        "High initial cost",
+        "Emitter clogging risk",
+        "Requires filtration",
+        "Skill needed for maintenance"
+      ],
+      "design_parameters": {
+        "emitter_spacing": "30-60 cm for row crops, 1-2 m for orchards",
+        "lateral_spacing": "Row-to-row distance",
+        "operating_pressure": "1-2 kg/cm²",
+        "application_rate": "2-8 L/hr per emitter"
+      }
+    },
+    "sprinkler": {
+      "description": "Water sprayed through nozzles simulating rainfall",
+      "efficiency": "75-85%",
+      "water_saving": "25-35% compared to surface",
+      "suitable_crops": "Cereals, pulses, oilseeds, fodder, lawns",
+      "advantages": [
+        "Uniform water distribution",
+        "Suitable for undulating land",
+        "Frost protection possible",
+        "Chemigation possible",
+        "Less land leveling needed"
+      ],
+      "limitations": [
+        "Wind affects distribution",
+        "Evaporation losses",
+        "High energy requirement",
+        "Not suitable for tall crops at maturity",
+        "Leaf wetness may promote diseases"
+      ],
+      "design_parameters": {
+        "nozzle_pressure": "2-4 kg/cm²",
+        "spacing": "60-80% of wetted diameter",
+        "application_rate": "5-15 mm/hr",
+        "types": ["portable", "semi-permanent", "permanent", "center_pivot", "linear_move"]
+      }
+    },
+    "surface": {
+      "description": "Water flows over soil surface by gravity",
+      "efficiency": "40-60%",
+      "water_saving": "Baseline (traditional method)",
+      "suitable_crops": "Rice, wheat, close-growing crops, pastures",
+      "advantages": [
+        "Low initial cost",
+        "No energy for distribution",
+        "Simple operation",
+        "Suitable for heavy soils",
+        "Groundwater recharge"
+      ],
+      "limitations": [
+        "Low water use efficiency",
+        "High labor requirement",
+        "Land leveling essential",
+        "Waterlogging and salinity risk",
+        "Not suitable for sandy/undulating land"
+      ],
+      "types": {
+        "basin": "For orchards, rice, level land",
+        "furrow": "For row crops (cotton, maize, vegetables)",
+        "border_strip": "For close-growing crops (wheat, fodder)",
+        "check_basin": "For rice, small level plots"
+      }
+    },
+    "subsurface_drip": {
+      "description": "Drip laterals buried below soil surface",
+      "efficiency": "95-98%",
+      "water_saving": "50-70% compared to surface",
+      "suitable_crops": "High-value crops, orchards, vegetables, cotton",
+      "advantages": [
+        "Highest efficiency",
+        "No evaporation losses",
+        "Reduced weed germination",
+        "No damage to laterals",
+        "Continuous operation possible"
+      ],
+      "limitations": [
+        "Very high initial cost",
+        "Difficult to monitor",
+        "Root intrusion risk",
+        "Specialized installation needed"
+      ]
+    }
+  },
+  "scheduling_approaches": {
+    "calendar_based": {
+      "description": "Fixed schedule based on crop calendar",
+      "suitable_for": "Canal command areas, fixed rotation",
+      "limitations": "Doesn't account for weather variability"
+    },
+    "soil_moisture_based": {
+      "description": "Irrigate when soil moisture reaches threshold",
+      "tools": ["tensiometer", "gypsum_blocks", "neutron_probe", "TDR", "capacitance_sensors"],
+      "threshold": "50-75% of available water depletion",
+      "advantages": "Scientific, water-saving"
+    },
+    "climate_based": {
+      "description": "Based on crop evapotranspiration (ETc) = ETo × Kc",
+      "data_needed": ["temperature", "humidity", "wind_speed", "solar_radiation", "rainfall"],
+      "tools": ["weather_station", "IMD_data", "satellite_ET"],
+      "advantages": "Dynamic, weather-responsive"
+    },
+    "sensor_iot": {
+      "description": "Automated irrigation using soil moisture sensors and IoT",
+      "components": ["soil_moisture_sensors", "weather_station", "controller", "valves", "cloud_platform"],
+      "advantages": ["Precision irrigation", "Remote monitoring", "Data logging", "Water savings 30-50%"],
+      "suitable_for": "High-value crops, commercial farms"
+    }
+  },
+  "water_conservation_practices": [
+    {
+      "practice": "Mulching",
+      "description": "Cover soil surface with organic/plastic mulch",
+      "water_saving": "20-40%",
+      "suitable_crops": "Vegetables, orchards, row crops"
+    },
+    {
+      "practice": "Deficit Irrigation",
+      "description": "Apply less than full ETc during non-critical stages",
+      "water_saving": "15-25%",
+      "suitable_crops": "Fruit trees, vines, cotton (specific stages)"
+    },
+    {
+      "practice": "Alternate Wetting and Drying (AWD)",
+      "description": "Allow rice field to dry before re-flooding",
+      "water_saving": "20-30%",
+      "suitable_crops": "Rice (non-continuous flooding varieties)"
+    },
+    {
+      "practice": "Laser Land Leveling",
+      "description": "Precision leveling for uniform water distribution",
+      "water_saving": "20-30%",
+      "suitable_crops": "All surface irrigated crops"
+    },
+    {
+      "practice": "Raised Bed Planting",
+      "description": "Crops planted on raised beds with furrow irrigation",
+      "water_saving": "25-35%",
+      "suitable_crops": "Wheat, maize, vegetables, cotton"
+    },
+    {
+      "practice": "Rainwater Harvesting",
+      "description": "Collect and store rainwater for supplemental irrigation",
+      "water_saving": "Supplemental source",
+      "suitable_crops": "All crops in rainfed areas"
+    },
+    {
+      "practice": "Fertigation",
+      "description": "Apply fertilizers through irrigation water",
+      "water_saving": "Improves nutrient use efficiency 20-40%",
+      "suitable_crops": "Drip/fertigation compatible crops"
+    }
+  ],
+  "critical_irrigation_stages_by_crop": {
+    "rice": ["tillering", "panicle_initiation", "flowering"],
+    "wheat": ["crown_root_initiation", "tillering", "jointing", "flowering", "grain_filling"],
+    "maize": ["knee_high", "tasseling", "silking"],
+    "cotton": ["squaring", "flowering", "boll_development"],
+    "chickpea": ["pre_flowering", "flowering", "pod_filling"],
+    "pigeonpeas": ["branching", "flowering", "pod_filling"],
+    "muskmelon": ["vine_growth", "flowering", "fruit_set", "fruit_development"],
+    "watermelon": ["vine_growth", "flowering", "fruit_set", "fruit_development"],
+    "groundnut": ["pegging", "pod_development"],
+    "soybean": ["flowering", "pod_filling"],
+    "mustard": ["branching", "flowering", "siliqua_formation"],
+    "sugarcane": ["tillering", "grand_growth"],
+    "sunflower": ["button_stage", "flowering", "seed_filling"],
+    "sorghum": ["boot_stage", "flowering", "grain_filling"],
+    "pearl_millet": ["tillering", "boot_stage", "grain_filling"]
+  }
+}
